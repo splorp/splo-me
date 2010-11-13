@@ -3,7 +3,7 @@
 include('config.php');
 include('db.php');
 
-define('LESSN_VERSION',	'1.0.5');
+define('LESSN_VERSION',	'1.0.6');
 
 define('LESSN_DOMAIN', 	preg_replace('#^www\.#', '', $_SERVER['HTTP_HOST']));
 define('LESSN_URL', 	str_replace('-/index.php', '', 'http://'.LESSN_DOMAIN.$_SERVER['PHP_SELF']));
