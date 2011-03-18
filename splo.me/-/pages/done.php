@@ -1,6 +1,6 @@
 <?php include('stubs/header.php'); ?>
 <p>
-	<input type="text" id="url" value="<?php echo htmlspecialchars($new_url); ?>" onclick="this.focus();this.select();" readonly="readonly" />
+	<input type="text" id="url" value="<?php echo htmlspecialchars($new_url); ?>" readonly="readonly" />
 	→ <strong><?php echo htmlspecialchars($url); ?></strong>
 </p>
 <p>
