@@ -6,9 +6,4 @@
 <p>
 	<a href="http://twitter.com/?status=<?php echo urlencode($new_url); ?>">Tweet</a>
 </p>
-<script>
-var input = document.getElementById('url');
-input.focus();
-input.select();
-</script>
 <?php include('stubs/footer.php'); ?>
