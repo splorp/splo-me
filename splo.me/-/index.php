@@ -3,7 +3,7 @@
 include('config.php');
 include('db.php');
 
-define('LESSN_VERSION',	'1.0.6');
+define('LESSN_VERSION',	'1.0.7');
 
 define('LESSN_DOMAIN', 	preg_replace('#^www\.#', '', $_SERVER['HTTP_HOST']));
 define('LESSN_URL', 	str_replace('-/index.php', '', 'http://'.LESSN_DOMAIN.$_SERVER['PHP_SELF']));
@@ -62,7 +62,7 @@ if (isset($_GET['url']) && !empty($_GET['url']))
 		$url = 'http://'.$url;
 	}
 	$checksum 		= sprintf('%u', crc32($url));
-	$escaped_url 	= mysql_escape_string($url);
+	$escaped_url 	= function_exists('mysql_real_escape_string') ? mysql_real_escape_string($url) : mysql_escape_string($url);
 	if ($result = mysql_query('SELECT `id` FROM `'.DB_PREFIX.'urls` WHERE `checksum`='.$checksum.' AND `url`="'.$escaped_url.'" LIMIT 1'))
 	{
 		// exists
