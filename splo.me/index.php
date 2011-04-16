@@ -12,7 +12,7 @@ if (isset($_GET['token']))
 		if ($row = mysql_fetch_array($result, MYSQL_ASSOC))
 		{
 			header($_SERVER['SERVER_PROTOCOL'].' 301 Moved Permanently');
-			header('Location:'.$row['url']);
+			header('Location:'.stripslashes($row['url']));
 			exit();
 		}
 	} else {
