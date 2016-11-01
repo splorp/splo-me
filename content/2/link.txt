@@ -1,0 +1,9 @@
+Short: 2
+
+----
+
+Long: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
+
+----
+
+Code: 301

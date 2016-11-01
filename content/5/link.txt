@@ -1,0 +1,9 @@
+Short: 5
+
+----
+
+Long: http://www.thinkgeek.com/contests/newtongiveaway.shtml
+
+----
+
+Code: 301
