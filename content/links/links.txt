@@ -3,5 +3,3 @@ Title: Links
 ----
 
 Text:
-
-_List of links._
