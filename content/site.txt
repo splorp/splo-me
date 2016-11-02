@@ -14,4 +14,9 @@ Keywords: url, splorp, shortener
 
 ----
 
-Copyright: © (date: Year) (link: http://splorp.me/ Text: Grant Hutchinson)
+Copyright: Copyright © (date: Year) (link: http://splorp.me/ text: Grant Hutchinson)
+
+----
+
+Colophon: Follow (link: https://twitter.com/splorp text: @splorp)
+Powered by (link: https://getkirby.com/ text: Kirby)
