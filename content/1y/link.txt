@@ -1,0 +1,25 @@
+url_index: 70
+
+----
+
+url_long: http://web.archive.org/web/20100703153353/http://www.flickr.com/help/stats/
+
+----
+
+url_previous: http://www.flickr.com/help/stats/#1369409
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

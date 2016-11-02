@@ -1,0 +1,25 @@
+url_index: 69
+
+----
+
+url_long: http://daringfireball.net/2010/05/tynt_copy_paste_jerks
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,0 +1,25 @@
+url_index: 66
+
+----
+
+url_long: https://www.thecamerastore.com/customer_support/shipping
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
