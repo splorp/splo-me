@@ -1,6 +1,5 @@
-title: Projects
-pages:
-  template: project
+title: Links
+pages: false
 files: false
 fields:
   title:
