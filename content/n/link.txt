@@ -1,0 +1,9 @@
+Indx: 23
+
+----
+
+Long: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
+
+----
+
+Code: 301

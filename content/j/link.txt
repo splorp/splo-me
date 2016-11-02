@@ -1,0 +1,9 @@
+Indx: 19
+
+----
+
+Long: http://apiwiki.twitter.com/ChirpUserStreams
+
+----
+
+Code: 301

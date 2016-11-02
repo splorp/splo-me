@@ -1,0 +1,9 @@
+Indx: 14
+
+----
+
+Long: http://www.splorp.com/archives/2000_04_01_archive.html
+
+----
+
+Code: 301
