@@ -1,9 +1,25 @@
-Indx: 5
+url_index: 5
 
 ----
 
-Long: http://www.thinkgeek.com/contests/newtongiveaway.shtml
+url_long: http://www.thinkgeek.com/contests/newtongiveaway.shtml
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

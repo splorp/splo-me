@@ -1,16 +1,16 @@
-Indx: 57
+url_index: 57
 
 ----
 
-Long: http://ruk.ca/content/adana-eight-five-cleanup
+url_long: http://ruk.ca/content/adana-eight-five-cleanup
 
 ----
 
-Original: 
+url_previous: 
 
 ----
 
-Code: 301
+http_code: 301
 
 ----
 

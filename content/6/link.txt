@@ -1,9 +1,25 @@
-Indx: 6
+url_index: 6
 
 ----
 
-Long: http://shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
+url_long: http://shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

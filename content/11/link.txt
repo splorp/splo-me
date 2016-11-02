@@ -1,9 +1,25 @@
-Indx: 37
+url_index: 37
 
 ----
 
-Long: http://www.roughlydrafted.com/RD/Q4.06/600D65E6-A31E-45CA-AFC5-42BC253F5337.html
+url_long: http://www.roughlydrafted.com/RD/Q4.06/600D65E6-A31E-45CA-AFC5-42BC253F5337.html
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

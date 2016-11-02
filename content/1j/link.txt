@@ -1,16 +1,16 @@
-Indx: 55
+url_index: 55
 
 ----
 
-Long: http://www.nytimes.com/2010/05/10/business/media/10post.html
+url_long: http://www.nytimes.com/2010/05/10/business/media/10post.html
 
 ----
 
-Original: http://www.nytimes.com/2010/05/10/business/media/10post.html?ref=media
+url_previous: http://www.nytimes.com/2010/05/10/business/media/10post.html?ref=media
 
 ----
 
-Code: 301
+http_code: 301
 
 ----
 

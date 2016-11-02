@@ -1,9 +1,25 @@
-Indx: 10
+url_index: 10
 
 ----
 
-Long: http://www.ifixit.com/Teardown/Apple-Tablet-Teardown/2153/1
+url_long: http://www.ifixit.com/Teardown/Apple-Tablet-Teardown/2153/1
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

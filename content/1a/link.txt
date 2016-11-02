@@ -1,13 +1,25 @@
-Indx: 46
+url_index: 46
 
 ----
 
-Long: http://web.archive.org/web/20120603065315/http://blogger2wordpress.appspot.com/
+url_long: http://web.archive.org/web/20120603065315/http://blogger2wordpress.appspot.com/
 
 ----
 
-Original: http://blogger2wordpress.appspot.com/
+url_previous: http://blogger2wordpress.appspot.com/
 
 ----
 
-Code: 301
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,9 +1,25 @@
-Indx: 49
+url_index: 49
 
 ----
 
-Long: http://www.flickr.com/photos/danrubin/sets/72157623881014621/
+url_long: http://www.flickr.com/photos/danrubin/sets/72157623881014621/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

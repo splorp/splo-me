@@ -1,9 +1,25 @@
-Indx: 21
+url_index: 21
 
 ----
 
-Long: http://innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
+url_long: http://innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

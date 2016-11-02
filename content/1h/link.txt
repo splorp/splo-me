@@ -1,16 +1,16 @@
-Indx: 53
+url_index: 53
 
 ----
 
-Long: http://web.archive.org/web/20100517120045/http://simpledesktops.com:80/browse/photos/2010/may/06/balloon-dog/
+url_long: http://web.archive.org/web/20100517120045/http://simpledesktops.com:80/browse/photos/2010/may/06/balloon-dog/
 
 ----
 
-Original: http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
+url_previous: http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
 
 ----
 
-Code: 301
+http_code: 301
 
 ----
 

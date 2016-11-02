@@ -1,3 +1,3 @@
-<?php $leap = $page->long() ?>
-<?php $code = $page->code() ?>
+<?php $leap = $page->url_long() ?>
+<?php $code = $page->http_code() ?>
 <?php go($leap, $code) ?>

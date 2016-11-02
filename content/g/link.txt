@@ -1,9 +1,25 @@
-Indx: 16
+url_index: 16
 
 ----
 
-Long: http://www.chittygen11.com/index2.html
+url_long: http://www.chittygen11.com/index2.html
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

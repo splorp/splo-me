@@ -1,9 +1,25 @@
-Indx: 50
+url_index: 50
 
 ----
 
-Long: https://twitter.com/Trilogy_Studios/status/13496855126
+url_long: https://twitter.com/Trilogy_Studios/status/13496855126
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

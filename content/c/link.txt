@@ -1,9 +1,25 @@
-Indx: 12
+url_index: 12
 
 ----
 
-Long: https://twitter.com/ImpossibleUSA/status/11586283884
+url_long: https://twitter.com/ImpossibleUSA/status/11586283884
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

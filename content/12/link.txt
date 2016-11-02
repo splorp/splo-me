@@ -1,9 +1,25 @@
-Indx: 38
+url_index: 38
 
 ----
 
-Long: http://www.faqs.org/abstracts/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
+url_long: http://www.faqs.org/abstracts/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

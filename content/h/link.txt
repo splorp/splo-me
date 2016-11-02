@@ -1,9 +1,25 @@
-Indx: 17
+url_index: 17
 
 ----
 
-Long: http://www.cabel.name/2008/01/2007-cabel-yay-awards.html
+url_long: http://www.cabel.name/2008/01/2007-cabel-yay-awards.html
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

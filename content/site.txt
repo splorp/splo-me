@@ -14,4 +14,4 @@ Keywords: url, splorp, shortener
 
 ----
 
-Copyright: © (date: Year) (link: http://splorp.me/ text: Grant Hutchinson)
+Copyright: © (date: Year) (link: http://splorp.me/ Text: Grant Hutchinson)

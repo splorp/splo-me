@@ -1,9 +1,25 @@
-Indx: 48
+url_index: 48
 
 ----
 
-Long: http://groups.google.com/groups/profile?enc_user=3osBxhUAAADBwWdMO1tLvFkhy-5dad_uXrk7P8_PmOlZReGg5Uz2iQ
+url_long: http://groups.google.com/groups/profile?enc_user=3osBxhUAAADBwWdMO1tLvFkhy-5dad_uXrk7P8_PmOlZReGg5Uz2iQ
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

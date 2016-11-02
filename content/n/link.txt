@@ -1,9 +1,25 @@
-Indx: 23
+url_index: 23
 
 ----
 
-Long: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
+url_long: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

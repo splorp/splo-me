@@ -1,9 +1,25 @@
-Indx: 2
+url_index: 2
 
 ----
 
-Long: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
+url_long: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

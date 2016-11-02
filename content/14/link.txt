@@ -1,9 +1,25 @@
-Indx: 40
+url_index: 40
 
 ----
 
-Long: http://www.shorpy.com/node/8077
+url_long: http://www.shorpy.com/node/8077
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,9 +1,25 @@
-Indx: 1
+url_index: 1
 
 ----
 
-Long: http://shauninman.com/archive/2009/08/17/less_n
+url_long: http://shauninman.com/archive/2009/08/17/less_n
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

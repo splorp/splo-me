@@ -1,9 +1,25 @@
-Indx: 22
+url_index: 22
 
 ----
 
-Long: http://www.erictabuchi.fr/index.php?/images/alphabet-truck/
+url_long: http://www.erictabuchi.fr/index.php?/images/alphabet-truck/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

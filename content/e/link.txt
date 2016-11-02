@@ -1,9 +1,25 @@
-Indx: 14
+url_index: 14
 
 ----
 
-Long: http://www.splorp.com/archives/2000_04_01_archive.html
+url_long: http://www.splorp.com/archives/2000_04_01_archive.html
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

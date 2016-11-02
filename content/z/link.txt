@@ -1,9 +1,25 @@
-Indx: 35
+url_index: 35
 
 ----
 
-Long: http://www.macworld.com/article/150837/2010/04/floppydisk.html
+url_long: http://www.macworld.com/article/150837/2010/04/floppydisk.html
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

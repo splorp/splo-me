@@ -1,9 +1,25 @@
-Indx: 39
+url_index: 39
 
 ----
 
-Long: http://www.campaignmonitor.com/blog/post/3116/what-you-can-learn-from-panics-email-marketing/
+url_long: http://www.campaignmonitor.com/blog/post/3116/what-you-can-learn-from-panics-email-marketing/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

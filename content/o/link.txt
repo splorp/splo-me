@@ -1,9 +1,25 @@
-Indx: 24
+url_index: 24
 
 ----
 
-Long: http://www.magnetstudio.com/words/2010/opentype-guide
+url_long: http://www.magnetstudio.com/words/2010/opentype-guide
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

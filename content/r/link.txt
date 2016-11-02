@@ -1,9 +1,25 @@
-Indx: 27
+url_index: 27
 
 ----
 
-Long: http://dl.dropbox.com/u/18551/Making_It_Macintosh.dmg
+url_long: http://dl.dropbox.com/u/18551/Making_It_Macintosh.dmg
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

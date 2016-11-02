@@ -1,16 +1,16 @@
-Indx: 60
+url_index: 60
 
 ----
 
-Long: http://web.archive.org/web/20101001114900/http://www.thepaulsmith.co.uk/iscrobblepremium
+url_long: http://web.archive.org/web/20101001114900/http://www.thepaulsmith.co.uk/iscrobblepremium
 
 ----
 
-Original: http://www.thepaulsmith.co.uk/node/2
+url_previous: http://www.thepaulsmith.co.uk/node/2
 
 ----
 
-Code: 301
+http_code: 301
 
 ----
 

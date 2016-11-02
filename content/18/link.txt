@@ -1,9 +1,25 @@
-Indx: 44
+url_index: 44
 
 ----
 
-Long: http://blog.typekit.com/2010/05/04/veer-joins-typekit/
+url_long: http://blog.typekit.com/2010/05/04/veer-joins-typekit/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

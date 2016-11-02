@@ -1,9 +1,25 @@
-Indx: 18
+url_index: 18
 
 ----
 
-Long: http://www.tylergaw.com/www/lab/themanfromhollywood/
+url_long: http://www.tylergaw.com/www/lab/themanfromhollywood/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

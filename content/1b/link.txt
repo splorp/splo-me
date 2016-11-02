@@ -1,13 +1,25 @@
-Indx: 47
+url_index: 47
 
 ----
 
-Long: http://web.archive.org/web/20110105160625/http://panic.com/audion/gallery/previews/abeshmoigle.jpg
+url_long: http://web.archive.org/web/20110105160625/http://panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 
-Original: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
+url_previous: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 
-Code: 301
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

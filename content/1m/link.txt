@@ -1,16 +1,16 @@
-Indx: 58
+url_index: 58
 
 ----
 
-Long: http://systemfolder.wordpress.com/2010/05/19/collector-xmas/
+url_long: http://systemfolder.wordpress.com/2010/05/19/collector-xmas/
 
 ----
 
-Original: 
+url_previous: 
 
 ----
 
-Code: 301
+http_code: 301
 
 ----
 

@@ -1,9 +1,25 @@
-Indx: 8
+url_index: 8
 
 ----
 
-Long: http://twitter.com/JustinDerrick/statuses/11441306381
+url_long: http://twitter.com/JustinDerrick/statuses/11441306381
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

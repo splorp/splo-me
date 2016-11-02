@@ -1,9 +1,25 @@
-Indx: 32
+url_index: 32
 
 ----
 
-Long: http://twitter.com/getcloudapp/statuses/12843178446
+url_long: http://twitter.com/getcloudapp/statuses/12843178446
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

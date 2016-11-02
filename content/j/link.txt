@@ -1,9 +1,25 @@
-Indx: 19
+url_index: 19
 
 ----
 
-Long: http://apiwiki.twitter.com/ChirpUserStreams
+url_long: http://apiwiki.twitter.com/ChirpUserStreams
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

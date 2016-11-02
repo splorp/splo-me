@@ -1,16 +1,16 @@
-Indx: 52
+url_index: 52
 
 ----
 
-Long: http://web.archive.org/web/20110518151837/http://howdesign.com/2010posterdesignawards#3
+url_long: http://web.archive.org/web/20110518151837/http://howdesign.com/2010posterdesignawards#3
 
 ----
 
-Original: http://howdesign.com/2010posterdesignawards#3
+url_previous: http://howdesign.com/2010posterdesignawards#3
 
 ----
 
-Code: 301
+http_code: 301
 
 ----
 

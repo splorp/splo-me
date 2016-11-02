@@ -1,9 +1,25 @@
-Indx: 26
+url_index: 26
 
 ----
 
-Long: http://www.informationisbeautiful.net/2010/planes-or-volcano/
+url_long: http://www.informationisbeautiful.net/2010/planes-or-volcano/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

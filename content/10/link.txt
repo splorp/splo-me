@@ -1,9 +1,25 @@
-Indx: 36
+url_index: 36
 
 ----
 
-Long: http://findarticles.com/p/articles/mi_m0EKF/is_n2169_v43/ai_19494161/
+url_long: http://findarticles.com/p/articles/mi_m0EKF/is_n2169_v43/ai_19494161/
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,9 +1,25 @@
-Indx: 33
+url_index: 33
 
 ----
 
-Long: http://www.fontspring.com/foundry/fontsite
+url_long: http://www.fontspring.com/foundry/fontsite
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

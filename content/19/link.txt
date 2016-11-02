@@ -1,9 +1,25 @@
-Indx: 45
+url_index: 45
 
 ----
 
-Long: http://lists.newtontalk.net/pipermail/newtontalk/2010-May/003425.html
+url_long: http://lists.newtontalk.net/pipermail/newtontalk/2010-May/003425.html
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

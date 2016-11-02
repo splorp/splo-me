@@ -1,9 +1,25 @@
-Indx: 25
+url_index: 25
 
 ----
 
-Long: http://wildammo.com/wp-content/uploads/2010/04/4392451969_b45457195a_b.jpg
+url_long: http://wildammo.com/wp-content/uploads/2010/04/4392451969_b45457195a_b.jpg
 
 ----
 
-Code: 301
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
