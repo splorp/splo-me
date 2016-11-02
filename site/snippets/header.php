@@ -12,6 +12,5 @@
 
 	<header class="header cf" role="banner">
 		<a class="logo" href="<?php echo url() ?>"><img src="<?php echo url('assets/images/bitnewt.png') ?>" alt="<?php echo $site->title()->html() ?>" height="64" width="64" /></a>
-		<?php snippet('menu') ?>
 	</header>
 	
