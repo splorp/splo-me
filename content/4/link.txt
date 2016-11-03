@@ -2,11 +2,11 @@ url_index: 4
 
 ----
 
-url_long: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0102541000315260&LOCALE=en
+url_long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0102541000315260&LOCALE=en
 
 ----
 
-url_previous: 
+url_previous: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0102541000315260&LOCALE=en
 
 ----
 

@@ -2,11 +2,11 @@ url_index: 8
 
 ----
 
-url_long: http://twitter.com/JustinDerrick/statuses/11441306381
+url_long: https://twitter.com/JustinDerrick/statuses/11441306381
 
 ----
 
-url_previous: 
+url_previous: http://twitter.com/JustinDerrick/statuses/11441306381
 
 ----
 
