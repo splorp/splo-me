@@ -1,0 +1,25 @@
+url_index: 95
+
+----
+
+url_long: http://www.monkeyloverecords.com/artists/jellica.aspx
+
+----
+
+url_previous: http://www.monkeyloverecords.com/artists/jellica.aspx
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

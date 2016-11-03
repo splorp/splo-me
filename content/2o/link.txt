@@ -1,0 +1,25 @@
+url_index: 96
+
+----
+
+url_long: http://www.dictionary.com/browse/corollary
+
+----
+
+url_previous: http://dictionary.reference.com/browse/corollary
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

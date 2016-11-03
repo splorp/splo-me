@@ -1,0 +1,25 @@
+url_index: 83
+
+----
+
+url_long: https://unixunanimous.org/pipermail/u-u/2010-June/000749.html
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

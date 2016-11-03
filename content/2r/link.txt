@@ -1,0 +1,25 @@
+url_index: 99
+
+----
+
+url_long: http://svay.com/blog/chunk-font-now-with-accents/
+
+----
+
+url_previous: http://svay.com/blog/index/post/2010/05/16/Chunk-font%2C-now-with-accents
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

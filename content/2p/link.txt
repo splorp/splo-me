@@ -1,0 +1,25 @@
+url_index: 97
+
+----
+
+url_long: http://daringfireball.net/linked/2010/07/19/reddit
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

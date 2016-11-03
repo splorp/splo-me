@@ -1,0 +1,25 @@
+url_index: 89
+
+----
+
+url_long: http://reports.internic.net/cgi/whois?whois_nic=that-thing-that-adds-links-and-also-has-groups-and-also-has-privacy-but-isnt-a-social-network-even-though-you-can-add-contacts-but-will-one-day-be-a-productivity-suite-of-products.com&type=domain
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

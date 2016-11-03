@@ -1,0 +1,25 @@
+url_index: 92
+
+----
+
+url_long: http://www.emigre.com/CatalogHistoria001.php
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

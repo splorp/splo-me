@@ -1,0 +1,25 @@
+url_index: 93
+
+----
+
+url_long: http://twitter.com/dlnorman/status/18220255690
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

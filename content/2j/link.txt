@@ -1,0 +1,25 @@
+url_index: 91
+
+----
+
+url_long: http://lists.newtontalk.net/pipermail/newtontalk/2010-July/003828.html
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
