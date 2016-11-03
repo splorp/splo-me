@@ -1,0 +1,25 @@
+url_index: 78
+
+----
+
+url_long: http://lifehacking.nl/werk-tips/nooit-meer-je-usb-kabel-achter-het-bureau-verliezen-voor-e1/
+
+----
+
+url_previous: http://lifehacking.nl/kantoor-tips/nooit-meer-je-usb-kabel-achter-het-bureau-verliezen-voor-e1/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

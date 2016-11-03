@@ -1,0 +1,25 @@
+url_index: 76
+
+----
+
+url_long: https://michelf.ca/blog/2010/safari-5-best-feature/
+
+----
+
+url_previous: http://michelf.com/weblog/2010/safari-5-best-feature/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
