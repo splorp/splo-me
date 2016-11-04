@@ -9,7 +9,7 @@
 			$hexatrig = base_convert($dec, 10, 36); ?>
 		<tr>
 			<td><?php echo $dec ?></td>
-			<td><?php echo $hexatrig; ?></td>
+			<td><a href="<?php echo url() . '/' . $hexatrig; ?>"><?php echo url() . '/' . $hexatrig; ?></a></td>
 			<td><a href="<?php echo $link->url_long()->escape() ?>"><?php echo $link->url_long()->escape()->short(55) ?></a></td>
 		</tr>
 	<?php endforeach ?>
