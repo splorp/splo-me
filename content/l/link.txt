@@ -6,7 +6,7 @@ url_long: http://innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

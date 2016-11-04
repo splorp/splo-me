@@ -6,7 +6,7 @@ url_long: http://www.macworld.com/article/150837/2010/04/floppydisk.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

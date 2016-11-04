@@ -6,7 +6,7 @@ url_long: http://twitter.com/Malarkey/status/12850032347
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

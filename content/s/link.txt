@@ -6,7 +6,7 @@ url_long: http://maps.google.ca/maps/place?cid=15550523848811480942&q=1-800-gotj
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

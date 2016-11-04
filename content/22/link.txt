@@ -6,7 +6,7 @@ url_long: https://darcynorman.net/2010/06/07/why-standards-are-important/
 
 ----
 
-url_previous: http://www.darcynorman.net/2010/06/07/why-standards-are-important/
+url_prev: http://www.darcynorman.net/2010/06/07/why-standards-are-important/
 
 ----
 

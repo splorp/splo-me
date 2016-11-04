@@ -6,7 +6,7 @@ url_long: http://www.cabel.name/2008/01/2007-cabel-yay-awards.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

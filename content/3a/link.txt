@@ -6,7 +6,7 @@ url_long: http://out.splorp.com/t/ViewEmailArchive/r/7027F924312F3B1D/C67FD2F38A
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

@@ -6,7 +6,7 @@ url_long: https://twitter.com/Trilogy_Studios/status/13496855126
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

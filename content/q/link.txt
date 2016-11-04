@@ -6,7 +6,7 @@ url_long: http://www.informationisbeautiful.net/2010/planes-or-volcano/
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

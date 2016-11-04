@@ -6,7 +6,7 @@ url_long: http://www.erictabuchi.fr/index.php?/images/alphabet-truck/
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

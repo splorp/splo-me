@@ -6,7 +6,7 @@ url_long: https://twitter.com/gedeon/status/21846713348
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

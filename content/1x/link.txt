@@ -6,7 +6,7 @@ url_long: http://daringfireball.net/2010/05/tynt_copy_paste_jerks
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

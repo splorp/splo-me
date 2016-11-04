@@ -6,7 +6,7 @@ url_long: http://twitter.com/getcloudapp/statuses/12843149587
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20111122212704/http://plastictrophy.com/wig
 
 ----
 
-url_previous: http://plastictrophy.com/wigglehop/
+url_prev: http://plastictrophy.com/wigglehop/
 
 ----
 

@@ -6,7 +6,7 @@ url_long: https://makkintosshu.basecamphq.com/projects/1831012/todo_lists/105534
 
 ----
 
-url_previous: http://makkintosshu.basecamphq.com/projects/1831012/todo_lists/10553406
+url_prev: http://makkintosshu.basecamphq.com/projects/1831012/todo_lists/10553406
 
 ----
 

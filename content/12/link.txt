@@ -6,7 +6,7 @@ url_long: http://www.readabstracts.com/Business-general/Apple-drops-Newton-an-id
 
 ----
 
-url_previous: http://www.faqs.org/abstracts/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
+url_prev: http://www.faqs.org/abstracts/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
 
 ----
 

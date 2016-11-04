@@ -6,7 +6,7 @@ url_long: http://splorp.com/domain/#manicrepression
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

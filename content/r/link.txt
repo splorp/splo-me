@@ -6,7 +6,7 @@ url_long: http://dl.dropbox.com/u/18551/Making_It_Macintosh.dmg
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

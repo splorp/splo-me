@@ -6,7 +6,7 @@ url_long: http://www.grot.com/zoomer/zoomer-list/zoomer-list-3Q1994/0048.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

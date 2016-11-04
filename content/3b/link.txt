@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20100922064153/http://momentile.tumblr.com/
 
 ----
 
-url_previous: http://momentile.tumblr.com/post/1092928599/doings-are-transpiring
+url_prev: http://momentile.tumblr.com/post/1092928599/doings-are-transpiring
 
 ----
 

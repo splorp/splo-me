@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20100813151505/http://shop.supportwebstanda
 
 ----
 
-url_previous: http://shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
+url_prev: http://shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
 
 ----
 

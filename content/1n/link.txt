@@ -6,7 +6,7 @@ url_long: http://marc.info/?l=newtontalk&m=127430400406952&w=2
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

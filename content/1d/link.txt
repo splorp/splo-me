@@ -6,7 +6,7 @@ url_long: http://www.flickr.com/photos/danrubin/sets/72157623881014621/
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

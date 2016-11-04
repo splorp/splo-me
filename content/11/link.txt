@@ -6,7 +6,7 @@ url_long: http://www.roughlydrafted.com/RD/Q4.06/600D65E6-A31E-45CA-AFC5-42BC253
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

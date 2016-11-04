@@ -6,7 +6,7 @@ url_long: http://zappatic.net/blog/item/1/SafariTidy_becomes_Safari_Validator__
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

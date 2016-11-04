@@ -6,7 +6,7 @@ url_long: http://groups.google.com/groups/profile?enc_user=3osBxhUAAADBwWdMO1tLv
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

@@ -6,7 +6,7 @@ url_long: http://www.tylergaw.com/www/lab/themanfromhollywood/
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

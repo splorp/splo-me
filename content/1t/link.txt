@@ -6,7 +6,7 @@ url_long: http://www.thecamerastore.com/Categories/37-Film-And-Darkroom-Film-Ins
 
 ----
 
-url_previous: https://www.thecamerastore.com/search/products/results/taxonomy:23.34,831
+url_prev: https://www.thecamerastore.com/search/products/results/taxonomy:23.34,831
 
 ----
 

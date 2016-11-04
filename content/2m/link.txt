@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20110118031032/http://selino.lighthouseapp.
 
 ----
 
-url_previous: http://selino.lighthouseapp.com/projects/43724/tickets/29-come-up-with-a-less-terrible-idea-for-a-website-that-isnt-offensive-to-anyone-with-common-decency
+url_prev: http://selino.lighthouseapp.com/projects/43724/tickets/29-come-up-with-a-less-terrible-idea-for-a-website-that-isnt-offensive-to-anyone-with-common-decency
 
 ----
 

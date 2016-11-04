@@ -6,7 +6,7 @@ url_long: http://www.dictionary.com/browse/corollary
 
 ----
 
-url_previous: http://dictionary.reference.com/browse/corollary
+url_prev: http://dictionary.reference.com/browse/corollary
 
 ----
 

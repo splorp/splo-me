@@ -6,7 +6,7 @@ url_long: http://www.emigre.com/CatalogHistoria001.php
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

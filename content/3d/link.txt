@@ -6,7 +6,7 @@ url_long: https://www.canadapost.ca/cpo/mc/personal/productsservices/collectiono
 
 ----
 
-url_previous: http://www.canadapost.ca/cpo/mc/personal/productsservices/collectionofsalestax.jsf
+url_prev: http://www.canadapost.ca/cpo/mc/personal/productsservices/collectionofsalestax.jsf
 
 ----
 

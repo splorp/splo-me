@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20100517120045/http://simpledesktops.com:80
 
 ----
 
-url_previous: http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
+url_prev: http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
 
 ----
 

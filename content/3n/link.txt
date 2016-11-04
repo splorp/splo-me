@@ -6,7 +6,7 @@ url_long: https://www.vistek.ca/deals/equipment.aspx?q=macbook&manuf=Apple
 
 ----
 
-url_previous: http://www.vistek.ca/deals/equipment.aspx?q=macbook&Manuf=Apple&Level=&Level1=&Level2=&Level3=&cond=&pr=
+url_prev: http://www.vistek.ca/deals/equipment.aspx?q=macbook&Manuf=Apple&Level=&Level1=&Level2=&Level3=&cond=&pr=
 
 ----
 

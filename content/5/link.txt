@@ -6,7 +6,7 @@ url_long: http://www.thinkgeek.com/contests/newtongiveaway.shtml
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

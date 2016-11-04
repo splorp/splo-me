@@ -6,7 +6,7 @@ url_long: http://archives.cbc.ca/arts_entertainment/humour/clips/16241/
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

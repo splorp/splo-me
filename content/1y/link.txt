@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20100703153353/http://www.flickr.com/help/s
 
 ----
 
-url_previous: http://www.flickr.com/help/stats/#1369409
+url_prev: http://www.flickr.com/help/stats/#1369409
 
 ----
 

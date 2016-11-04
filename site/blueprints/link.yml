@@ -6,16 +6,16 @@ fields:
   title:
     label: Title
     type:  text
-  indx:
+  url_index:
     label: Index
     type:  text
-  long:
+  url_long:
     label: Current URI
     type:  text
-  original:
+  url_prev:
     label: Original URI
     type:  text
-  code:
+  http_code:
     label: HTTP Code
     type:  radio
     default: 301

@@ -6,7 +6,7 @@ url_long: https://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
 
 ----
 
-url_previous: http://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
+url_prev: http://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
 
 ----
 

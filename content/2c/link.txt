@@ -6,7 +6,7 @@ url_long: https://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/5452
 
 ----
 
-url_previous: http://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/545221
+url_prev: http://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/545221
 
 ----
 

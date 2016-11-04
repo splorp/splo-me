@@ -6,7 +6,7 @@ url_long: https://www.abebooks.com/books/rarebooks/book-design-collectible-famou
 
 ----
 
-url_previous: http://www.abebooks.com/books/RareBooks/book-design-collectible-famous/iconic-book-covers.shtml
+url_prev: http://www.abebooks.com/books/RareBooks/book-design-collectible-famous/iconic-book-covers.shtml
 
 ----
 

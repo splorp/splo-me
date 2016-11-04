@@ -6,7 +6,7 @@ url_long: http://www.kickstarter.com/projects/1516705613/making-faces-metal-type
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

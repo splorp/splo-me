@@ -6,7 +6,7 @@ url_long: http://wildammo.com/wp-content/uploads/2010/04/4392451969_b45457195a_b
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

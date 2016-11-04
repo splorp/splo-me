@@ -6,7 +6,7 @@ url_long: https://dribbble.com/shots/45388#comment-124683
 
 ----
 
-url_previous: http://dribbble.com/shots/45388#comment-124683
+url_prev: http://dribbble.com/shots/45388#comment-124683
 
 ----
 

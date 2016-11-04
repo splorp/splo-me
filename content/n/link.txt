@@ -6,7 +6,7 @@ url_long: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

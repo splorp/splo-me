@@ -6,7 +6,7 @@ url_long: http://www.ifixit.com/Teardown/Apple-Tablet-Teardown/2153/1
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

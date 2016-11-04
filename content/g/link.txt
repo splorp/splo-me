@@ -6,7 +6,7 @@ url_long: http://www.chittygen11.com/index2.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

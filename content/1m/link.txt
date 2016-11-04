@@ -6,7 +6,7 @@ url_long: http://systemfolder.wordpress.com/2010/05/19/collector-xmas/
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

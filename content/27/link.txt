@@ -6,7 +6,7 @@ url_long: http://www.irwin.com/tools/locking-tools/fast-release-locking-c-clamps
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

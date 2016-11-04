@@ -6,7 +6,7 @@ url_long: https://michelf.ca/blog/2010/safari-5-best-feature/
 
 ----
 
-url_previous: http://michelf.com/weblog/2010/safari-5-best-feature/
+url_prev: http://michelf.com/weblog/2010/safari-5-best-feature/
 
 ----
 

@@ -6,7 +6,7 @@ url_long: https://twitter.com/cloudapp/status/11455585520
 
 ----
 
-url_previous: http://twitter.com/getcloudapp/status/11455585520
+url_prev: http://twitter.com/getcloudapp/status/11455585520
 
 ----
 

@@ -6,7 +6,7 @@ url_long: http://www.makkintosshu.com/discourse/twitter-statuses-badge-v061-rele
 
 ----
 
-url_previous: http://www.makkintosshu.com/journal/twitter-statuses-badge-v061-released
+url_prev: http://www.makkintosshu.com/journal/twitter-statuses-badge-v061-released
 
 ----
 

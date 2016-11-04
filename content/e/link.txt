@@ -6,7 +6,7 @@ url_long: http://www.splorp.com/archives/2000_04_01_archive.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

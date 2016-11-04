@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20101001114900/http://www.thepaulsmith.co.u
 
 ----
 
-url_previous: http://www.thepaulsmith.co.uk/node/2
+url_prev: http://www.thepaulsmith.co.uk/node/2
 
 ----
 

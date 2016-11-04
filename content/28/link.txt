@@ -6,7 +6,7 @@ url_long: http://2.bp.blogspot.com/_i6r1kHyLaSY/Rif8LFqE8RI/AAAAAAAAABw/tsUpXbjG
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

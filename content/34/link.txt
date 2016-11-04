@@ -6,7 +6,7 @@ url_long: http://lanyrd.com/2009/typecon/speakers/edit/
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

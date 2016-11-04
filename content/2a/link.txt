@@ -6,7 +6,7 @@ url_long: https://web.archive.org/web/20101231222755/http://www.fontlab.com/font
 
 ----
 
-url_previous: http://www.fontlab.com/font-editor/fontographer/
+url_prev: http://www.fontlab.com/font-editor/fontographer/
 
 ----
 

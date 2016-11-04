@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20110105160625/http://panic.com/audion/gall
 
 ----
 
-url_previous: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
+url_prev: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 

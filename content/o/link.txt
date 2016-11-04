@@ -6,7 +6,7 @@ url_long: http://www.magnetstudio.com/words/2010/opentype-guide
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20120904160641/http://shop.the-impossible-p
 
 ----
 
-url_previous: http://shop.the-impossible-project.com/update/2010-05-04/
+url_prev: http://shop.the-impossible-project.com/update/2010-05-04/
 
 ----
 

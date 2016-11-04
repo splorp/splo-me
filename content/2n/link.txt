@@ -6,7 +6,7 @@ url_long: https://jellica.bandcamp.com/
 
 ----
 
-url_previous: http://www.monkeyloverecords.com/artists/jellica.aspx
+url_prev: http://www.monkeyloverecords.com/artists/jellica.aspx
 
 ----
 

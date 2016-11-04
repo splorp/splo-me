@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20111128180212/http://www.kingdomofawesome.
 
 ----
 
-url_previous: http://www.kingdomofawesome.com/fonts/cairo.php
+url_prev: http://www.kingdomofawesome.com/fonts/cairo.php
 
 ----
 

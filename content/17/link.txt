@@ -6,7 +6,7 @@ url_long: https://xd.adobe.com/preview/preview.php#/guestblogger/article/557
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

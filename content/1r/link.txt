@@ -6,7 +6,7 @@ url_long: http://woodtype.org/support/membership
 
 ----
 
-url_previous: http://www.woodtype.org/museum_information_membership.shtml
+url_prev: http://www.woodtype.org/museum_information_membership.shtml
 
 ----
 

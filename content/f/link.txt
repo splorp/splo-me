@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20011123114011/www.splorp.com/new/1997.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

@@ -6,7 +6,7 @@ url_long: https://systemfolder.wordpress.com/2010/06/17/classilla-readability/
 
 ----
 
-url_previous: http://systemfolder.wordpress.com/2010/06/17/classilla-readability/
+url_prev: http://systemfolder.wordpress.com/2010/06/17/classilla-readability/
 
 ----
 

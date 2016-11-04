@@ -6,7 +6,7 @@ url_long: https://www.flickr.com/photos/splorp/sets/72157624864318306/
 
 ----
 
-url_previous: http://www.flickr.com/photos/splorp/sets/72157624864318306/
+url_prev: http://www.flickr.com/photos/splorp/sets/72157624864318306/
 
 ----
 

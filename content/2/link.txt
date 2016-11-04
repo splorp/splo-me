@@ -6,7 +6,7 @@ url_long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumb
 
 ----
 
-url_previous: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
+url_prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
 
 ----
 

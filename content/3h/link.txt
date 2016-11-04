@@ -6,7 +6,7 @@ url_long: http://lists.newtontalk.net/pipermail/newtontalk/2010-September/004395
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

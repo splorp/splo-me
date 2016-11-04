@@ -6,7 +6,7 @@ url_long: http://typophile.com/node/1002#comment-7512
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

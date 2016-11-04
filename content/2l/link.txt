@@ -6,7 +6,7 @@ url_long: http://twitter.com/dlnorman/status/18220255690
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

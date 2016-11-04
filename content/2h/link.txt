@@ -6,7 +6,7 @@ url_long: http://reports.internic.net/cgi/whois?whois_nic=that-thing-that-adds-l
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

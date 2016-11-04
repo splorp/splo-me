@@ -6,7 +6,7 @@ url_long: https://github.com/splorp/tersus/issues/4
 
 ----
 
-url_previous: http://github.com/splorp/simplicity/issues#issue/4
+url_prev: http://github.com/splorp/simplicity/issues#issue/4
 
 ----
 

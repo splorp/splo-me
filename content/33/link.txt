@@ -6,7 +6,7 @@ url_long: http://293659.spreadshirt.de/the-revolution-won-t-be-set-in-garamond-m
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

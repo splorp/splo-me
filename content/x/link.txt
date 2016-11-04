@@ -6,7 +6,7 @@ url_long: http://www.fontspring.com/foundry/fontsite
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

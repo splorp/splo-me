@@ -6,7 +6,7 @@ url_long: http://ca.ign.com/articles/2010/08/02/halo-goes-old-school
 
 ----
 
-url_previous: http://au.xbox360.ign.com/articles/110/1109805p1.html
+url_prev: http://au.xbox360.ign.com/articles/110/1109805p1.html
 
 ----
 

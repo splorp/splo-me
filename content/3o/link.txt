@@ -6,7 +6,7 @@ url_long: http://www.macworld.com/article/1154187/newtonos_ipad.html
 
 ----
 
-url_previous: http://www.macworld.com/article/154187/2010/09/newtonos_ipad.html
+url_prev: http://www.macworld.com/article/154187/2010/09/newtonos_ipad.html
 
 ----
 

@@ -6,7 +6,7 @@ url_long: http://itunes.apple.com/ca/album/fot-i-hose/id359081558?i=359081567
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

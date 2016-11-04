@@ -6,7 +6,7 @@ url_long: https://twitter.com/deanjrobinson/status/24450619667
 
 ----
 
-url_previous: http://twitter.com/deanjrobinson/status/24450619667
+url_prev: http://twitter.com/deanjrobinson/status/24450619667
 
 ----
 

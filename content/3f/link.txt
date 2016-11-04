@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20110105165835/http://www.atypi.org/news_to
 
 ----
 
-url_previous: http://www.atypi.org/news_tool/news_rss_html?newsid=587
+url_prev: http://www.atypi.org/news_tool/news_rss_html?newsid=587
 
 ----
 

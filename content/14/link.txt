@@ -6,7 +6,7 @@ url_long: http://www.shorpy.com/node/8077
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

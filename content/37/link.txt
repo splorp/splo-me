@@ -6,7 +6,7 @@ url_long: http://web.archive.org/web/20101010031914/http://www.thecamerastore.co
 
 ----
 
-url_previous: http://www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
+url_prev: http://www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
 
 ----
 

@@ -6,7 +6,7 @@ url_long: http://myapplenewton.blogspot.com/2010/09/christchurch-earthquake.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

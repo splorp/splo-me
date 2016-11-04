@@ -6,7 +6,7 @@ url_long: https://unixunanimous.org/pipermail/u-u/2010-June/000749.html
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

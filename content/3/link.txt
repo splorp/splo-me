@@ -6,7 +6,7 @@ url_long: https://www.dropbox.com/referrals/NTE4NTUxOQ
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

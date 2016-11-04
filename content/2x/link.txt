@@ -6,7 +6,7 @@ url_long: https://www.wired.com/2010/08/web-heavies-send-a-love-letter-to-open-w
 
 ----
 
-url_previous: http://www.webmonkey.com/2010/08/web-heavies-send-a-love-letter-to-open-web-fonts/
+url_prev: http://www.webmonkey.com/2010/08/web-heavies-send-a-love-letter-to-open-web-fonts/
 
 ----
 

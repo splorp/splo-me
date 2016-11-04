@@ -6,7 +6,7 @@ url_long: http://ruk.ca/content/adana-eight-five-cleanup
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

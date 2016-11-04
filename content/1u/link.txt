@@ -6,7 +6,7 @@ url_long: https://www.thecamerastore.com/customer_support/shipping
 
 ----
 
-url_previous: 
+url_prev: 
 
 ----
 

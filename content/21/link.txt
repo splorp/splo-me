@@ -6,7 +6,7 @@ url_long: https://ia.net/know-how/wired-on-ipad-just-like-a-paper-tiger
 
 ----
 
-url_previous: http://informationarchitects.jp/wired-on-ipad-just-like-a-paper-tiger/
+url_prev: http://informationarchitects.jp/wired-on-ipad-just-like-a-paper-tiger/
 
 ----
 

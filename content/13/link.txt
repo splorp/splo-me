@@ -6,7 +6,7 @@ url_long: https://www.campaignmonitor.com/blog/email-marketing/2010/04/what-you-
 
 ----
 
-url_previous: http://www.campaignmonitor.com/blog/post/3116/what-you-can-learn-from-panics-email-marketing/
+url_prev: http://www.campaignmonitor.com/blog/post/3116/what-you-can-learn-from-panics-email-marketing/
 
 ----
 
