@@ -1,0 +1,25 @@
+url_index: 121
+
+----
+
+url_long: https://www.canadapost.ca/cpo/mc/personal/productsservices/collectionofsalestax.jsf
+
+----
+
+url_previous: http://www.canadapost.ca/cpo/mc/personal/productsservices/collectionofsalestax.jsf
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

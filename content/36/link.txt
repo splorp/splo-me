@@ -1,0 +1,25 @@
+url_index: 114
+
+----
+
+url_long: http://web.archive.org/web/20100915001641/http://closing.vox.com/
+
+----
+
+url_previous: http://team.vox.com/library/post/vox-is-closing-september-30-2010.html
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

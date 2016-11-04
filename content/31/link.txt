@@ -1,0 +1,25 @@
+url_index: 109
+
+----
+
+url_long: http://ca.ign.com/articles/2010/08/02/halo-goes-old-school
+
+----
+
+url_previous: http://au.xbox360.ign.com/articles/110/1109805p1.html
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

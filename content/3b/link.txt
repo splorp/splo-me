@@ -1,0 +1,25 @@
+url_index: 119
+
+----
+
+url_long: http://web.archive.org/web/20100922064153/http://momentile.tumblr.com/
+
+----
+
+url_previous: http://momentile.tumblr.com/post/1092928599/doings-are-transpiring
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

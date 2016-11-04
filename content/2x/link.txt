@@ -1,0 +1,25 @@
+url_index: 105
+
+----
+
+url_long: https://www.wired.com/2010/08/web-heavies-send-a-love-letter-to-open-web-fonts/
+
+----
+
+url_previous: http://www.webmonkey.com/2010/08/web-heavies-send-a-love-letter-to-open-web-fonts/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

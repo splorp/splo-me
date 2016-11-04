@@ -1,0 +1,25 @@
+url_index: 108
+
+----
+
+url_long: https://twitter.com/gedeon/status/21846713348
+
+----
+
+url_previous: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

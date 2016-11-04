@@ -1,0 +1,25 @@
+url_index: 104
+
+----
+
+url_long: https://www.campaignmonitor.com/blog/email-marketing/2010/08/do-iframes-work-in-email/
+
+----
+
+url_previous: http://www.campaignmonitor.com/blog/post/3219/do-iframes-work-in-email/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
