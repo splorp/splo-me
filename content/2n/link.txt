@@ -2,7 +2,7 @@ url_index: 95
 
 ----
 
-url_long: http://www.monkeyloverecords.com/artists/jellica.aspx
+url_long: https://jellica.bandcamp.com/
 
 ----
 
