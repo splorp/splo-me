@@ -4,16 +4,16 @@ files:
   sortable: true
 fields:
   title:
-    label: Title
+    label: Shortcode
     type:  text
   url_index:
-    label: Index
+    label: Index (Lessn)
     type:  text
   url_long:
-    label: Current URI
+    label: Current URL
     type:  text
   url_prev:
-    label: Original URI
+    label: Previous URL
     type:  text
   http_code:
     label: HTTP Code
