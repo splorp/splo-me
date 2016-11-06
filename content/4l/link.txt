@@ -1,0 +1,25 @@
+url_index: 165
+
+----
+
+url_long: https://www.fastcodesign.com/1662569/infographic-of-the-day-a-visual-dictionary-for-type-fans
+
+----
+
+url_prev: http://www.fastcodesign.com/1662569/infographic-of-the-day-a-visual-dictionary-for-type-fans
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

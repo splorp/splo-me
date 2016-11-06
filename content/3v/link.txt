@@ -1,0 +1,25 @@
+url_index: 139
+
+----
+
+url_long: http://web.archive.org/web/20051220092329/http://blog.veer.com/archives/000849.html
+
+----
+
+url_prev: http://ideas.veer.com/post/849#comment_comment_982
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

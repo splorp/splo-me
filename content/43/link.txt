@@ -1,0 +1,25 @@
+url_index: 147
+
+----
+
+url_long: http://trilogy-news.blogspot.com/2010/10/1000-words.html
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

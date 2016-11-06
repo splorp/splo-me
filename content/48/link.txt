@@ -1,0 +1,25 @@
+url_index: 152
+
+----
+
+url_long: http://web.archive.org/web/20111219215422/http://www.buyolympia.com/q/Item=yellow-owl-1980-camera
+
+----
+
+url_prev: http://www.buyolympia.com/q/Item=yellow-owl-1980-camera
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
