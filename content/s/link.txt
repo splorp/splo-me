@@ -2,11 +2,11 @@ url_index: 28
 
 ----
 
-url_long: http://maps.google.ca/maps/place?cid=15550523848811480942&q=1-800-gotjunk&hl=en&view=feature&mcsrc=detailed_reviews&num=10&start=0&ved=0CFUQtQU&sa=X&ei=m1HLS6brEYHIMqXl4akK
+url_long: https://goo.gl/maps/H4yeaBB3MU72
 
 ----
 
-url_prev: 
+url_prev: http://maps.google.ca/maps/place?cid=15550523848811480942&q=1-800-gotjunk&hl=en&view=feature&mcsrc=detailed_reviews&num=10&start=0&ved=0CFUQtQU&sa=X&ei=m1HLS6brEYHIMqXl4akK
 
 ----
 

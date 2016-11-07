@@ -2,11 +2,11 @@ url_index: 29
 
 ----
 
-url_long: http://archives.cbc.ca/arts_entertainment/humour/clips/16241/
+url_long: http://www.cbc.ca/archives/entry/david-lettermans-sharp-humour
 
 ----
 
-url_prev: 
+url_prev: http://archives.cbc.ca/arts_entertainment/humour/clips/16241/
 
 ----
 

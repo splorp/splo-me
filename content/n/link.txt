@@ -2,11 +2,11 @@ url_index: 23
 
 ----
 
-url_long: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
+url_long: https://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
 
 ----
 
-url_prev: 
+url_prev: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
 
 ----
 

@@ -2,11 +2,11 @@ url_index: 33
 
 ----
 
-url_long: http://www.fontspring.com/foundry/fontsite
+url_long: https://www.fontspring.com/foundry/fontsite
 
 ----
 
-url_prev: 
+url_prev: http://www.fontspring.com/foundry/fontsite
 
 ----
 

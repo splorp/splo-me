@@ -2,11 +2,11 @@ url_index: 32
 
 ----
 
-url_long: http://twitter.com/getcloudapp/statuses/12843178446
+url_long: https://twitter.com/cloudapp/status/12843178446
 
 ----
 
-url_prev: 
+url_prev: http://twitter.com/getcloudapp/statuses/12843178446
 
 ----
 

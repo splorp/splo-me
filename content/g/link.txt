@@ -2,11 +2,11 @@ url_index: 16
 
 ----
 
-url_long: http://www.chittygen11.com/index2.html
+url_long: http://web.archive.org/web/20071215012835/http://chittygen11.com/index2.html
 
 ----
 
-url_prev: 
+url_prev: http://www.chittygen11.com/index2.html
 
 ----
 

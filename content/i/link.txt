@@ -2,11 +2,11 @@ url_index: 18
 
 ----
 
-url_long: http://www.tylergaw.com/www/lab/themanfromhollywood/
+url_long: http://web.archive.org/web/20100411213048/http://www.tylergaw.com/www/lab/themanfromhollywood/
 
 ----
 
-url_prev: 
+url_prev: http://www.tylergaw.com/www/lab/themanfromhollywood/
 
 ----
 

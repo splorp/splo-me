@@ -2,11 +2,11 @@ url_index: 20
 
 ----
 
-url_long: http://typophile.com/node/1002#comment-7512
+url_long: http://web.archive.org/web/20080924093316/http://www.typophile.com/node/1002#comment-7512
 
 ----
 
-url_prev: 
+url_prev: http://typophile.com/node/1002#comment-7512
 
 ----
 

@@ -2,11 +2,11 @@ url_index: 34
 
 ----
 
-url_long: http://twitter.com/Malarkey/status/12850032347
+url_long: https://twitter.com/Malarkey/status/12850032347
 
 ----
 
-url_prev: 
+url_prev: http://twitter.com/Malarkey/status/12850032347
 
 ----
 

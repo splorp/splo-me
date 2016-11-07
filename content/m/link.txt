@@ -2,11 +2,11 @@ url_index: 22
 
 ----
 
-url_long: http://www.erictabuchi.fr/index.php?/images/alphabet-truck/
+url_long: http://www.erictabuchi.com/index.php?/images/alphabet-truck/
 
 ----
 
-url_prev: 
+url_prev: http://www.erictabuchi.fr/index.php?/images/alphabet-truck/
 
 ----
 

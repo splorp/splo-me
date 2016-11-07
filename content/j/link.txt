@@ -2,11 +2,11 @@ url_index: 19
 
 ----
 
-url_long: http://apiwiki.twitter.com/ChirpUserStreams
+url_long: https://dev.twitter.com/overview/api
 
 ----
 
-url_prev: 
+url_prev: http://apiwiki.twitter.com/ChirpUserStreams
 
 ----
 
