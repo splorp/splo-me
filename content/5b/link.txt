@@ -1,0 +1,25 @@
+url_index: 191
+
+----
+
+url_long: http://web.archive.org/web/20110820231321/http://frontispiece.org/
+
+----
+
+url_prev: http://frontispiece.org/2010/11/24/frontispiece-0-2a/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

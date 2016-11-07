@@ -1,0 +1,25 @@
+url_index: 187
+
+----
+
+url_long: http://web.archive.org/web/20121028110729/http://www.itcfonts.com/Impressions/sample.htm
+
+----
+
+url_prev: http://www.itcfonts.com/Impressions/sample.htm
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

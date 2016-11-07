@@ -1,0 +1,25 @@
+url_index: 189
+
+----
+
+url_long: http://www.computinghistory.org.uk/det/5406/Microsoft-Windows-launched/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,0 +1,25 @@
+url_index: 177
+
+----
+
+url_long: http://web.archive.org/web/20101129145240/http://www.princessauto.com/workshop/garage/shop-organization/storage/8257750-24-bin-storage-rack
+
+----
+
+url_prev: http://www.princessauto.com/workshop/garage/shop-organization/storage/8257750-24-bin-storage-rack
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

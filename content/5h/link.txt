@@ -1,0 +1,25 @@
+url_index: 197
+
+----
+
+url_long: https://www.etsy.com/listing/51786041/canada-oh-canada-vintage-canadian-felt
+
+----
+
+url_prev: http://www.etsy.com/listing/51786041/canada-oh-canada-vintage-canadian-felt
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

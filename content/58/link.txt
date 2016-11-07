@@ -1,0 +1,25 @@
+url_index: 188
+
+----
+
+url_long: https://twitter.com/nenshi/status/5391427064299520
+
+----
+
+url_prev: https://twitter.com/#!/nenshi/status/5391427064299520
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

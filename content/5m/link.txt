@@ -1,0 +1,25 @@
+url_index: 202
+
+----
+
+url_long: https://www.chank.com/font-Liquorstore
+
+----
+
+url_prev: https://www.chank.com/shop/detail/4/fonts/10/liquorstore_family/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

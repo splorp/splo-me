@@ -1,0 +1,27 @@
+url_index: 190
+
+----
+
+url_long: http://web.archive.org/web/20141025210632/http://search.veer.com/FAN2036157
+
+----
+
+url_prev: http://marketplace.veer.com/images/FAN2036157
+
+----
+
+http_code: 301
+
+----
+
+Text: Here’s an alternate source for a better version of the original image, since Corbis totally fucked up legacy redirects on the Veer site.
+
+http://www.agefotostock.com/age/en/Stock-Images/Royalty-Free/FNC-FAN2036157
+
+----
+
+Tags: 
+
+----
+
+Title: 
