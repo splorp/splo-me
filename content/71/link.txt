@@ -1,0 +1,25 @@
+url_index: 253
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-shoulder-check/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

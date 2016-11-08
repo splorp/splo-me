@@ -1,0 +1,25 @@
+url_index: 250
+
+----
+
+url_long: https://web.archive.org/web/20110721054852/http://www2.citycenter.com/luxury_las_vegas_condos/default.aspx?link=veer
+
+----
+
+url_prev: http://www2.citycenter.com/luxury_las_vegas_condos/default.aspx?link=veer
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

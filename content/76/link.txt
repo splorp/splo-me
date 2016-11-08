@@ -1,0 +1,25 @@
+url_index: 258
+
+----
+
+url_long: http://www.computinghistory.org.uk/det/5447/Sinclair-ZX81-Lanuched
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

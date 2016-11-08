@@ -1,0 +1,25 @@
+url_index: 237
+
+----
+
+url_long: http://web.archive.org/web/20110131205110/http://5typos.net/post/2969655859/from-messagepad-to-ipad-a-love-story
+
+----
+
+url_prev: http://5typos.net/post/2969655859/from-messagepad-to-ipad-a-love-story
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

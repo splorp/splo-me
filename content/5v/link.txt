@@ -1,0 +1,25 @@
+url_index: 211
+
+----
+
+url_long: https://web.archive.org/web/20161107033516/http://www.ebay.com/itm/162234176404
+
+----
+
+url_prev: http://cgi.ebay.com/IMAGE-CLUB-SOFTWARE-CATALOG-October-1996-COMPUTER-Rare-/150522722229?pt=LH_DefaultDomain_0&hash=item230bda77b5#ht_484wt_922
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

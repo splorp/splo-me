@@ -1,0 +1,25 @@
+url_index: 232
+
+----
+
+url_long: http://www.pda-soft.de/pda-soft__no_frames_.html#en_Hardware
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

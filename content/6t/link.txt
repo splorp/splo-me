@@ -1,0 +1,25 @@
+url_index: 245
+
+----
+
+url_long: http://www.businessinsider.com/smartphone-bigger-than-pc-market-2011-2
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

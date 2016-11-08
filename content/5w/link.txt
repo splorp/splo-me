@@ -1,0 +1,25 @@
+url_index: 212
+
+----
+
+url_long: http://www.michaels.com/10343301.html
+
+----
+
+url_prev: http://www.michaels.com/49-Wire-Bright/bd0643,default,pd.html?cgid=products-beads-stringing-wire&start=10
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

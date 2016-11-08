@@ -1,0 +1,25 @@
+url_index: 222
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-janus-and-moxie/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

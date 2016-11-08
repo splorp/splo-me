@@ -1,0 +1,25 @@
+url_index: 254
+
+----
+
+url_long: http://www.porchez.com/article/634/doyald-young-1926-2011
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

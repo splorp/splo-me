@@ -1,0 +1,25 @@
+url_index: 244
+
+----
+
+url_long: http://www.fileformat.info/info/unicode/char/1f4a9/fontsupport.htm
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

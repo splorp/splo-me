@@ -1,0 +1,25 @@
+url_index: 235
+
+----
+
+url_long: http://www.myfonts.com/fonts/marksimonson/proxima-nova-soft/
+
+----
+
+url_prev: http://new.myfonts.com/fonts/marksimonson/proxima-nova-soft/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

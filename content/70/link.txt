@@ -1,0 +1,25 @@
+url_index: 252
+
+----
+
+url_long: https://www.flickr.com/groups/foundtypesxsw2009/
+
+----
+
+url_prev: http://www.flickr.com/groups/foundtypesxsw2009/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
