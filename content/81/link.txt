@@ -1,0 +1,25 @@
+url_index: 289
+
+----
+
+url_long: https://www.google.ca/search?q=%22google+before+you+tweet%22
+
+----
+
+url_prev: http://www.google.ca/search?q=%22google+before+you+tweet%22
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

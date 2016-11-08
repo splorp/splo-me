@@ -1,0 +1,25 @@
+url_index: 294
+
+----
+
+url_long: http://web.archive.org/web/20111116202924/http://www.ill-studio.com/works/typography/136-penguin-type.htm
+
+----
+
+url_prev: http://ill-studio.com/works/typography/136-penguin-type.htm
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

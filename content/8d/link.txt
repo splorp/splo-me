@@ -1,0 +1,25 @@
+url_index: 301
+
+----
+
+url_long: http://uppercasemagazine.com/blog/2011/4/19/theres-an-app-for-that.html
+
+----
+
+url_prev: http://itunes.apple.com/ca/app/work-life-2-the-uppercase/id430776018
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

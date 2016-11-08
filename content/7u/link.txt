@@ -1,0 +1,25 @@
+url_index: 282
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-thanks-for-all-the-fish/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

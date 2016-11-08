@@ -1,0 +1,25 @@
+url_index: 290
+
+----
+
+url_long: https://www.technologyreview.com/s/423626/a-programmer-explains-why-android-apps-are-ugly/
+
+----
+
+url_prev: http://www.technologyreview.com/blog/mimssbits/26647/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
