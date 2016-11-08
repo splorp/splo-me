@@ -1,0 +1,25 @@
+url_index: 265
+
+----
+
+url_long: https://www.mcsweeneys.net/articles/chaucer-tweets-the-south-by-southwest-festival
+
+----
+
+url_prev: http://www.mcsweeneys.net/2010/3/18roy.html
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

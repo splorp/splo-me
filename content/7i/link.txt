@@ -1,0 +1,25 @@
+url_index: 270
+
+----
+
+url_long: https://archive.org/details/bitsavers_cogarCogary_5183180
+
+----
+
+url_prev: http://cgi.ebay.com/COGAR-SYSTEM-4-SYSTEM-SUMMARY-1972-/320670444540?pt=LH_DefaultDomain_0&hash=item4aa972abfc#ht_1847wt_1141
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
