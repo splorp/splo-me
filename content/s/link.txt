@@ -2,7 +2,7 @@ url_index: 28
 
 ----
 
-url_long: https://goo.gl/maps/H4yeaBB3MU72
+url_long: https://www.google.ca/maps/place/1-800-GOT-JUNK%3F+Calgary/@51.6745387,-114.22859,8z/data=!3m1!4b1!4m5!3m4!1s0x53716ec2a8002b21:0xc8ac943b8d6b086c!8m2!3d51.085286!4d-114.179261?hl=en
 
 ----
 
