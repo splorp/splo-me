@@ -1,0 +1,25 @@
+url_index: 333
+
+----
+
+url_long: http://web.archive.org/web/20131014113104/http://typophile.com/node/2043#comment-16169
+
+----
+
+url_prev: http://www.typophile.com/node/2043#comment-16169
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

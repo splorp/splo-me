@@ -1,0 +1,25 @@
+url_index: 323
+
+----
+
+url_long: http://fury.com/2011/06/my-guesses-on-the-huge-changes-apple-will-unveil-at-wwdc/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

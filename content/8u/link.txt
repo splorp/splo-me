@@ -1,0 +1,25 @@
+url_index: 318
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-memento/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

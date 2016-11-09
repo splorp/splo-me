@@ -1,0 +1,25 @@
+url_index: 325
+
+----
+
+url_long: https://wordpress.org/support/topic/cannot-redeclare-submit_button/
+
+----
+
+url_prev: http://wordpress.org/support/topic/cannot-redeclare-submit_button?replies=1
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

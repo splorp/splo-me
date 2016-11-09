@@ -1,0 +1,25 @@
+url_index: 306
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-mega-may/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

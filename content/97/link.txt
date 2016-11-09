@@ -1,0 +1,25 @@
+url_index: 331
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-quiet-riot/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

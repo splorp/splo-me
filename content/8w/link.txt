@@ -1,0 +1,25 @@
+url_index: 320
+
+----
+
+url_long: http://myapplenewton.blogspot.com/2011/05/twittering-with-my-apple-newton.html
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

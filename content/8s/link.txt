@@ -1,0 +1,25 @@
+url_index: 316
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-lenny-bruce-is-not-afraid/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

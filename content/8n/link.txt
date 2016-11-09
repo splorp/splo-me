@@ -1,0 +1,25 @@
+url_index: 311
+
+----
+
+url_long: https://notes.pinboard.in/u:splorp/62c075d9acd055663912/
+
+----
+
+url_prev: http://notes.pinboard.in/u:splorp/62c075d9acd055663912/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

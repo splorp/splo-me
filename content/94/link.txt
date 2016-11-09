@@ -1,0 +1,25 @@
+url_index: 328
+
+----
+
+url_long: http://www.typecon.com/archives/369
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

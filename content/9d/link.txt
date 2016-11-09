@@ -1,0 +1,25 @@
+url_index: 337
+
+----
+
+url_long: https://www.fastcompany.com/1757999/typecon
+
+----
+
+url_prev: http://www.fastcompany.com/magazine/157/typecon-2011-new-orleans
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
