@@ -8,4 +8,7 @@ Boom.
 
 ## Changes
 
-+ Data migration in progress
++ Migrated data from MySQL export to Kirby
++ Tested all links for staleness and bitrot
++ Updated functioning links and saved them in the [Internet Archive](http://archive.org/web/)
++ Replaced dead links with Internet Archive versions
