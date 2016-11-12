@@ -1,0 +1,25 @@
+url_index: 369
+
+----
+
+url_long: https://www.linotype.com/6480/grant-hutchinson.html
+
+----
+
+url_prev: http://www.linotype.com/6480/granthutchinson.html
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

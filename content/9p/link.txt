@@ -1,0 +1,25 @@
+url_index: 349
+
+----
+
+url_long: http://www.shirt-pocket.com/SuperDuper/SuperDuperDescription.html
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

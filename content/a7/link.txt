@@ -1,0 +1,25 @@
+url_index: 367
+
+----
+
+url_long: https://web.archive.org/web/20111022065934/http://www.merrell.com/CA/en-CA/Product.mvc.aspx/23696M/0/Mens/Pathway-Moc-Canvas?dimensions=0
+
+----
+
+url_prev: http://www.merrell.com/CA/en-CA/Product.mvc.aspx/23696M/0/Mens/Pathway-Moc-Canvas?dimensions=0
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

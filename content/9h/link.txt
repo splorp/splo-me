@@ -1,0 +1,25 @@
+url_index: 341
+
+----
+
+url_long: http://blog.minigroup.com/post/7535209831/in-lots-of-groups-use-folders-to-stay-focused
+
+----
+
+url_prev: http://minigroup.tumblr.com/post/7535209831/stay-focused-with-new-group-organization-features
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

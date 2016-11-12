@@ -1,0 +1,25 @@
+url_index: 344
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-the-l-word/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

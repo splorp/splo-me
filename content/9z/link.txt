@@ -1,0 +1,25 @@
+url_index: 359
+
+----
+
+url_long: http://web.archive.org/web/20121013121714/http://www.ligatureloopandstem.com/product/final-flight-lesson-plan
+
+----
+
+url_prev: http://www.ligatureloopandstem.com/product/final-flight-lesson-plan
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
