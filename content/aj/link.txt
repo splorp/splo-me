@@ -1,0 +1,25 @@
+url_index: 379
+
+----
+
+url_long: https://twitter.com/search?q=gowalla%20create%20spot
+
+----
+
+url_prev: https://mobile.twitter.com/#!/search/gowalla%20create%20spot
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,0 +1,25 @@
+url_index: 402
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-zapfed/
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,0 +1,25 @@
+url_index: 408
+
+----
+
+url_long: http://blog.extensis.com/font-compliance/an-interview-with-intellectual-property-law-expert-frank-martinez.php
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

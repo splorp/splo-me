@@ -1,0 +1,25 @@
+url_index: 415
+
+----
+
+url_long: https://www.google.com/maps/@51.0584785,-114.0073555,3a,75y,14.06h,93.11t/data=!3m6!1e1!3m4!1s4s2f5oNgRK5eOzHhV3RDRA!2e0!7i13312!8i6656?hl=en-US
+
+----
+
+url_prev: https://www.google.com/maps/place/Mayland+Heights+Elementary+School/@51.058479,-114.007241,3a,75y,0.93h,90t/data=!3m4!1e1!3m2!1sxY_MVqdcfsEnIXNVKBNnMQ!2e0!4m2!3m1!1s0x5371652d01ca3d9b:0x5f7026d7df7a2232!6m1!1e1?hl=en-US
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

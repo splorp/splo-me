@@ -1,0 +1,25 @@
+url_index: 407
+
+----
+
+url_long: http://www.exquisitetweets.com/tweets?eids=nzuH0t3ec8.nzwm1R6yZg.nzwxAqOQmW.nzwJFT5pym.nzwOAP6kbA.nzwRKNQRLa.nzwUjeRq3M.nzwWTN84Yu.nzwXXgFLO1.nzw0zqJLNZ.nzw0ZfnPlQ.nzxbtefiVh.nzxcSutM2S.nzxhdRe0WG.nzxDPqd8Fg.nzDhaJUoKr.nzDqqySDyD.nzDtEaRqBo.nzD0G53Tqv.nzG3RKEZoG.nzG6LhWI4y.nzG93X9wiX.nzHaBoySXY.nzHdDW2q04.nzHep2CV6y.nzHhWNXSvs.nzHjVmZgCz.nzHl3bF0Kc.nzHmzPPAmj.nzHnf5M7JD.nzHqHrCbkb.nzHrqgOM33.nzHryQbRuK.nzHtrJeCbJ.nzHuwl8Z8E.nzHvPWGxiv.nzHxupjksu.nzHzsnqOs1.nzHz5cdFp6.nzHDfUwpgb.nzHD1fg85c.nzHIeFymrc.nzHMy7xNf3.nzHQHqK6r6.nzHSgL2gRG.nzHTX5u7VI.nzHWsexCCb.nzHXHYD2fA.nzHXRf0WUm.nzH38DG2Fx.nzH5FhdhcW.nzH8kNCX7I.nzH85j8DE4.nzIaiwZnC8.nzInFX1PBk.nzIo7Nvfy0.nzIqjZk2EK.nzIq2U4l7Q.nzIzD9Yc2f.nzJh0b6gKW
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

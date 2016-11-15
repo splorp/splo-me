@@ -1,0 +1,25 @@
+url_index: 426
+
+----
+
+url_long: http://www.tgimboej.org/Box_Code:_Prairie_Oyster_2
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,0 +1,25 @@
+url_index: 389
+
+----
+
+url_long: http://web.archive.org/web/20121230043412/http://www.ms-studio.com/FontSales/rastergotcond.html
+
+----
+
+url_prev: http://www.ms-studio.com/FontSales/rastergotcond.html
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

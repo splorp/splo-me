@@ -1,0 +1,25 @@
+url_index: 403
+
+----
+
+url_long: https://www.macobserver.com/tmo/article/Ever_See_An_Apple_IIc_LCD_Display_Theres_One_On_eBay_With_Pics/
+
+----
+
+url_prev: http://www.macobserver.com/tmo/article/Ever_See_An_Apple_IIc_LCD_Display_Theres_One_On_eBay_With_Pics/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

@@ -1,0 +1,25 @@
+url_index: 391
+
+----
+
+url_long: http://web.archive.org/web/20120121101345/http://www.calgaryherald.com/business/Veer+shutting+down+Calgary+office/5555785/story.html
+
+----
+
+url_prev: http://www.calgaryherald.com/business/Veer+shutting+down+Calgary+office/5555785/story.html
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

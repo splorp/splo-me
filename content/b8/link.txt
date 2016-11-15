@@ -1,0 +1,25 @@
+url_index: 404
+
+----
+
+url_long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0387118000650043
+
+----
+
+url_prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0387118000650043
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

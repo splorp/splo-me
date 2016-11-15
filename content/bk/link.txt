@@ -1,0 +1,25 @@
+url_index: 416
+
+----
+
+url_long: http://web.archive.org/web/20141026081058/http://www.dipity.com/cmclellan/The-History-of-Tablet-Computers/
+
+----
+
+url_prev: http://www.dipity.com/cmclellan/The-History-of-Tablet-Computers/
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

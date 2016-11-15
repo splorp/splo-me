@@ -1,0 +1,26 @@
+url_index: 392
+
+----
+
+url_long: http://myapplenewton.blogspot.ca/2012/12/apple-newton-1-page-beginners-guide.html
+
+
+----
+
+url_prev: http://myapplenewton.blogspot.com/2010/08/apple-newton-1-page-beginners-guide.html
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 

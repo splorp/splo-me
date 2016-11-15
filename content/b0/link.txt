@@ -1,0 +1,26 @@
+url_index: 396
+
+----
+
+url_long: http://typedia.com/blog/post/type-news-base/
+
+
+----
+
+url_prev: 
+
+----
+
+http_code: 301
+
+----
+
+Text: 
+
+----
+
+Tags: 
+
+----
+
+Title: 
