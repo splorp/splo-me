@@ -2,11 +2,11 @@ url_index: 92
 
 ----
 
-url_long: http://www.emigre.com/CatalogHistoria001.php
+url_long: http://web.archive.org/web/20160814055816/http://www.emigre.com:80/CatalogHistoria001.php
 
 ----
 
-url_prev: 
+url_prev: http://www.emigre.com/CatalogHistoria001.php
 
 ----
 
