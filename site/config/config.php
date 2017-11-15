@@ -22,8 +22,6 @@ http://getkirby.com/docs/advanced/options
 
 */
 
-c::set('panel.install', true);
-
 /*
 
 ---------------------------------------
