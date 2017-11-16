@@ -3,19 +3,14 @@
 /*
 
 ---------------------------------------
-License Setup
+Kirby License
 ---------------------------------------
 
-Please add your license key, which you've received
-via email after purchasing Kirby on http://getkirby.com/buy
-
-It is not permitted to run a public website without a
-valid license key. Please read the End User License Agreement
-for more information: http://getkirby.com/license
+http://getkirby.com/license
 
 */
 
-c::set('license', 'K2-PERSONAL-e9c0976787a5300c858775360ee3d722');
+@include 'license.php';
 
 /*
 
@@ -23,12 +18,26 @@ c::set('license', 'K2-PERSONAL-e9c0976787a5300c858775360ee3d722');
 Kirby Configuration
 ---------------------------------------
 
-By default you don't have to configure anything to
-make Kirby work. For more fine-grained configuration
-of the system, please check out http://getkirby.com/docs/advanced/options
+http://getkirby.com/docs/advanced/options
 
 */
 
-c::set('panel.install', true);
+/*
+
+---------------------------------------
+Plugin Configuration
+---------------------------------------
+
+*/
+
 c::set('cachebuster', true);
-c::set('debug', true);
+
+/*
+
+---------------------------------------
+Debug Mode
+---------------------------------------
+
+*/
+
+c::set('debug', false);
