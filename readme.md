@@ -12,3 +12,8 @@ Boom.
 + Tested all links for staleness and bitrot
 + Updated functioning links and saved them in the [Internet Archive](http://archive.org/web/)
 + Replaced dead links with Internet Archive versions
+
+## To Do
+
++ Web frontend for adding and editing links
++ Ability to create custom short links
