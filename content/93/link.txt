@@ -2,7 +2,7 @@ url_index: 327
 
 ----
 
-url_long: http://web.archive.org/web/20140502163544/http://wireandtwine.com/store/products/incantor.html
+url_long: http://web.archive.org/web/20140502163544/wireandtwine.com/store/products/incantor.html
 
 ----
 

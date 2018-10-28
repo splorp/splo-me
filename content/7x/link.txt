@@ -2,7 +2,7 @@ url_index: 285
 
 ----
 
-url_long: http://web.archive.org/web/20110626131106/http://www.commodoreusa.net/CUSA_Amiga1000.aspx
+url_long: http://web.archive.org/web/20110626131106/www.commodoreusa.net/CUSA_Amiga1000.aspx
 
 ----
 

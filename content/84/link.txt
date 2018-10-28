@@ -2,7 +2,7 @@ url_index: 292
 
 ----
 
-url_long: http://web.archive.org/web/20111104215114/http://goincase.com/this/the-impossible-project/
+url_long: http://web.archive.org/web/20111104215114/goincase.com/this/the-impossible-project/
 
 ----
 

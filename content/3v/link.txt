@@ -2,7 +2,7 @@ url_index: 139
 
 ----
 
-url_long: http://web.archive.org/web/20051220092329/http://blog.veer.com/archives/000849.html
+url_long: http://web.archive.org/web/20051220092329/blog.veer.com/archives/000849.html
 
 ----
 

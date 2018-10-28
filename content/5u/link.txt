@@ -2,7 +2,7 @@ url_index: 210
 
 ----
 
-url_long: http://quietube.com/v.php/http://www.youtube.com/watch?v=TmhUBOvQ3wg
+url_long: http://quietube.com/v.php/www.youtube.com/watch?v=TmhUBOvQ3wg
 
 ----
 

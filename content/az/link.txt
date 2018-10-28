@@ -2,7 +2,7 @@ url_index: 395
 
 ----
 
-url_long: http://web.archive.org/web/20121120091442/http://www.tuneupmedia.com/blog/index.php/2011/06/do-you-have-what-it-takes-to-join-our-street-team/
+url_long: http://web.archive.org/web/20121120091442/www.tuneupmedia.com/blog/index.php/2011/06/do-you-have-what-it-takes-to-join-our-street-team/
 
 
 ----

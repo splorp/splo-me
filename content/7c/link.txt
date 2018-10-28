@@ -2,7 +2,7 @@ url_index: 264
 
 ----
 
-url_long: http://web.archive.org/web/20150323205235/http://www.myfonts.com/fonts/sudtipos/fiance/
+url_long: http://web.archive.org/web/20150323205235/www.myfonts.com/fonts/sudtipos/fiance/
 
 ----
 

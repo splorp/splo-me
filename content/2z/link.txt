@@ -6,7 +6,7 @@ url_long: http://www.fontshop.com/fonts/designer/grant_hutchinson/
 
 ----
 
-url_prev: https://web.archive.org/web/20150913072530/https://www.fontshop.com/designers/grant-hutchinson/
+url_prev: https://web.archive.org/web/20150913072530/www.fontshop.com/designers/grant-hutchinson/
 
 ----
 

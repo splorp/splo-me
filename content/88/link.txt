@@ -2,7 +2,7 @@ url_index: 296
 
 ----
 
-url_long: http://web.archive.org/web/20110418015056/http://webby.aol.com/media_types/mobile-web?focused_on_category=882#cat_id_882
+url_long: http://web.archive.org/web/20110418015056/webby.aol.com/media_types/mobile-web?focused_on_category=882#cat_id_882
 
 ----
 

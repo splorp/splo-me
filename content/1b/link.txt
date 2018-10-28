@@ -2,7 +2,7 @@ url_index: 47
 
 ----
 
-url_long: http://web.archive.org/web/20110105160625/http://panic.com/audion/gallery/previews/abeshmoigle.jpg
+url_long: http://web.archive.org/web/20110105160625/panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 

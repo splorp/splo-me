@@ -2,7 +2,7 @@ url_index: 213
 
 ----
 
-url_long: https://web.archive.org/web/20110707235222/http://www.barebones.com/support/bbedit/arch_bbedit962.html
+url_long: https://web.archive.org/web/20110707235222/www.barebones.com/support/bbedit/arch_bbedit962.html
 
 ----
 

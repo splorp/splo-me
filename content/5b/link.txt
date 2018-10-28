@@ -2,7 +2,7 @@ url_index: 191
 
 ----
 
-url_long: http://web.archive.org/web/20110820231321/http://frontispiece.org/
+url_long: http://web.archive.org/web/20110820231321/frontispiece.org/
 
 ----
 

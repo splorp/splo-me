@@ -2,7 +2,7 @@ url_index: 126
 
 ----
 
-url_long: http://web.archive.org/web/20100917040916/http://agilewebsolutions.com/products/1Password/versions#v30750
+url_long: http://web.archive.org/web/20100917040916/agilewebsolutions.com/products/1Password/versions#v30750
 
 ----
 

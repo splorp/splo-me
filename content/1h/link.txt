@@ -2,7 +2,7 @@ url_index: 53
 
 ----
 
-url_long: http://web.archive.org/web/20100517120045/http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
+url_long: http://web.archive.org/web/20100517120045/simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
 
 ----
 

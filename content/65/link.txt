@@ -2,7 +2,7 @@ url_index: 221
 
 ----
 
-url_long: http://web.archive.org/web/20120815155157/http://developer.apple.com/library/mac/#/web/20120815155207/http://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AppleHIGuidelines/Intro/Intro.html#//apple_ref/doc/uid/20000957
+url_long: http://web.archive.org/web/20120815155157/developer.apple.com/library/mac/#/web/20120815155207/developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AppleHIGuidelines/Intro/Intro.html#//apple_ref/doc/uid/20000957
 
 ----
 

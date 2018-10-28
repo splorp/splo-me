@@ -2,7 +2,7 @@ url_index: 123
 
 ----
 
-url_long: http://web.archive.org/web/20110105165835/http://www.atypi.org/news_tool/news_rss_html?newsid=587
+url_long: http://web.archive.org/web/20110105165835/www.atypi.org/news_tool/news_rss_html?newsid=587
 
 ----
 

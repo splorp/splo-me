@@ -2,7 +2,7 @@ url_index: 151
 
 ----
 
-url_long: http://web.archive.org/web/20111219215417/http://www.buyolympia.com/q/Item=yellow-owl-1970-camera
+url_long: http://web.archive.org/web/20111219215417/www.buyolympia.com/q/Item=yellow-owl-1970-camera
 
 ----
 

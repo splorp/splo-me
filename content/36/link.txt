@@ -2,7 +2,7 @@ url_index: 114
 
 ----
 
-url_long: http://web.archive.org/web/20100915001641/http://closing.vox.com/
+url_long: http://web.archive.org/web/20100915001641/closing.vox.com/
 
 ----
 

@@ -2,7 +2,7 @@ url_index: 6
 
 ----
 
-url_long: http://web.archive.org/web/20100813151505/http://shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
+url_long: http://web.archive.org/web/20100813151505/shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
 
 ----
 

@@ -2,7 +2,7 @@ url_index: 46
 
 ----
 
-url_long: http://web.archive.org/web/20120603065315/http://blogger2wordpress.appspot.com/
+url_long: http://web.archive.org/web/20120603065315/blogger2wordpress.appspot.com/
 
 ----
 

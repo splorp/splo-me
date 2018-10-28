@@ -2,7 +2,7 @@ url_index: 200
 
 ----
 
-url_long: http://web.archive.org/web/20130527231252/http://www.jrsnbarn.com/does-anybody-want-a-box-of-old-mac-software-m
+url_long: http://web.archive.org/web/20130527231252/www.jrsnbarn.com/does-anybody-want-a-box-of-old-mac-software-m
 
 ----
 

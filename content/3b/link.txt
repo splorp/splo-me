@@ -2,7 +2,7 @@ url_index: 119
 
 ----
 
-url_long: http://web.archive.org/web/20100922064153/http://momentile.tumblr.com/
+url_long: http://web.archive.org/web/20100922064153/momentile.tumblr.com/
 
 ----
 

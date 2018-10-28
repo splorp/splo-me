@@ -2,7 +2,7 @@ url_index: 70
 
 ----
 
-url_long: http://web.archive.org/web/20100703153353/http://www.flickr.com/help/stats/
+url_long: http://web.archive.org/web/20100703153353/www.flickr.com/help/stats/
 
 ----
 

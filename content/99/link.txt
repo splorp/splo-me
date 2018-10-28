@@ -2,7 +2,7 @@ url_index: 333
 
 ----
 
-url_long: http://web.archive.org/web/20131014113104/http://typophile.com/node/2043#comment-16169
+url_long: http://web.archive.org/web/20131014113104/typophile.com/node/2043#comment-16169
 
 ----
 

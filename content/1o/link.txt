@@ -2,7 +2,7 @@ url_index: 60
 
 ----
 
-url_long: http://web.archive.org/web/20101001114900/http://www.thepaulsmith.co.uk/iscrobblepremium
+url_long: http://web.archive.org/web/20101001114900/www.thepaulsmith.co.uk/iscrobblepremium
 
 ----
 

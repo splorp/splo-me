@@ -2,7 +2,7 @@ url_index: 319
 
 ----
 
-url_long: http://web.archive.org/web/20100502170442/http://www.westedequipment.com/Equipment/all_terrain/NODWELL%20RN400.htm
+url_long: http://web.archive.org/web/20100502170442/www.westedequipment.com/Equipment/all_terrain/NODWELL%20RN400.htm
 
 ----
 

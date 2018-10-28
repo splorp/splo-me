@@ -2,7 +2,7 @@ url_index: 169
 
 ----
 
-url_long: http://web.archive.org/web/19981202121731/http://product.info.apple.com/pr/press.releases/1997/q1/961028.pr.rel.msgpd2000.html
+url_long: http://web.archive.org/web/19981202121731/product.info.apple.com/pr/press.releases/1997/q1/961028.pr.rel.msgpd2000.html
 
 ----
 

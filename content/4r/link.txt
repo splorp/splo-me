@@ -2,7 +2,7 @@ url_index: 171
 
 ----
 
-url_long: http://web.archive.org/web/20100104090720/http://www.apple.com/ca/press/1998/02/NewtonDisco.html
+url_long: http://web.archive.org/web/20100104090720/www.apple.com/ca/press/1998/02/NewtonDisco.html
 
 ----
 

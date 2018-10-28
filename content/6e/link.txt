@@ -2,7 +2,7 @@ url_index: 230
 
 ----
 
-url_long: http://web.archive.org/web/20110121223435/http://www.bludot.com/blog/2010/12/pringles-as-design-object/
+url_long: http://web.archive.org/web/20110121223435/www.bludot.com/blog/2010/12/pringles-as-design-object/
 
 ----
 

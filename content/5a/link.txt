@@ -2,7 +2,7 @@ url_index: 190
 
 ----
 
-url_long: http://web.archive.org/web/20141025210632/http://search.veer.com/FAN2036157
+url_long: http://web.archive.org/web/20141025210632/search.veer.com/FAN2036157
 
 ----
 

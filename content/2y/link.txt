@@ -2,7 +2,7 @@ url_index: 106
 
 ----
 
-url_long: https://web.archive.org/web/20121015042649/http://www.ligatureloopandstem.com/product/lesson-plan-print
+url_long: https://web.archive.org/web/20121015042649/www.ligatureloopandstem.com/product/lesson-plan-print
 
 ----
 

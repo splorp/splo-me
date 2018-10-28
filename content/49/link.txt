@@ -2,7 +2,7 @@ url_index: 153
 
 ----
 
-url_long: http://web.archive.org/web/20020602021007/http://www.apple.com/pr/library/1997/q198/971020.pr.rel.msgpd2100.html
+url_long: http://web.archive.org/web/20020602021007/www.apple.com/pr/library/1997/q198/971020.pr.rel.msgpd2100.html
 
 ----
 

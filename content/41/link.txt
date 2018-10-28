@@ -2,7 +2,7 @@ url_index: 145
 
 ----
 
-url_long: http://web.archive.org/web/20130511154222/http://www.nypost.com/p/news/local/bronx/million_kuj8X4Z2VolVhXnCymfkvM
+url_long: http://web.archive.org/web/20130511154222/www.nypost.com/p/news/local/bronx/million_kuj8X4Z2VolVhXnCymfkvM
 
 ----
 

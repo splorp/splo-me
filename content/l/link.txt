@@ -2,7 +2,7 @@ url_index: 21
 
 ----
 
-url_long: http://web.archive.org/web/20120307205550/http://innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
+url_long: http://web.archive.org/web/20120307205550/innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
 
 ----
 

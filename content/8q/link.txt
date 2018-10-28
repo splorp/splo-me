@@ -2,7 +2,7 @@ url_index: 314
 
 ----
 
-url_long: http://web.archive.org/web/20110522001454/http://www.macworldme.net/2011/05/14/newton-messagepad-100-the-first-iphone/
+url_long: http://web.archive.org/web/20110522001454/www.macworldme.net/2011/05/14/newton-messagepad-100-the-first-iphone/
 
 ----
 

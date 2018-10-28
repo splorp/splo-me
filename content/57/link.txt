@@ -2,7 +2,7 @@ url_index: 187
 
 ----
 
-url_long: http://web.archive.org/web/20121028110729/http://www.itcfonts.com/Impressions/sample.htm
+url_long: http://web.archive.org/web/20121028110729/www.itcfonts.com/Impressions/sample.htm
 
 ----
 

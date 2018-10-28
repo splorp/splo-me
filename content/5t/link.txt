@@ -2,7 +2,7 @@ url_index: 209
 
 ----
 
-url_long: http://web.archive.org/web/20100504121711/http://www.thecamerastore.com/products/cameras/rangefinder-cameras/panasonic-gf1-body-black
+url_long: http://web.archive.org/web/20100504121711/www.thecamerastore.com/products/cameras/rangefinder-cameras/panasonic-gf1-body-black
 
 ----
 
