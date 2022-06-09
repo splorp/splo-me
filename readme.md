@@ -15,5 +15,6 @@ Boom.
 
 ## To Do
 
-+ Web frontend for adding and editing links
-+ Ability to create custom short links
++ Web frontend for creating and editing links
++ Functionality to create custom short links
++ Migrate site to Kirby 3
