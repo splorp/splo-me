@@ -1,16 +1,16 @@
-url_index: 296
+Url_index: 296
 
 ----
 
-url_long: http://web.archive.org/web/20110418015056/webby.aol.com/media_types/mobile-web?focused_on_category=882#cat_id_882
+Url_long: http://web.archive.org/web/20110418015056/webby.aol.com/media_types/mobile-web?focused_on_category=882#cat_id_882
 
 ----
 
-url_prev: http://webby.aol.com/media_types/mobile-web?focused_on_category=882#cat_id_882
+Url_prev: http://webby.aol.com/media_types/mobile-web?focused_on_category=882#cat_id_882
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

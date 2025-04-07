@@ -1,16 +1,16 @@
-url_index: 246
+Url_index: 246
 
 ----
 
-url_long: https://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
+Url_long: https://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
 
 ----
 
-url_prev: http://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
+Url_prev: http://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 229
+Url_index: 229
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-make-the-text-bigger/
+Url_long: http://typedia.com/blog/post/type-news-make-the-text-bigger/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

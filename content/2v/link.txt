@@ -1,16 +1,16 @@
-url_index: 103
+Url_index: 103
 
 ----
 
-url_long: http://web.archive.org/web/20100816035947/www.calgaryherald.com/Designer+lends+creativity+Corbis/3392734/story.html
+Url_long: http://web.archive.org/web/20100816035947/www.calgaryherald.com/Designer+lends+creativity+Corbis/3392734/story.html
 
 ----
 
-url_prev: http://www.calgaryherald.com/Designer+lends+creativity+Corbis/3392734/story.html
+Url_prev: http://www.calgaryherald.com/Designer+lends+creativity+Corbis/3392734/story.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

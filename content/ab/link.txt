@@ -1,16 +1,16 @@
-url_index: 371
+Url_index: 371
 
 ----
 
-url_long: https://www.flickr.com/photos/splorp/6107554206/#comment72157627596470204
+Url_long: https://www.flickr.com/photos/splorp/6107554206/#comment72157627596470204
 
 ----
 
-url_prev: http://www.flickr.com/photos/splorp/6107554206/#comment72157627596470204
+Url_prev: http://www.flickr.com/photos/splorp/6107554206/#comment72157627596470204
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 284
+Url_index: 284
 
 ----
 
-url_long: http://www.imaging-resource.com/NEWS/1032460933.html
+Url_long: http://www.imaging-resource.com/NEWS/1032460933.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

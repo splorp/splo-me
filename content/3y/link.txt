@@ -1,16 +1,16 @@
-url_index: 142
+Url_index: 142
 
 ----
 
-url_long: http://www.core77.com/posts/11744/the-type-coaster-from-crazy-idea-to-raging-success-in-two-months-11744
+Url_long: http://www.core77.com/posts/11744/the-type-coaster-from-crazy-idea-to-raging-success-in-two-months-11744
 
 ----
 
-url_prev: http://www.core77.com/blog/object_culture/the_type_coaster_from_crazy_idea_to_raging_success_in_two_months_11744.asp
+Url_prev: http://www.core77.com/blog/object_culture/the_type_coaster_from_crazy_idea_to_raging_success_in_two_months_11744.asp
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

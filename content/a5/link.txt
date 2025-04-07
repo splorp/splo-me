@@ -1,16 +1,16 @@
-url_index: 365
+Url_index: 365
 
 ----
 
-url_long: http://stevenf.soup.io/post/77197210/Running-Einstein
+Url_long: http://stevenf.soup.io/post/77197210/Running-Einstein
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

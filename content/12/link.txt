@@ -1,16 +1,16 @@
-url_index: 38
+Url_index: 38
 
 ----
 
-url_long: http://www.readabstracts.com/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
+Url_long: http://www.readabstracts.com/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
 
 ----
 
-url_prev: http://www.faqs.org/abstracts/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
+Url_prev: http://www.faqs.org/abstracts/Business-general/Apple-drops-Newton-an-idea-ahead-of-its-time-Apple-and-Power-Computing-expected-to-resolve-Macintosh.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

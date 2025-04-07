@@ -1,16 +1,16 @@
-url_index: 319
+Url_index: 319
 
 ----
 
-url_long: http://web.archive.org/web/20100502170442/www.westedequipment.com/Equipment/all_terrain/NODWELL%20RN400.htm
+Url_long: http://web.archive.org/web/20100502170442/www.westedequipment.com/Equipment/all_terrain/NODWELL%20RN400.htm
 
 ----
 
-url_prev: http://www.westedequipment.com/Equipment/all_terrain/NODWELL%20RN400.htm
+Url_prev: http://www.westedequipment.com/Equipment/all_terrain/NODWELL%20RN400.htm
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

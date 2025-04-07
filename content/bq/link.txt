@@ -1,16 +1,16 @@
-url_index: 422
+Url_index: 422
 
 ----
 
-url_long: https://github.com/shauninman/Lessn
+Url_long: https://github.com/shauninman/Lessn
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

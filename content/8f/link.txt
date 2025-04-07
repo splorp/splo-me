@@ -1,16 +1,16 @@
-url_index: 303
+Url_index: 303
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-but-tell-it-slant/
+Url_long: http://typedia.com/blog/post/type-news-but-tell-it-slant/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

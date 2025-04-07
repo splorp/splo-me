@@ -1,16 +1,16 @@
-url_index: 6
+Url_index: 6
 
 ----
 
-url_long: http://web.archive.org/web/20100813151505/shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
+Url_long: http://web.archive.org/web/20100813151505/shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
 
 ----
 
-url_prev: http://shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
+Url_prev: http://shop.supportwebstandards.com/product/support-web-standards-vinyl-stickers
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

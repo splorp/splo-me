@@ -1,16 +1,16 @@
-url_index: 328
+Url_index: 328
 
 ----
 
-url_long: http://www.typecon.com/archives/369
+Url_long: http://www.typecon.com/archives/369
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 349
+Url_index: 349
 
 ----
 
-url_long: http://www.shirt-pocket.com/SuperDuper/SuperDuperDescription.html
+Url_long: http://www.shirt-pocket.com/SuperDuper/SuperDuperDescription.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

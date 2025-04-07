@@ -1,16 +1,16 @@
-url_index: 63
+Url_index: 63
 
 ----
 
-url_long: http://woodtype.org/support/membership
+Url_long: http://woodtype.org/support/membership
 
 ----
 
-url_prev: http://www.woodtype.org/museum_information_membership.shtml
+Url_prev: http://www.woodtype.org/museum_information_membership.shtml
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

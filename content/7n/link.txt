@@ -1,16 +1,16 @@
-url_index: 275
+Url_index: 275
 
 ----
 
-url_long: https://dpulse.wazala.com/products/vile-evils-vive-le-vile-evil-disc-digital/
+Url_long: https://dpulse.wazala.com/products/vile-evils-vive-le-vile-evil-disc-digital/
 
 ----
 
-url_prev: http://dpulse-europe.com/store/categories/Vile-Evils/
+Url_prev: http://dpulse-europe.com/store/categories/Vile-Evils/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

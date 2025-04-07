@@ -1,16 +1,16 @@
-url_index: 247
+Url_index: 247
 
 ----
 
-url_long: http://explorationsintypography.com/first-edition/buy/
+Url_long: http://explorationsintypography.com/first-edition/buy/
 
 ----
 
-url_prev: http://explorationsintypography.com/buy/
+Url_prev: http://explorationsintypography.com/buy/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

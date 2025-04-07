@@ -1,16 +1,16 @@
-url_index: 356
+Url_index: 356
 
 ----
 
-url_long: https://www.google.ca/maps?saddr=Milwaukee,+WI,+USA
+Url_long: https://www.google.ca/maps?saddr=Milwaukee,+WI,+USA
 
 ----
 
-url_prev: http://maps.google.ca/maps?saddr=Milwaukee,+WI,+USA
+Url_prev: http://maps.google.ca/maps?saddr=Milwaukee,+WI,+USA
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

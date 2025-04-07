@@ -1,16 +1,16 @@
-url_index: 238
+Url_index: 238
 
 ----
 
-url_long: http://www.myfonts.com/specials/8163/
+Url_long: http://www.myfonts.com/specials/8163/
 
 ----
 
-url_prev: http://new.myfonts.com/specials/8163/
+Url_prev: http://new.myfonts.com/specials/8163/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

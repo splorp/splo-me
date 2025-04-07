@@ -1,16 +1,16 @@
-url_index: 381
+Url_index: 381
 
 ----
 
-url_long: http://blog.minigroup.com/post/10731001137/new-group-specific-notifications-reply-via-email
+Url_long: http://blog.minigroup.com/post/10731001137/new-group-specific-notifications-reply-via-email
 
 ----
 
-url_prev: http://minigroup.tumblr.com/post/10731001137/new-group-specific-notifications-reply-via-email-with
+Url_prev: http://minigroup.tumblr.com/post/10731001137/new-group-specific-notifications-reply-via-email-with
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

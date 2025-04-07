@@ -1,16 +1,16 @@
-url_index: 178
+Url_index: 178
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-cornucopian/
+Url_long: http://typedia.com/blog/post/type-news-cornucopian/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

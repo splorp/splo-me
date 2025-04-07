@@ -1,16 +1,16 @@
-url_index: 158
+Url_index: 158
 
 ----
 
-url_long: http://www.underconsideration.com/fpo/archives/2010/10/ligature-loop-stem-poster.php
+Url_long: http://www.underconsideration.com/fpo/archives/2010/10/ligature-loop-stem-poster.php
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

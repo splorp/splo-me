@@ -1,16 +1,16 @@
-url_index: 255
+Url_index: 255
 
 ----
 
-url_long: http://www.porchez.com/article/634/doyald-young-1926-2011
+Url_long: http://www.porchez.com/article/634/doyald-young-1926-2011
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

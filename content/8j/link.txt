@@ -1,16 +1,16 @@
-url_index: 307
+Url_index: 307
 
 ----
 
-url_long: http://apple-history.com/g4da
+Url_long: http://apple-history.com/g4da
 
 ----
 
-url_prev: http://apple-history.com/?page=gallery&model=g4da&sort=date&performa=off&order=ASC
+Url_prev: http://apple-history.com/?page=gallery&model=g4da&sort=date&performa=off&order=ASC
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 79
+Url_index: 79
 
 ----
 
-url_long: http://www.irwin.com/tools/locking-tools/fast-release-locking-c-clamps-with-regular-tips
+Url_long: http://www.irwin.com/tools/locking-tools/fast-release-locking-c-clamps-with-regular-tips
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

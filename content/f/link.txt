@@ -1,16 +1,16 @@
-url_index: 15
+Url_index: 15
 
 ----
 
-url_long: http://web.archive.org/web/20011123114011/www.splorp.com/new/1997.html
+Url_long: http://web.archive.org/web/20011123114011/www.splorp.com/new/1997.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

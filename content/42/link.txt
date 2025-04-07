@@ -1,16 +1,16 @@
-url_index: 146
+Url_index: 146
 
 ----
 
-url_long: https://www.flickr.com/photos/splorp/collections/72157616274175014/
+Url_long: https://www.flickr.com/photos/splorp/collections/72157616274175014/
 
 ----
 
-url_prev: http://www.flickr.com/photos/splorp/collections/72157616274175014/
+Url_prev: http://www.flickr.com/photos/splorp/collections/72157616274175014/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

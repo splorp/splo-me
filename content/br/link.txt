@@ -1,16 +1,16 @@
-url_index: 423
+Url_index: 423
 
 ----
 
-url_long: http://links.mkt2293.com/servlet/MailView?ms=MjQxNDY0NDUS1&r=Nzg2OTAyOTc2OQS2&j=NzAwMjE5NzY3S0&mt=1&rt=0
+Url_long: http://links.mkt2293.com/servlet/MailView?ms=MjQxNDY0NDUS1&r=Nzg2OTAyOTc2OQS2&j=NzAwMjE5NzY3S0&mt=1&rt=0
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

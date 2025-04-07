@@ -1,16 +1,20 @@
-url_index: 1
+Title: 1
 
 ----
 
-url_long: http://shauninman.com/archive/2009/08/17/less_n
+Url-index: 1
 
 ----
 
-url_prev: 
+Url-long: https://web.archive.org/web/20230607184442/shauninman.com/archive/2009/08/17/less_n
 
 ----
 
-http_code: 301
+Url-prev: http://shauninman.com/archive/2009/08/17/less_n
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

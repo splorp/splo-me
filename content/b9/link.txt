@@ -1,16 +1,16 @@
-url_index: 405
+Url_index: 405
 
 ----
 
-url_long: file:///Applications/Safari.app/Contents/Resources/
+Url_long: file:///Applications/Safari.app/Contents/Resources/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

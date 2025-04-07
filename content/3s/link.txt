@@ -1,16 +1,16 @@
-url_index: 136
+Url_index: 136
 
 ----
 
-url_long: http://www.overprocessed.com/post/1191334079/7022-mobility-messagepad-from-the-1996-apple
+Url_long: http://www.overprocessed.com/post/1191334079/7022-mobility-messagepad-from-the-1996-apple
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

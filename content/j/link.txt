@@ -1,16 +1,16 @@
-url_index: 19
+Url_index: 19
 
 ----
 
-url_long: https://dev.twitter.com/overview/api
+Url_long: https://dev.twitter.com/overview/api
 
 ----
 
-url_prev: http://apiwiki.twitter.com/ChirpUserStreams
+Url_prev: http://apiwiki.twitter.com/ChirpUserStreams
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

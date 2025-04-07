@@ -1,16 +1,16 @@
-url_index: 312
+Url_index: 312
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-o-fortuna/
+Url_long: http://typedia.com/blog/post/type-news-o-fortuna/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

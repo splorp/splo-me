@@ -1,16 +1,16 @@
-url_index: 292
+Url_index: 292
 
 ----
 
-url_long: http://web.archive.org/web/20111104215114/goincase.com/this/the-impossible-project/
+Url_long: http://web.archive.org/web/20111104215114/goincase.com/this/the-impossible-project/
 
 ----
 
-url_prev: http://goincase.com/this/the-impossible-project/
+Url_prev: http://goincase.com/this/the-impossible-project/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

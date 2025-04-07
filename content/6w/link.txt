@@ -1,16 +1,16 @@
-url_index: 248
+Url_index: 248
 
 ----
 
-url_long: https://en.wikipedia.org/wiki/Shebang_(Unix)
+Url_long: https://en.wikipedia.org/wiki/Shebang_(Unix)
 
 ----
 
-url_prev: http://en.wikipedia.org/wiki/Shebang_(Unix)
+Url_prev: http://en.wikipedia.org/wiki/Shebang_(Unix)
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 30
+Url_index: 30
 
 ----
 
-url_long: https://www.kickstarter.com/projects/p22/making-faces-metal-type-in-the-21st-century-a-do/posts/11642
+Url_long: https://www.kickstarter.com/projects/p22/making-faces-metal-type-in-the-21st-century-a-do/posts/11642
 
 ----
 
-url_prev: http://www.kickstarter.com/projects/1516705613/making-faces-metal-type-in-the-21st-century-a-do/posts/11642
+Url_prev: http://www.kickstarter.com/projects/1516705613/making-faces-metal-type-in-the-21st-century-a-do/posts/11642
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

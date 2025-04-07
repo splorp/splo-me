@@ -1,16 +1,16 @@
-url_index: 420
+Url_index: 420
 
 ----
 
-url_long: http://www.bizjournals.com/denver/blog/broadway_17th/2015/08/whats-your-type-a-short-history-of-denver.html
+Url_long: http://www.bizjournals.com/denver/blog/broadway_17th/2015/08/whats-your-type-a-short-history-of-denver.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

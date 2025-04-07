@@ -1,16 +1,16 @@
-url_index: 384
+Url_index: 384
 
 ----
 
-url_long: http://www.last.fm/user/ghutchin/library/artists?date_preset=LAST_7_DAYS
+Url_long: http://www.last.fm/user/ghutchin/library/artists?date_preset=LAST_7_DAYS
 
 ----
 
-url_prev: http://www.last.fm/user/ghutchin/charts?subtype=artists&rangetype=week
+Url_prev: http://www.last.fm/user/ghutchin/charts?subtype=artists&rangetype=week
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

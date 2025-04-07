@@ -1,16 +1,16 @@
-url_index: 285
+Url_index: 285
 
 ----
 
-url_long: http://web.archive.org/web/20110626131106/www.commodoreusa.net/CUSA_Amiga1000.aspx
+Url_long: http://web.archive.org/web/20110626131106/www.commodoreusa.net/CUSA_Amiga1000.aspx
 
 ----
 
-url_prev: http://www.commodoreusa.net/CUSA_Amiga1000.aspx
+Url_prev: http://www.commodoreusa.net/CUSA_Amiga1000.aspx
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

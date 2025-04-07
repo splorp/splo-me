@@ -1,16 +1,16 @@
-url_index: 361
+Url_index: 361
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-mr-president/
+Url_long: http://typedia.com/blog/post/type-news-mr-president/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

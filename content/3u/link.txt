@@ -1,16 +1,16 @@
-url_index: 138
+Url_index: 138
 
 ----
 
-url_long: http://www.myfonts.com/newsletters/cc/201009.html
+Url_long: http://www.myfonts.com/newsletters/cc/201009.html
 
 ----
 
-url_prev: http://new.myfonts.com/newsletters/cc/201009.html
+Url_prev: http://new.myfonts.com/newsletters/cc/201009.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

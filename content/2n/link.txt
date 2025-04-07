@@ -1,16 +1,16 @@
-url_index: 95
+Url_index: 95
 
 ----
 
-url_long: https://jellica.bandcamp.com/
+Url_long: https://jellica.bandcamp.com/
 
 ----
 
-url_prev: http://www.monkeyloverecords.com/artists/jellica.aspx
+Url_prev: http://www.monkeyloverecords.com/artists/jellica.aspx
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

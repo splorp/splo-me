@@ -1,16 +1,16 @@
-url_index: 134
+Url_index: 134
 
 ----
 
-url_long: http://web.archive.org/web/20110820231321/frontispiece.org/
+Url_long: http://web.archive.org/web/20110820231321/frontispiece.org/
 
 ----
 
-url_prev: http://github.com/dpkendal/frontispiece
+Url_prev: http://github.com/dpkendal/frontispiece
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

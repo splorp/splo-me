@@ -1,16 +1,16 @@
-url_index: 304
+Url_index: 304
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-carriage-return/
+Url_long: http://typedia.com/blog/post/type-news-carriage-return/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

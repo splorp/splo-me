@@ -1,16 +1,16 @@
-url_index: 382
+Url_index: 382
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-manicules-pedicules/
+Url_long: http://typedia.com/blog/post/type-news-manicules-pedicules/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

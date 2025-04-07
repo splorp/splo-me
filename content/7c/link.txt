@@ -1,16 +1,16 @@
-url_index: 264
+Url_index: 264
 
 ----
 
-url_long: http://web.archive.org/web/20150323205235/www.myfonts.com/fonts/sudtipos/fiance/
+Url_long: http://web.archive.org/web/20150323205235/www.myfonts.com/fonts/sudtipos/fiance/
 
 ----
 
-url_prev: http://new.myfonts.com/fonts/sudtipos/fiance/
+Url_prev: http://new.myfonts.com/fonts/sudtipos/fiance/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

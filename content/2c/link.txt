@@ -1,16 +1,16 @@
-url_index: 84
+Url_index: 84
 
 ----
 
-url_long: https://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/545221
+Url_long: https://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/545221
 
 ----
 
-url_prev: http://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/545221
+Url_prev: http://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/545221
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

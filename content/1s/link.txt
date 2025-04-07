@@ -1,16 +1,16 @@
-url_index: 64
+Url_index: 64
 
 ----
 
-url_long: http://www.makkintosshu.com/discourse/twitter-statuses-badge-v06-released
+Url_long: http://www.makkintosshu.com/discourse/twitter-statuses-badge-v06-released
 
 ----
 
-url_prev: http://www.makkintosshu.com/journal/twitter-statuses-badge-v06-released
+Url_prev: http://www.makkintosshu.com/journal/twitter-statuses-badge-v06-released
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

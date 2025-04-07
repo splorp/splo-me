@@ -1,16 +1,16 @@
-url_index: 183
+Url_index: 183
 
 ----
 
-url_long: https://abookapart.com/products/css3-for-web-designers
+Url_long: https://abookapart.com/products/css3-for-web-designers
 
 ----
 
-url_prev: http://books.alistapart.com/products/css3-for-web-designers
+Url_prev: http://books.alistapart.com/products/css3-for-web-designers
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

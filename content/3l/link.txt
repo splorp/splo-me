@@ -1,16 +1,16 @@
-url_index: 129
+Url_index: 129
 
 ----
 
-url_long: http://web.archive.org/web/20111122212704/plastictrophy.com/wigglehop/location
+Url_long: http://web.archive.org/web/20111122212704/plastictrophy.com/wigglehop/location
 
 ----
 
-url_prev: http://plastictrophy.com/wigglehop/
+Url_prev: http://plastictrophy.com/wigglehop/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

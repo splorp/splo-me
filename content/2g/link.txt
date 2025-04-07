@@ -1,16 +1,16 @@
-url_index: 88
+Url_index: 88
 
 ----
 
-url_long: https://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
+Url_long: https://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
 
 ----
 
-url_prev: http://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
+Url_prev: http://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

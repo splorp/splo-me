@@ -1,16 +1,16 @@
-url_index: 336
+Url_index: 336
 
 ----
 
-url_long: http://www.scottboms.com/web-fonts-survey/
+Url_long: http://www.scottboms.com/web-fonts-survey/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 48
+Url_index: 48
 
 ----
 
-url_long: http://groups.google.com/groups/profile?enc_user=3osBxhUAAADBwWdMO1tLvFkhy-5dad_uXrk7P8_PmOlZReGg5Uz2iQ
+Url_long: http://groups.google.com/groups/profile?enc_user=3osBxhUAAADBwWdMO1tLvFkhy-5dad_uXrk7P8_PmOlZReGg5Uz2iQ
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 192
+Url_index: 192
 
 ----
 
-url_long: https://discussions.apple.com/message/12654954
+Url_long: https://discussions.apple.com/message/12654954
 
 ----
 
-url_prev: http://discussions.apple.com/thread.jspa?messageID=12654954
+Url_prev: http://discussions.apple.com/thread.jspa?messageID=12654954
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

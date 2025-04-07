@@ -1,16 +1,16 @@
-url_index: 77
+Url_index: 77
 
 ----
 
-url_long: http://web.archive.org/web/20111128180212/www.kingdomofawesome.com/fonts/cairo.php
+Url_long: http://web.archive.org/web/20111128180212/www.kingdomofawesome.com/fonts/cairo.php
 
 ----
 
-url_prev: http://www.kingdomofawesome.com/fonts/cairo.php
+Url_prev: http://www.kingdomofawesome.com/fonts/cairo.php
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

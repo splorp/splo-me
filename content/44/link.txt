@@ -1,16 +1,16 @@
-url_index: 148
+Url_index: 148
 
 ----
 
-url_long: http://trilogy-news.blogspot.com/2010/10/spare-change-3.html
+Url_long: http://trilogy-news.blogspot.com/2010/10/spare-change-3.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

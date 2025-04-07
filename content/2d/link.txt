@@ -1,16 +1,16 @@
-url_index: 85
+Url_index: 85
 
 ----
 
-url_long: http://zappatic.net/blog/item/1/SafariTidy_becomes_Safari_Validator__
+Url_long: http://zappatic.net/blog/item/1/SafariTidy_becomes_Safari_Validator__
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

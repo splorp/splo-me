@@ -1,16 +1,16 @@
-url_index: 92
+Url_index: 92
 
 ----
 
-url_long: http://web.archive.org/web/20160814055816/www.emigre.com:80/CatalogHistoria001.php
+Url_long: http://web.archive.org/web/20160814055816/www.emigre.com:80/CatalogHistoria001.php
 
 ----
 
-url_prev: http://www.emigre.com/CatalogHistoria001.php
+Url_prev: http://www.emigre.com/CatalogHistoria001.php
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

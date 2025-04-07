@@ -1,16 +1,16 @@
-url_index: 339
+Url_index: 339
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-eh/
+Url_long: http://typedia.com/blog/post/type-news-eh/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 213
+Url_index: 213
 
 ----
 
-url_long: https://web.archive.org/web/20110707235222/www.barebones.com/support/bbedit/arch_bbedit962.html
+Url_long: https://web.archive.org/web/20110707235222/www.barebones.com/support/bbedit/arch_bbedit962.html
 
 ----
 
-url_prev: http://www.barebones.com/support/bbedit/current_notes.html
+Url_prev: http://www.barebones.com/support/bbedit/current_notes.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

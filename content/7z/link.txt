@@ -1,16 +1,16 @@
-url_index: 287
+Url_index: 287
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-bottle-arsed/
+Url_long: http://typedia.com/blog/post/type-news-bottle-arsed/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

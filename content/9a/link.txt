@@ -1,16 +1,16 @@
-url_index: 334
+Url_index: 334
 
 ----
 
-url_long: https://typekit.com/fonts/ocr-a
+Url_long: https://typekit.com/fonts/ocr-a
 
 ----
 
-url_prev: http://typekit.com/fonts/ocr-a-std
+Url_prev: http://typekit.com/fonts/ocr-a-std
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

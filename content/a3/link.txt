@@ -1,16 +1,16 @@
-url_index: 363
+Url_index: 363
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-cave-canem/
+Url_long: http://typedia.com/blog/post/type-news-cave-canem/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

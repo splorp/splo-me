@@ -1,16 +1,16 @@
-url_index: 327
+Url_index: 327
 
 ----
 
-url_long: http://web.archive.org/web/20140502163544/wireandtwine.com/store/products/incantor.html
+Url_long: http://web.archive.org/web/20140502163544/wireandtwine.com/store/products/incantor.html
 
 ----
 
-url_prev: http://www.wireandtwine.com/store/products/incantor.html
+Url_prev: http://www.wireandtwine.com/store/products/incantor.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

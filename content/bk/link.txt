@@ -1,16 +1,16 @@
-url_index: 416
+Url_index: 416
 
 ----
 
-url_long: http://web.archive.org/web/20141026081058/www.dipity.com/cmclellan/The-History-of-Tablet-Computers/
+Url_long: http://web.archive.org/web/20141026081058/www.dipity.com/cmclellan/The-History-of-Tablet-Computers/
 
 ----
 
-url_prev: http://www.dipity.com/cmclellan/The-History-of-Tablet-Computers/
+Url_prev: http://www.dipity.com/cmclellan/The-History-of-Tablet-Computers/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

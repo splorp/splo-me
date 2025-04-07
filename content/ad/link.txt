@@ -1,16 +1,16 @@
-url_index: 373
+Url_index: 373
 
 ----
 
-url_long: http://store.billandtedsthreads.com/collections/featured/products/blocks
+Url_long: http://store.billandtedsthreads.com/collections/featured/products/blocks
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 131
+Url_index: 131
 
 ----
 
-url_long: https://www.vistek.ca/deals/equipment.aspx?q=macbook&manuf=Apple
+Url_long: https://www.vistek.ca/deals/equipment.aspx?q=macbook&manuf=Apple
 
 ----
 
-url_prev: http://www.vistek.ca/deals/equipment.aspx?q=macbook&Manuf=Apple&Level=&Level1=&Level2=&Level3=&cond=&pr=
+Url_prev: http://www.vistek.ca/deals/equipment.aspx?q=macbook&Manuf=Apple&Level=&Level1=&Level2=&Level3=&cond=&pr=
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 276
+Url_index: 276
 
 ----
 
-url_long: https://www.dropbox.com/release_notes
+Url_long: https://www.dropbox.com/release_notes
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

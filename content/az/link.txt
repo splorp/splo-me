@@ -1,17 +1,17 @@
-url_index: 395
+Url_index: 395
 
 ----
 
-url_long: http://web.archive.org/web/20121120091442/www.tuneupmedia.com/blog/index.php/2011/06/do-you-have-what-it-takes-to-join-our-street-team/
+Url_long: http://web.archive.org/web/20121120091442/www.tuneupmedia.com/blog/index.php/2011/06/do-you-have-what-it-takes-to-join-our-street-team/
 
 
 ----
 
-url_prev: http://www.tuneupmedia.com/blog/index.php/2011/06/do-you-have-what-it-takes-to-join-our-street-team/
+Url_prev: http://www.tuneupmedia.com/blog/index.php/2011/06/do-you-have-what-it-takes-to-join-our-street-team/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

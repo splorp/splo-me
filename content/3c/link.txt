@@ -1,16 +1,16 @@
-url_index: 120
+Url_index: 120
 
 ----
 
-url_long: https://www.engadget.com/2010/09/09/apple-newton-reborn-as-iphone-case/
+Url_long: https://www.engadget.com/2010/09/09/apple-newton-reborn-as-iphone-case/
 
 ----
 
-url_prev: http://www.tuaw.com/2010/09/09/apple-newton-reborn-as-iphone-case/
+Url_prev: http://www.tuaw.com/2010/09/09/apple-newton-reborn-as-iphone-case/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

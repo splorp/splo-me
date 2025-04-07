@@ -1,17 +1,17 @@
-url_index: 396
+Url_index: 396
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-base/
+Url_long: http://typedia.com/blog/post/type-news-base/
 
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

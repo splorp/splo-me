@@ -1,16 +1,16 @@
-url_index: 216
+Url_index: 216
 
 ----
 
-url_long: https://www.flickr.com/groups/urbanflattened/
+Url_long: https://www.flickr.com/groups/urbanflattened/
 
 ----
 
-url_prev: http://www.flickr.com/groups/urbanflattened/
+Url_prev: http://www.flickr.com/groups/urbanflattened/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

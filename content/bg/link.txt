@@ -1,16 +1,16 @@
-url_index: 412
+Url_index: 412
 
 ----
 
-url_long: http://us6.campaign-archive1.com/?u=6eccdb34e04c351bbf9f87053&id=ecc0badd5a
+Url_long: http://us6.campaign-archive1.com/?u=6eccdb34e04c351bbf9f87053&id=ecc0badd5a
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

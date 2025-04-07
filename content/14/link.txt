@@ -1,16 +1,16 @@
-url_index: 40
+Url_index: 40
 
 ----
 
-url_long: http://www.shorpy.com/node/8077
+Url_long: http://www.shorpy.com/node/8077
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

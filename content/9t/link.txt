@@ -1,16 +1,16 @@
-url_index: 353
+Url_index: 353
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-year-one/
+Url_long: http://typedia.com/blog/post/type-news-year-one/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

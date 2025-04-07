@@ -1,16 +1,16 @@
-url_index: 269
+Url_index: 269
 
 ----
 
-url_long: http://www.fictionpress.com/s/2899676/1/The_Last_Marsden
+Url_long: http://www.fictionpress.com/s/2899676/1/The_Last_Marsden
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

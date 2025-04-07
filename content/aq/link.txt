@@ -1,16 +1,16 @@
-url_index: 386
+Url_index: 386
 
 ----
 
-url_long: http://laughingsquid.com/the-cult-of-lego-a-coffee-table-book-for-lego-fans/
+Url_long: http://laughingsquid.com/the-cult-of-lego-a-coffee-table-book-for-lego-fans/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

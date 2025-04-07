@@ -1,17 +1,17 @@
-url_index: 394
+Url_index: 394
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-rolled/
+Url_long: http://typedia.com/blog/post/type-news-rolled/
 
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 377
+Url_index: 377
 
 ----
 
-url_long: http://www.typetoken.net/visual-language/ligature-loop-stem/
+Url_long: http://www.typetoken.net/visual-language/ligature-loop-stem/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 351
+Url_index: 351
 
 ----
 
-url_long: https://techvibes.com/2011/07/28/google-whatever-minigroupcom-yes-please-2011-07-28
+Url_long: https://techvibes.com/2011/07/28/google-whatever-minigroupcom-yes-please-2011-07-28
 
 ----
 
-url_prev: http://www.techvibes.com/blog/google-whatever-minigroupcom-yes-please-2011-07-28
+Url_prev: http://www.techvibes.com/blog/google-whatever-minigroupcom-yes-please-2011-07-28
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

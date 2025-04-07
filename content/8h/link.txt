@@ -1,16 +1,16 @@
-url_index: 305
+Url_index: 305
 
 ----
 
-url_long: http://blog.minigroup.com/post/5050890988/todays-improvements-easier-sharing-new
+Url_long: http://blog.minigroup.com/post/5050890988/todays-improvements-easier-sharing-new
 
 ----
 
-url_prev: http://minigroup.tumblr.com/post/5050890988/todays-improvements-easier-sharing-new-bookmarklet
+Url_prev: http://minigroup.tumblr.com/post/5050890988/todays-improvements-easier-sharing-new-bookmarklet
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

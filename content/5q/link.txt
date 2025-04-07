@@ -1,16 +1,16 @@
-url_index: 206
+Url_index: 206
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-corporate-ligature/
+Url_long: http://typedia.com/blog/post/type-news-corporate-ligature/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

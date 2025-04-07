@@ -1,16 +1,16 @@
-url_index: 62
+Url_index: 62
 
 ----
 
-url_long: http://splorp.com/domain/#manicrepression
+Url_long: http://splorp.com/domain/#manicrepression
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

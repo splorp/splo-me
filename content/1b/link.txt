@@ -1,16 +1,16 @@
-url_index: 47
+Url_index: 47
 
 ----
 
-url_long: http://web.archive.org/web/20110105160625/panic.com/audion/gallery/previews/abeshmoigle.jpg
+Url_long: http://web.archive.org/web/20110105160625/panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 
-url_prev: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
+Url_prev: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

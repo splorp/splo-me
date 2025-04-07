@@ -1,16 +1,16 @@
-url_index: 75
+Url_index: 75
 
 ----
 
-url_long: https://systemfolder.wordpress.com/2010/06/07/html5-newton/
+Url_long: https://systemfolder.wordpress.com/2010/06/07/html5-newton/
 
 ----
 
-url_prev: http://systemfolder.wordpress.com/2010/06/07/html5-newton/
+Url_prev: http://systemfolder.wordpress.com/2010/06/07/html5-newton/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

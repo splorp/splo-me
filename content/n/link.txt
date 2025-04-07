@@ -1,16 +1,16 @@
-url_index: 23
+Url_index: 23
 
 ----
 
-url_long: https://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
+Url_long: https://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
 
 ----
 
-url_prev: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
+Url_prev: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 180
+Url_index: 180
 
 ----
 
-url_long: http://www.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
+Url_long: http://www.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
 
 ----
 
-url_prev: http://new.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
+Url_prev: http://new.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

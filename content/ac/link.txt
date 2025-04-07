@@ -1,16 +1,16 @@
-url_index: 372
+Url_index: 372
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-ologies/
+Url_long: http://typedia.com/blog/post/type-news-ologies/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 161
+Url_index: 161
 
 ----
 
-url_long: http://www.barebones.com/support/bbedit/arch_bbedit95.html
+Url_long: http://www.barebones.com/support/bbedit/arch_bbedit95.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

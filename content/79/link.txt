@@ -1,16 +1,16 @@
-url_index: 261
+Url_index: 261
 
 ----
 
-url_long: http://52mixtapes.com/archives/145
+Url_long: http://52mixtapes.com/archives/145
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 4
+Url_index: 4
 
 ----
 
-url_long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0102541000315260&LOCALE=en
+Url_long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0102541000315260&LOCALE=en
 
 ----
 
-url_prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0102541000315260&LOCALE=en
+Url_prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0102541000315260&LOCALE=en
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

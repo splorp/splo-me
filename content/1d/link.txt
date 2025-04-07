@@ -1,16 +1,16 @@
-url_index: 49
+Url_index: 49
 
 ----
 
-url_long: http://www.flickr.com/photos/danrubin/sets/72157623881014621/
+Url_long: http://www.flickr.com/photos/danrubin/sets/72157623881014621/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

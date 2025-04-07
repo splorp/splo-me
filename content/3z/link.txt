@@ -1,16 +1,16 @@
-url_index: 143
+Url_index: 143
 
 ----
 
-url_long: http://postersw.com/publish.html
+Url_long: http://postersw.com/publish.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

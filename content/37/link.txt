@@ -1,16 +1,16 @@
-url_index: 115
+Url_index: 115
 
 ----
 
-url_long: http://web.archive.org/web/20101010031914/www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
+Url_long: http://web.archive.org/web/20101010031914/www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
 
 ----
 
-url_prev: http://www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
+Url_prev: http://www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

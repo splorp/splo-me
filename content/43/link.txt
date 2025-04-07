@@ -1,16 +1,16 @@
-url_index: 147
+Url_index: 147
 
 ----
 
-url_long: http://trilogy-news.blogspot.com/2010/10/1000-words.html
+Url_long: http://trilogy-news.blogspot.com/2010/10/1000-words.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

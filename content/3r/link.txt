@@ -1,16 +1,16 @@
-url_index: 135
+Url_index: 135
 
 ----
 
-url_long: http://blog.typekit.com/2010/09/22/new-web-fonts-feedback/
+Url_long: http://blog.typekit.com/2010/09/22/new-web-fonts-feedback/
 
 ----
 
-url_prev: http://blogs.adobe.com/typblography/2010/09/new-web-fonts-feedback.html
+Url_prev: http://blogs.adobe.com/typblography/2010/09/new-web-fonts-feedback.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

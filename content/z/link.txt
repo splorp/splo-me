@@ -1,16 +1,16 @@
-url_index: 35
+Url_index: 35
 
 ----
 
-url_long: http://www.macworld.com/article/150837/2010/04/floppydisk.html
+Url_long: http://www.macworld.com/article/150837/2010/04/floppydisk.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

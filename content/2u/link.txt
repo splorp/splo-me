@@ -1,16 +1,16 @@
-url_index: 102
+Url_index: 102
 
 ----
 
-url_long: https://www.dpreview.com/reviews/panasonic-7-14-4-o20
+Url_long: https://www.dpreview.com/reviews/panasonic-7-14-4-o20
 
 ----
 
-url_prev: http://www.dpreview.com/lensreviews/panasonic_7-14_4_o20/
+Url_prev: http://www.dpreview.com/lensreviews/panasonic_7-14_4_o20/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

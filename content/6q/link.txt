@@ -1,16 +1,16 @@
-url_index: 242
+Url_index: 242
 
 ----
 
-url_long: https://www.creativereview.co.uk/saville-and-kellys-memorial-to-tony-wilson/
+Url_long: https://www.creativereview.co.uk/saville-and-kellys-memorial-to-tony-wilson/
 
 ----
 
-url_prev: http://www.creativereview.co.uk/cr-blog/2010/october/peter-saville-anthony-wilson-headstone
+Url_prev: http://www.creativereview.co.uk/cr-blog/2010/october/peter-saville-anthony-wilson-headstone
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

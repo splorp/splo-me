@@ -1,16 +1,16 @@
-url_index: 243
+Url_index: 243
 
 ----
 
-url_long: http://www.space.com/10794-nasa-contractor-bids-continue-flying-space-shuttle.html
+Url_long: http://www.space.com/10794-nasa-contractor-bids-continue-flying-space-shuttle.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

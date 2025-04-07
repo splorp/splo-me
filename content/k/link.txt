@@ -1,16 +1,16 @@
-url_index: 20
+Url_index: 20
 
 ----
 
-url_long: http://web.archive.org/web/20080924093316/www.typophile.com/node/1002#comment-7512
+Url_long: http://web.archive.org/web/20080924093316/www.typophile.com/node/1002#comment-7512
 
 ----
 
-url_prev: http://typophile.com/node/1002#comment-7512
+Url_prev: http://typophile.com/node/1002#comment-7512
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

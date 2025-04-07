@@ -1,16 +1,16 @@
-url_index: 409
+Url_index: 409
 
 ----
 
-url_long: https://www.fonts.com/content/learning/fyti/using-type-tools/glyph-palettes
+Url_long: https://www.fonts.com/content/learning/fyti/using-type-tools/glyph-palettes
 
 ----
 
-url_prev: http://www.itcfonts.com/Ulc/4012/Glyph+Palettes.htm
+Url_prev: http://www.itcfonts.com/Ulc/4012/Glyph+Palettes.htm
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

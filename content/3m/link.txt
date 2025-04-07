@@ -1,16 +1,16 @@
-url_index: 130
+Url_index: 130
 
 ----
 
-url_long: http://guidebookgallery.org/icons/pointers
+Url_long: http://guidebookgallery.org/icons/pointers
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 280
+Url_index: 280
 
 ----
 
-url_long: http://web.archive.org/web/20150918163131/www.dreamhoststatus.com/2011/03/30/vps-host-machine-homie-vserver11-down-for-file-system-check/
+Url_long: http://web.archive.org/web/20150918163131/www.dreamhoststatus.com/2011/03/30/vps-host-machine-homie-vserver11-down-for-file-system-check/
 
 ----
 
-url_prev: http://www.dreamhoststatus.com/2011/03/30/vps-host-machine-homie-vserver11-down-for-file-system-check/
+Url_prev: http://www.dreamhoststatus.com/2011/03/30/vps-host-machine-homie-vserver11-down-for-file-system-check/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

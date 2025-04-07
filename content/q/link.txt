@@ -1,16 +1,16 @@
-url_index: 26
+Url_index: 26
 
 ----
 
-url_long: http://www.informationisbeautiful.net/2010/planes-or-volcano/
+Url_long: http://www.informationisbeautiful.net/2010/planes-or-volcano/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 231
+Url_index: 231
 
 ----
 
-url_long: https://www.etsy.com/listing/65704905/year-of-the-yeti-calendar
+Url_long: https://www.etsy.com/listing/65704905/year-of-the-yeti-calendar
 
 ----
 
-url_prev: http://www.etsy.com/listing/65704905/year-of-the-yeti-calendar
+Url_prev: http://www.etsy.com/listing/65704905/year-of-the-yeti-calendar
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 114
+Url_index: 114
 
 ----
 
-url_long: http://web.archive.org/web/20100915001641/closing.vox.com/
+Url_long: http://web.archive.org/web/20100915001641/closing.vox.com/
 
 ----
 
-url_prev: http://team.vox.com/library/post/vox-is-closing-september-30-2010.html
+Url_prev: http://team.vox.com/library/post/vox-is-closing-september-30-2010.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

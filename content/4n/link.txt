@@ -1,16 +1,16 @@
-url_index: 167
+Url_index: 167
 
 ----
 
-url_long: http://blogs.blackberry.com/2010/10/blackberry-style/
+Url_long: http://blogs.blackberry.com/2010/10/blackberry-style/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

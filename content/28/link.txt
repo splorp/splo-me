@@ -1,16 +1,16 @@
-url_index: 80
+Url_index: 80
 
 ----
 
-url_long: http://2.bp.blogspot.com/_i6r1kHyLaSY/Rif8LFqE8RI/AAAAAAAAABw/tsUpXbjG7jI/s400/sandworm.gif
+Url_long: http://2.bp.blogspot.com/_i6r1kHyLaSY/Rif8LFqE8RI/AAAAAAAAABw/tsUpXbjG7jI/s400/sandworm.gif
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

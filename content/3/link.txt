@@ -1,16 +1,16 @@
-url_index: 3
+Url_index: 3
 
 ----
 
-url_long: https://www.dropbox.com/referrals/NTE4NTUxOQ
+Url_long: https://www.dropbox.com/referrals/NTE4NTUxOQ
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

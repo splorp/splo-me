@@ -1,16 +1,16 @@
-url_index: 32
+Url_index: 32
 
 ----
 
-url_long: https://twitter.com/cloudapp/status/12843178446
+Url_long: https://twitter.com/cloudapp/status/12843178446
 
 ----
 
-url_prev: http://twitter.com/getcloudapp/statuses/12843178446
+Url_prev: http://twitter.com/getcloudapp/statuses/12843178446
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

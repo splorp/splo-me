@@ -1,16 +1,16 @@
-url_index: 149
+Url_index: 149
 
 ----
 
-url_long: http://www.chatelaine.com/recipe/thanksgiving/pumpkin-cupcakes-with-maple-and-bacon-icing/
+Url_long: http://www.chatelaine.com/recipe/thanksgiving/pumpkin-cupcakes-with-maple-and-bacon-icing/
 
 ----
 
-url_prev: http://food.chatelaine.com/Recipes/View/Pumpkin-cupcakes-with-maple_bacon-icing
+Url_prev: http://food.chatelaine.com/Recipes/View/Pumpkin-cupcakes-with-maple_bacon-icing
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

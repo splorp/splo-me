@@ -1,16 +1,16 @@
-url_index: 10
+Url_index: 10
 
 ----
 
-url_long: http://www.ifixit.com/Teardown/Apple-Tablet-Teardown/2153/1
+Url_long: http://www.ifixit.com/Teardown/Apple-Tablet-Teardown/2153/1
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

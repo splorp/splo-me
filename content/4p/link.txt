@@ -1,16 +1,16 @@
-url_index: 169
+Url_index: 169
 
 ----
 
-url_long: http://web.archive.org/web/19981202121731/product.info.apple.com/pr/press.releases/1997/q1/961028.pr.rel.msgpd2000.html
+Url_long: http://web.archive.org/web/19981202121731/product.info.apple.com/pr/press.releases/1997/q1/961028.pr.rel.msgpd2000.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

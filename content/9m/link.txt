@@ -1,16 +1,16 @@
-url_index: 346
+Url_index: 346
 
 ----
 
-url_long: http://www.macintouch.com/specialreports/lion/review.html
+Url_long: http://www.macintouch.com/specialreports/lion/review.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

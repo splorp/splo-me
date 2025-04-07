@@ -1,16 +1,16 @@
-url_index: 14
+Url_index: 14
 
 ----
 
-url_long: http://www.splorp.com/archives/2000_04_01_archive.html
+Url_long: http://www.splorp.com/archives/2000_04_01_archive.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

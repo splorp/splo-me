@@ -1,16 +1,16 @@
-url_index: 151
+Url_index: 151
 
 ----
 
-url_long: http://web.archive.org/web/20111219215417/www.buyolympia.com/q/Item=yellow-owl-1970-camera
+Url_long: http://web.archive.org/web/20111219215417/www.buyolympia.com/q/Item=yellow-owl-1970-camera
 
 ----
 
-url_prev: http://www.buyolympia.com/q/Item=yellow-owl-1970-camera
+Url_prev: http://www.buyolympia.com/q/Item=yellow-owl-1970-camera
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

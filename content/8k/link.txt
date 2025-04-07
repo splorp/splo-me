@@ -1,16 +1,16 @@
-url_index: 308
+Url_index: 308
 
 ----
 
-url_long: http://web.archive.org/web/20110730052714/www.zeldman.com/2011/05/09/twitter-and-facebook-kill-rss/#comment-59597
+Url_long: http://web.archive.org/web/20110730052714/www.zeldman.com/2011/05/09/twitter-and-facebook-kill-rss/#comment-59597
 
 ----
 
-url_prev: http://www.zeldman.com/2011/05/09/twitter-and-facebook-kill-rss/#comment-59597
+Url_prev: http://www.zeldman.com/2011/05/09/twitter-and-facebook-kill-rss/#comment-59597
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

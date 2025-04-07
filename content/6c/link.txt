@@ -1,16 +1,16 @@
-url_index: 228
+Url_index: 228
 
 ----
 
-url_long: http://myapplenewton.blogspot.com/2010/12/new-newton-resource-releases.html
+Url_long: http://myapplenewton.blogspot.com/2010/12/new-newton-resource-releases.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

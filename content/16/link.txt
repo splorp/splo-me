@@ -1,16 +1,16 @@
-url_index: 42
+Url_index: 42
 
 ----
 
-url_long: http://jobview.monster.com/GetJob.aspx?JobID=87770390
+Url_long: http://jobview.monster.com/GetJob.aspx?JobID=87770390
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

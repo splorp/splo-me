@@ -1,16 +1,16 @@
-url_index: 281
+Url_index: 281
 
 ----
 
-url_long: https://systemfolder.wordpress.com/2011/03/31/eworld-as-usual/
+Url_long: https://systemfolder.wordpress.com/2011/03/31/eworld-as-usual/
 
 ----
 
-url_prev: http://systemfolder.wordpress.com/2011/03/31/eworld-as-usual/
+Url_prev: http://systemfolder.wordpress.com/2011/03/31/eworld-as-usual/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

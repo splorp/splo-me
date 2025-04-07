@@ -1,16 +1,16 @@
-url_index: 98
+Url_index: 98
 
 ----
 
-url_long: http://privicons.org/
+Url_long: http://privicons.org/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

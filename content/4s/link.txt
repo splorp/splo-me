@@ -1,16 +1,16 @@
-url_index: 172
+Url_index: 172
 
 ----
 
-url_long: http://web.archive.org/web/19981205194353/product.info.apple.com/pr/media.alerts/1997/q1/961023.pr.alrt.newtonconf.html
+Url_long: http://web.archive.org/web/19981205194353/product.info.apple.com/pr/media.alerts/1997/q1/961023.pr.alrt.newtonconf.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

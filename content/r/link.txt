@@ -1,16 +1,16 @@
-url_index: 27
+Url_index: 27
 
 ----
 
-url_long: http://dl.dropbox.com/u/18551/Making_It_Macintosh.dmg
+Url_long: http://dl.dropbox.com/u/18551/Making_It_Macintosh.dmg
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

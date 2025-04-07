@@ -1,16 +1,16 @@
-url_index: 154
+Url_index: 154
 
 ----
 
-url_long: https://www.linkedin.com/in/geoff-gosling-3112314
+Url_long: https://www.linkedin.com/in/geoff-gosling-3112314
 
 ----
 
-url_prev: http://ca.linkedin.com/pub/geoff-gosling/4/231/311
+Url_prev: http://ca.linkedin.com/pub/geoff-gosling/4/231/311
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

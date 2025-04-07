@@ -1,16 +1,16 @@
-url_index: 267
+Url_index: 267
 
 ----
 
-url_long: https://www.google.com/maps/place/Wipeout+Show+Course/@34.376133,-118.411543,319m/data=!3m1!1e3!4m13!1m7!3m6!1s0x80c28ebe0bfdfa73:0x240a04564156a3a7!2s25975+Sand+Canyon+Rd,+Santa+Clarita,+CA+91387!3b1!8m2!3d34.3760596!4d-118.4106425!3m4!1s0x0:0x6d5187c5b0a91813!8m2!3d34.375978!4d-118.411814?hl=en
+Url_long: https://www.google.com/maps/place/Wipeout+Show+Course/@34.376133,-118.411543,319m/data=!3m1!1e3!4m13!1m7!3m6!1s0x80c28ebe0bfdfa73:0x240a04564156a3a7!2s25975+Sand+Canyon+Rd,+Santa+Clarita,+CA+91387!3b1!8m2!3d34.3760596!4d-118.4106425!3m4!1s0x0:0x6d5187c5b0a91813!8m2!3d34.375978!4d-118.411814?hl=en
 
 ----
 
-url_prev: http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=25975+Sand+Canyon+Road,+Santa+Clarita,+CA&aq=&sll=34.438522,-118.418691&sspn=0.014865,0.027788&ie=UTF8&hq=&hnear=25975+Sand+Canyon+Rd,+Santa+Clarita,+Los+Angeles,+California+91387&ll=34.376133,-118.411543&spn=0.001915,0.003473&t=h&z=19
+Url_prev: http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=25975+Sand+Canyon+Road,+Santa+Clarita,+CA&aq=&sll=34.438522,-118.418691&sspn=0.014865,0.027788&ie=UTF8&hq=&hnear=25975+Sand+Canyon+Rd,+Santa+Clarita,+Los+Angeles,+California+91387&ll=34.376133,-118.411543&spn=0.001915,0.003473&t=h&z=19
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

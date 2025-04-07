@@ -1,16 +1,16 @@
-url_index: 332
+Url_index: 332
 
 ----
 
-url_long: http://web.archive.org/web/20111124040500/weatheroffice.gc.ca/warnings/report_e.html?ab6
+Url_long: http://web.archive.org/web/20111124040500/weatheroffice.gc.ca/warnings/report_e.html?ab6
 
 ----
 
-url_prev: http://www.weatheroffice.gc.ca/warnings/report_e.html?ab6
+Url_prev: http://www.weatheroffice.gc.ca/warnings/report_e.html?ab6
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

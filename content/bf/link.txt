@@ -1,16 +1,16 @@
-url_index: 411
+Url_index: 411
 
 ----
 
-url_long: http://newton.splorp.com:8080/html/-72365934$1590.nsd
+Url_long: http://newton.splorp.com:8080/html/-72365934$1590.nsd
 
 ----
 
-url_prev: http://66.18.204.150:8080/html/-72365934$1590.nsd
+Url_prev: http://66.18.204.150:8080/html/-72365934$1590.nsd
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

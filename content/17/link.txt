@@ -1,16 +1,16 @@
-url_index: 43
+Url_index: 43
 
 ----
 
-url_long: https://xd.adobe.com/preview/preview.php#/guestblogger/article/557
+Url_long: https://xd.adobe.com/preview/preview.php#/guestblogger/article/557
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

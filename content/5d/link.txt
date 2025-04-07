@@ -1,16 +1,16 @@
-url_index: 193
+Url_index: 193
 
 ----
 
-url_long: https://www.flickr.com/photos/factoryjoe/tags/twitter
+Url_long: https://www.flickr.com/photos/factoryjoe/tags/twitter
 
 ----
 
-url_prev: http://www.flickr.com/search/?q=twitter&w=25419820%40N00
+Url_prev: http://www.flickr.com/search/?q=twitter&w=25419820%40N00
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

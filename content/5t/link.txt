@@ -1,16 +1,16 @@
-url_index: 209
+Url_index: 209
 
 ----
 
-url_long: http://web.archive.org/web/20100504121711/www.thecamerastore.com/products/cameras/rangefinder-cameras/panasonic-gf1-body-black
+Url_long: http://web.archive.org/web/20100504121711/www.thecamerastore.com/products/cameras/rangefinder-cameras/panasonic-gf1-body-black
 
 ----
 
-url_prev: http://www.thecamerastore.com/products/cameras/rangefinder-cameras/panasonic-gf1-body-black
+Url_prev: http://www.thecamerastore.com/products/cameras/rangefinder-cameras/panasonic-gf1-body-black
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

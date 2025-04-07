@@ -1,16 +1,16 @@
-url_index: 34
+Url_index: 34
 
 ----
 
-url_long: https://twitter.com/Malarkey/status/12850032347
+Url_long: https://twitter.com/Malarkey/status/12850032347
 
 ----
 
-url_prev: http://twitter.com/Malarkey/status/12850032347
+Url_prev: http://twitter.com/Malarkey/status/12850032347
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

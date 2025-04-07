@@ -1,16 +1,16 @@
-url_index: 218
+Url_index: 218
 
 ----
 
-url_long: http://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
+Url_long: http://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
 
 ----
 
-url_prev: https://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
+Url_prev: https://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

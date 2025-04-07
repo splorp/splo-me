@@ -1,16 +1,16 @@
-url_index: 368
+Url_index: 368
 
 ----
 
-url_long: http://typedia.com/blog/post/type-news-eating-our-own-dog-food/
+Url_long: http://typedia.com/blog/post/type-news-eating-our-own-dog-food/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

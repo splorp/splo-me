@@ -1,16 +1,16 @@
-url_index: 208
+Url_index: 208
 
 ----
 
-url_long: https://www.linotype.com/672193/schmutz-complete-family-value-pack-product.html
+Url_long: https://www.linotype.com/672193/schmutz-complete-family-value-pack-product.html
 
 ----
 
-url_prev: http://linotype.com/672193/schmutzcomplete-valuepack.html
+Url_prev: http://linotype.com/672193/schmutzcomplete-valuepack.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

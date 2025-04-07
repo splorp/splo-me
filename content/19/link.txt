@@ -1,16 +1,16 @@
-url_index: 45
+Url_index: 45
 
 ----
 
-url_long: http://lists.newtontalk.net/pipermail/newtontalk/2010-May/003425.html
+Url_long: http://lists.newtontalk.net/pipermail/newtontalk/2010-May/003425.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

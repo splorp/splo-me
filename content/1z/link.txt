@@ -1,16 +1,16 @@
-url_index: 71
+Url_index: 71
 
 ----
 
-url_long: https://github.com/splorp/tersus/issues/4
+Url_long: https://github.com/splorp/tersus/issues/4
 
 ----
 
-url_prev: http://github.com/splorp/simplicity/issues#issue/4
+Url_prev: http://github.com/splorp/simplicity/issues#issue/4
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

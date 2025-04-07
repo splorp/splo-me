@@ -1,16 +1,16 @@
-url_index: 144
+Url_index: 144
 
 ----
 
-url_long: https://www.engadget.com/2010/10/04/barnes-and-noble-opens-pubit-self-publishing-portal-details-co/#comment-84170667
+Url_long: https://www.engadget.com/2010/10/04/barnes-and-noble-opens-pubit-self-publishing-portal-details-co/#comment-84170667
 
 ----
 
-url_prev: http://www.engadget.com/2010/10/04/barnes-and-noble-opens-pubit-self-publishing-portal-details-co/#comment-84170667
+Url_prev: http://www.engadget.com/2010/10/04/barnes-and-noble-opens-pubit-self-publishing-portal-details-co/#comment-84170667
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,20 @@
-url_index: 425
+Title: bt
 
 ----
 
-url_long: http://www.tgimboej.org/Box_Code:_Prairie_Oyster_2
+Url-index: 425
 
 ----
 
-url_prev: 
+Url-long: http://www.tgimboej.org/Box_Code:_Prairie_Oyster_2
 
 ----
 
-http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,16 @@
-url_index: 263
+Url_index: 263
 
 ----
 
-url_long: https://twitter.com/search?q=etherbrian%20%23fakesxsw
+Url_long: https://twitter.com/search?q=etherbrian%20%23fakesxsw
 
 ----
 
-url_prev: https://twitter.com/#!/search/etherbrian%20%23fakesxsw%20-rt
+Url_prev: https://twitter.com/#!/search/etherbrian%20%23fakesxsw%20-rt
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

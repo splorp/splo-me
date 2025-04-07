@@ -1,16 +1,16 @@
-url_index: 16
+Url_index: 16
 
 ----
 
-url_long: http://web.archive.org/web/20071215012835/chittygen11.com/index2.html
+Url_long: http://web.archive.org/web/20071215012835/chittygen11.com/index2.html
 
 ----
 
-url_prev: http://www.chittygen11.com/index2.html
+Url_prev: http://www.chittygen11.com/index2.html
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

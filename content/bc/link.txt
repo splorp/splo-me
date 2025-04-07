@@ -1,16 +1,16 @@
-url_index: 408
+Url_index: 408
 
 ----
 
-url_long: http://blog.extensis.com/font-compliance/an-interview-with-intellectual-property-law-expert-frank-martinez.php
+Url_long: http://blog.extensis.com/font-compliance/an-interview-with-intellectual-property-law-expert-frank-martinez.php
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

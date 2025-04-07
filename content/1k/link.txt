@@ -1,16 +1,16 @@
-url_index: 56
+Url_index: 56
 
 ----
 
-url_long: http://itunes.apple.com/ca/album/fot-i-hose/id359081558?i=359081567
+Url_long: http://itunes.apple.com/ca/album/fot-i-hose/id359081558?i=359081567
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

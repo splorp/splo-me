@@ -1,16 +1,16 @@
-url_index: 96
+Url_index: 96
 
 ----
 
-url_long: http://www.dictionary.com/browse/corollary
+Url_long: http://www.dictionary.com/browse/corollary
 
 ----
 
-url_prev: http://dictionary.reference.com/browse/corollary
+Url_prev: http://dictionary.reference.com/browse/corollary
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

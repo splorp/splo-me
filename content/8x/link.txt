@@ -1,16 +1,16 @@
-url_index: 321
+Url_index: 321
 
 ----
 
-url_long: http://www.canuckaudiomart.com/view_images.php?cat=Analog&catnick=analog&cfid=121935&image_id=937655
+Url_long: http://www.canuckaudiomart.com/view_images.php?cat=Analog&catnick=analog&cfid=121935&image_id=937655
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

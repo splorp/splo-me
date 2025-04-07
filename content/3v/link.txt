@@ -1,16 +1,16 @@
-url_index: 139
+Url_index: 139
 
 ----
 
-url_long: http://web.archive.org/web/20051220092329/blog.veer.com/archives/000849.html
+Url_long: http://web.archive.org/web/20051220092329/blog.veer.com/archives/000849.html
 
 ----
 
-url_prev: http://ideas.veer.com/post/849#comment_comment_982
+Url_prev: http://ideas.veer.com/post/849#comment_comment_982
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

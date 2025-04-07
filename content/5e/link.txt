@@ -1,16 +1,16 @@
-url_index: 194
+Url_index: 194
 
 ----
 
-url_long: http://trendspiration.blogspot.com/2010/11/margaux-lange-dead-barbie-jewelry.html
+Url_long: http://trendspiration.blogspot.com/2010/11/margaux-lange-dead-barbie-jewelry.html
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

@@ -1,16 +1,16 @@
-url_index: 224
+Url_index: 224
 
 ----
 
-url_long: http://inhabitat.com/new-yorkers-recycle-your-gadgets-at-les-ecology-center-e-waste-collections/
+Url_long: http://inhabitat.com/new-yorkers-recycle-your-gadgets-at-les-ecology-center-e-waste-collections/
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

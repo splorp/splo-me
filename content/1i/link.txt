@@ -1,16 +1,16 @@
-url_index: 54
+Url_index: 54
 
 ----
 
-url_long: http://twitter.com/dlnorman/statuses/13767518568
+Url_long: http://twitter.com/dlnorman/statuses/13767518568
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

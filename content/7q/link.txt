@@ -1,16 +1,16 @@
-url_index: 278
+Url_index: 278
 
 ----
 
-url_long: http://www.typographydeconstructed.com/shop/products/letterpress-poster/
+Url_long: http://www.typographydeconstructed.com/shop/products/letterpress-poster/
 
 ----
 
-url_prev: http://www.typographydeconstructed.com/typography-deconstructed-letterpress-poster/
+Url_prev: http://www.typographydeconstructed.com/typography-deconstructed-letterpress-poster/
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 

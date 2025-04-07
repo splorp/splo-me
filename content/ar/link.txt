@@ -1,16 +1,16 @@
-url_index: 387
+Url_index: 387
 
 ----
 
-url_long: http://tgimboej.org/Box_Code:_Prairie_Oyster
+Url_long: http://tgimboej.org/Box_Code:_Prairie_Oyster
 
 ----
 
-url_prev: 
+Url_prev: 
 
 ----
 
-http_code: 301
+Http_code: 301
 
 ----
 
