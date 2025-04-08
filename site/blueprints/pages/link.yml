@@ -7,7 +7,7 @@ fields:
     label: Shortcode
     type:  text
   Url_index:
-    label: Index (Lessn)
+    label: Index
     type:  text
   Url_long:
     label: Current URL
