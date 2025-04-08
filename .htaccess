@@ -1,49 +1,61 @@
 # Kirby .htaccess
 
-# rewrite rules
+Options -Indexes
+
+# Rewrite rules
+
 <IfModule mod_rewrite.c>
 
-# enable awesome urls. i.e.:
-# http://yourdomain.com/about-us/team
 RewriteEngine on
 
-# make sure to set the RewriteBase correctly
-# if you are running the site in a subfolder.
-# Otherwise links or the entire site will break.
-#
-# If your homepage is http://yourdomain.com/mysite
-# Set the RewriteBase to:
-#
-# RewriteBase /mysite
+# Redirect legacy domain links
+RewriteCond %{HTTP_HOST} !^newtonglossary.com$ [NC]
+# RewriteRule ^(.*)$ https://newtonglossary.com/$1 [L,R=301]
 
-# cachebuster plugin support
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^(.+)\.(\d+)\.(js|css)$ $1.$3 [L]
+# Forced SSL
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
 
-# block text files in the content folder from being accessed directly
-RewriteRule ^content/(.*)\.(txt|md|mdown)$ index.php [L]
+# Block files and folders beginning with a dot, such as .git
+# Except for the .well-known folder, which is used for Let’s Encrypt and security.txt
+RewriteRule (^|/)\.(?!well-known\/) index.php [L]
 
-# block all files in the site folder from being accessed directly
+# Block all files in the content folder from being accessed directly
+RewriteRule ^content/(.*) index.php [L]
+
+# Block all files in the site folder from being accessed directly
 RewriteRule ^site/(.*) index.php [L]
 
-# block all files in the kirby folder from being accessed directly
+# Block direct access to Kirby and the Panel sources
 RewriteRule ^kirby/(.*) index.php [L]
 
-# make panel links work
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^panel/(.*) panel/index.php [L]
-
-# make site links work
+# Make site links work
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.*) index.php [L]
 
 </IfModule>
 
-# Additional recommended values
-# Remove comments for those you want to use.
-#
-# AddDefaultCharset UTF-8
-#
-# php_flag short_open_tag on
+# Pass the Authorization header to PHP
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+
+# Compress text file responses
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/plain
+AddOutputFilterByType DEFLATE text/html
+AddOutputFilterByType DEFLATE text/css
+AddOutputFilterByType DEFLATE text/javascript
+AddOutputFilterByType DEFLATE application/json
+AddOutputFilterByType DEFLATE application/javascript
+AddOutputFilterByType DEFLATE application/x-javascript
+</IfModule>
+
+# Set security headers in all responses
+<IfModule mod_headers.c>
+
+# Serve files as plain text if the actual content type is not known
+# Hardens against attacks from malicious file uploads
+Header set Content-Type "text/plain" "expr=-z %{CONTENT_TYPE}"
+Header set X-Content-Type-Options "nosniff"
+
+</IfModule>
