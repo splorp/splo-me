@@ -1,16 +1,20 @@
-Url_index: 364
+Title: 
 
 ----
 
-Url_long: https://www.engadget.com/2010/09/15/einstein-newton-emulator-running-on-iphone/
+Url-index: 364
 
 ----
 
-Url_prev: http://i.tuaw.com/2010/09/15/einstein-newton-emulator-running-on-iphone/
+Url-long: https://www.engadget.com/2010/09/15/einstein-newton-emulator-running-on-iphone/
 
 ----
 
-Http_code: 301
+Url-prev: http://i.tuaw.com/2010/09/15/einstein-newton-emulator-running-on-iphone/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

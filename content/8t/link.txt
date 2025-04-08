@@ -1,16 +1,20 @@
-Url_index: 317
+Title: 
 
 ----
 
-Url_long: http://www.typografie.de/shop/index.php/en/decodeunicode.html
+Url-index: 317
 
 ----
 
-Url_prev: http://www.typografie.de/Unsere-Buecher/Neuerscheinungen/Johannes-Bergerhausen_Siri-Poarangan/Decodeunicode::1421.html
+Url-long: http://www.typografie.de/shop/index.php/en/decodeunicode.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.typografie.de/Unsere-Buecher/Neuerscheinungen/Johannes-Bergerhausen_Siri-Poarangan/Decodeunicode::1421.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

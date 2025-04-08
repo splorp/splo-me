@@ -1,16 +1,20 @@
-Url_index: 196
+Title: 
 
 ----
 
-Url_long: http://wakaba.c3.cx/s/apps/unarchiver.html
+Url-index: 196
 
 ----
 
-Url_prev: 
+Url-long: http://wakaba.c3.cx/s/apps/unarchiver.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

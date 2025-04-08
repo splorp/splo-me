@@ -1,16 +1,20 @@
-Url_index: 137
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/qa-mark-simonson/
+Url-index: 137
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/blog/post/qa-mark-simonson/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

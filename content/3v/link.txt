@@ -1,16 +1,20 @@
-Url_index: 139
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20051220092329/blog.veer.com/archives/000849.html
+Url-index: 139
 
 ----
 
-Url_prev: http://ideas.veer.com/post/849#comment_comment_982
+Url-long: http://web.archive.org/web/20051220092329/blog.veer.com/archives/000849.html
 
 ----
 
-Http_code: 301
+Url-prev: http://ideas.veer.com/post/849#comment_comment_982
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 76
+Title: 
 
 ----
 
-Url_long: https://michelf.ca/blog/2010/safari-5-best-feature/
+Url-index: 76
 
 ----
 
-Url_prev: http://michelf.com/weblog/2010/safari-5-best-feature/
+Url-long: https://michelf.ca/blog/2010/safari-5-best-feature/
 
 ----
 
-Http_code: 301
+Url-prev: http://michelf.com/weblog/2010/safari-5-best-feature/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

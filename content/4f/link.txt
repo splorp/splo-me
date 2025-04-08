@@ -1,16 +1,20 @@
-Url_index: 159
+Title: 
 
 ----
 
-Url_long: https://dribbble.com/shots/30436-Newton-4-Launch
+Url-index: 159
 
 ----
 
-Url_prev: http://dribbble.com/shots/30436-Newton-4-Launch#comment-75106
+Url-long: https://dribbble.com/shots/30436-Newton-4-Launch
 
 ----
 
-Http_code: 301
+Url-prev: http://dribbble.com/shots/30436-Newton-4-Launch#comment-75106
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

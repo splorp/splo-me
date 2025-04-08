@@ -1,16 +1,20 @@
-Url_index: 39
+Title: 
 
 ----
 
-Url_long: https://www.campaignmonitor.com/blog/email-marketing/2010/04/what-you-can-learn-from-panics-email-marketing/
+Url-index: 39
 
 ----
 
-Url_prev: http://www.campaignmonitor.com/blog/post/3116/what-you-can-learn-from-panics-email-marketing/
+Url-long: https://www.campaignmonitor.com/blog/email-marketing/2010/04/what-you-can-learn-from-panics-email-marketing/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.campaignmonitor.com/blog/post/3116/what-you-can-learn-from-panics-email-marketing/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

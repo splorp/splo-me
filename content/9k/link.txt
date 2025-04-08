@@ -1,16 +1,20 @@
-Url_index: 344
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-the-l-word/
+Url-index: 344
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/blog/post/type-news-the-l-word/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

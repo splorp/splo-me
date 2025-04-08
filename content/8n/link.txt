@@ -1,16 +1,20 @@
-Url_index: 311
+Title: 
 
 ----
 
-Url_long: https://notes.pinboard.in/u:splorp/62c075d9acd055663912/
+Url-index: 311
 
 ----
 
-Url_prev: http://notes.pinboard.in/u:splorp/62c075d9acd055663912/
+Url-long: https://notes.pinboard.in/u:splorp/62c075d9acd055663912/
 
 ----
 
-Http_code: 301
+Url-prev: http://notes.pinboard.in/u:splorp/62c075d9acd055663912/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

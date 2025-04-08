@@ -1,16 +1,20 @@
-Url_index: 117
+Title: 
 
 ----
 
-Url_long: https://makkintosshu.basecamphq.com/projects/1831012/todo_lists/10553406
+Url-index: 117
 
 ----
 
-Url_prev: http://makkintosshu.basecamphq.com/projects/1831012/todo_lists/10553406
+Url-long: https://makkintosshu.basecamphq.com/projects/1831012/todo_lists/10553406
 
 ----
 
-Http_code: 301
+Url-prev: http://makkintosshu.basecamphq.com/projects/1831012/todo_lists/10553406
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

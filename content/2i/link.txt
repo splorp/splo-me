@@ -1,16 +1,20 @@
-Url_index: 90
+Title: 
 
 ----
 
-Url_long: https://www.blinksale.com/2010/07/welcome-to-the-new-blinksale/
+Url-index: 90
 
 ----
 
-Url_prev: http://www.blinksale.com/2010/07/welcome-to-the-new-blinksale/
+Url-long: https://www.blinksale.com/2010/07/welcome-to-the-new-blinksale/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.blinksale.com/2010/07/welcome-to-the-new-blinksale/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

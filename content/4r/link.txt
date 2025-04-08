@@ -1,16 +1,20 @@
-Url_index: 171
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20100104090720/www.apple.com/ca/press/1998/02/NewtonDisco.html
+Url-index: 171
 
 ----
 
-Url_prev: http://www.apple.com/ca/press/1998/02/NewtonDisco.html
+Url-long: http://web.archive.org/web/20100104090720/www.apple.com/ca/press/1998/02/NewtonDisco.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.apple.com/ca/press/1998/02/NewtonDisco.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

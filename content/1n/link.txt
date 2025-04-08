@@ -1,16 +1,20 @@
-Url_index: 59
+Title: 
 
 ----
 
-Url_long: http://marc.info/?l=newtontalk&m=127430400406952&w=2
+Url-index: 59
 
 ----
 
-Url_prev: 
+Url-long: http://marc.info/?l=newtontalk&m=127430400406952&w=2
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

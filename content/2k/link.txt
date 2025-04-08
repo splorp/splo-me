@@ -1,16 +1,20 @@
-Url_index: 92
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20160814055816/www.emigre.com:80/CatalogHistoria001.php
+Url-index: 92
 
 ----
 
-Url_prev: http://www.emigre.com/CatalogHistoria001.php
+Url-long: http://web.archive.org/web/20160814055816/www.emigre.com:80/CatalogHistoria001.php
 
 ----
 
-Http_code: 301
+Url-prev: http://www.emigre.com/CatalogHistoria001.php
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

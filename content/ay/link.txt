@@ -1,17 +1,20 @@
-Url_index: 394
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-rolled/
-
-
-----
-
-Url_prev: 
+Url-index: 394
 
 ----
 
-Http_code: 301
+Url-long: http://typedia.com/blog/post/type-news-rolled/
+
+----
+
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -20,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

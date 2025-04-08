@@ -1,16 +1,20 @@
-Url_index: 283
+Title: 
 
 ----
 
-Url_long: http://weather.gc.ca/warnings/report_e.html?ab12#ab12-242cweg-072400
+Url-index: 283
 
 ----
 
-Url_prev: http://www.weatheroffice.gc.ca/warnings/report_e.html?ab12#ab12-242cweg-072400
+Url-long: http://weather.gc.ca/warnings/report_e.html?ab12#ab12-242cweg-072400
 
 ----
 
-Http_code: 301
+Url-prev: http://www.weatheroffice.gc.ca/warnings/report_e.html?ab12#ab12-242cweg-072400
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

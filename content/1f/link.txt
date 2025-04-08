@@ -1,16 +1,20 @@
-Url_index: 51
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20120904160641/shop.the-impossible-project.com/update/2010-05-04/
+Url-index: 51
 
 ----
 
-Url_prev: http://shop.the-impossible-project.com/update/2010-05-04/
+Url-long: http://web.archive.org/web/20120904160641/shop.the-impossible-project.com/update/2010-05-04/
 
 ----
 
-Http_code: 301
+Url-prev: http://shop.the-impossible-project.com/update/2010-05-04/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

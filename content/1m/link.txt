@@ -1,16 +1,20 @@
-Url_index: 58
+Title: 
 
 ----
 
-Url_long: http://systemfolder.wordpress.com/2010/05/19/collector-xmas/
+Url-index: 58
 
 ----
 
-Url_prev: 
+Url-long: http://systemfolder.wordpress.com/2010/05/19/collector-xmas/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

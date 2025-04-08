@@ -1,16 +1,20 @@
-Url_index: 234
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20130316120914/blog.littleipsum.com/post/2895430188/proposed-ui-grant-hutchinson
+Url-index: 234
 
 ----
 
-Url_prev: http://blog.littleipsum.com/post/2895430188/proposed-ui-grant-hutchinson
+Url-long: http://web.archive.org/web/20130316120914/blog.littleipsum.com/post/2895430188/proposed-ui-grant-hutchinson
 
 ----
 
-Http_code: 301
+Url-prev: http://blog.littleipsum.com/post/2895430188/proposed-ui-grant-hutchinson
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

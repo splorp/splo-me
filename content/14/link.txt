@@ -1,16 +1,20 @@
-Url_index: 40
+Title: 
 
 ----
 
-Url_long: http://www.shorpy.com/node/8077
+Url-index: 40
 
 ----
 
-Url_prev: 
+Url-long: http://www.shorpy.com/node/8077
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

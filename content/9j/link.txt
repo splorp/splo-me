@@ -1,16 +1,20 @@
-Url_index: 343
+Title: 
 
 ----
 
-Url_long: http://www.ambrosiasw.com/utilities/snapzprox/
+Url-index: 343
 
 ----
 
-Url_prev: 
+Url-long: http://www.ambrosiasw.com/utilities/snapzprox/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

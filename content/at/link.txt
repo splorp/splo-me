@@ -1,16 +1,20 @@
-Url_index: 389
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20121230043412/www.ms-studio.com/FontSales/rastergotcond.html
+Url-index: 389
 
 ----
 
-Url_prev: http://www.ms-studio.com/FontSales/rastergotcond.html
+Url-long: http://web.archive.org/web/20121230043412/www.ms-studio.com/FontSales/rastergotcond.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.ms-studio.com/FontSales/rastergotcond.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

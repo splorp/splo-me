@@ -1,16 +1,20 @@
-Url_index: 366
+Title: 
 
 ----
 
-Url_long: http://morrick.me/archives/3548
+Url-index: 366
 
 ----
 
-Url_prev: 
+Url-long: http://morrick.me/archives/3548
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

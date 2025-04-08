@@ -1,16 +1,20 @@
-Url_index: 36
+Title: 
 
 ----
 
-Url_long: http://findarticles.com/p/articles/mi_m0EKF/is_n2169_v43/ai_19494161/
+Url-index: 36
 
 ----
 
-Url_prev: 
+Url-long: http://findarticles.com/p/articles/mi_m0EKF/is_n2169_v43/ai_19494161/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

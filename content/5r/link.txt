@@ -1,16 +1,20 @@
-Url_index: 207
+Title: 
 
 ----
 
-Url_long: https://www.linotype.com/6478/monospaced-value-pack.html
+Url-index: 207
 
 ----
 
-Url_prev: http://www.linotype.com/6478/monospacedvaluepack.html
+Url-long: https://www.linotype.com/6478/monospaced-value-pack.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.linotype.com/6478/monospacedvaluepack.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

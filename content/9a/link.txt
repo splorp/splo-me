@@ -1,16 +1,20 @@
-Url_index: 334
+Title: 
 
 ----
 
-Url_long: https://typekit.com/fonts/ocr-a
+Url-index: 334
 
 ----
 
-Url_prev: http://typekit.com/fonts/ocr-a-std
+Url-long: https://typekit.com/fonts/ocr-a
 
 ----
 
-Http_code: 301
+Url-prev: http://typekit.com/fonts/ocr-a-std
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

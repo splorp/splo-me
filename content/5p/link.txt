@@ -1,16 +1,20 @@
-Url_index: 205
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20141015093339/forums.dropbox.com/topic.php?id=28453
+Url-index: 205
 
 ----
 
-Url_prev: http://forums.dropbox.com/topic.php?id=28453
+Url-long: http://web.archive.org/web/20141015093339/forums.dropbox.com/topic.php?id=28453
 
 ----
 
-Http_code: 301
+Url-prev: http://forums.dropbox.com/topic.php?id=28453
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

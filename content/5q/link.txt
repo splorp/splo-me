@@ -1,16 +1,20 @@
-Url_index: 206
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-corporate-ligature/
+Url-index: 206
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/blog/post/type-news-corporate-ligature/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

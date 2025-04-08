@@ -1,16 +1,20 @@
-Url_index: 306
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-mega-may/
+Url-index: 306
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/blog/post/type-news-mega-may/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

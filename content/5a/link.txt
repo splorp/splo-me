@@ -1,27 +1,29 @@
-Url_index: 190
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20141025210632/search.veer.com/FAN2036157
+Url-index: 190
 
 ----
 
-Url_prev: http://marketplace.veer.com/images/FAN2036157
+Url-long: http://web.archive.org/web/20141025210632/search.veer.com/FAN2036157
 
 ----
 
-Http_code: 301
+Url-prev: http://marketplace.veer.com/images/FAN2036157
 
 ----
 
-Text: Here’s an alternate source for a better version of the original image, since Corbis totally fucked up legacy redirects on the Veer site.
+Http-code: 301
+
+----
+
+Text:
+
+Here’s an alternate source for a better version of the original image, since Corbis totally fucked up legacy redirects on the Veer site.
 
 http://www.agefotostock.com/age/en/Stock-Images/Royalty-Free/FNC-FAN2036157
 
 ----
 
 Tags: 
-
-----
-
-Title: 

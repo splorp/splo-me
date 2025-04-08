@@ -1,16 +1,20 @@
-Url_index: 154
+Title: 
 
 ----
 
-Url_long: https://www.linkedin.com/in/geoff-gosling-3112314
+Url-index: 154
 
 ----
 
-Url_prev: http://ca.linkedin.com/pub/geoff-gosling/4/231/311
+Url-long: https://www.linkedin.com/in/geoff-gosling-3112314
 
 ----
 
-Http_code: 301
+Url-prev: http://ca.linkedin.com/pub/geoff-gosling/4/231/311
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

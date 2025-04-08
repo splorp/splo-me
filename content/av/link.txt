@@ -1,16 +1,20 @@
-Url_index: 391
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20120121101345/www.calgaryherald.com/business/Veer+shutting+down+Calgary+office/5555785/story.html
+Url-index: 391
 
 ----
 
-Url_prev: http://www.calgaryherald.com/business/Veer+shutting+down+Calgary+office/5555785/story.html
+Url-long: http://web.archive.org/web/20120121101345/www.calgaryherald.com/business/Veer+shutting+down+Calgary+office/5555785/story.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.calgaryherald.com/business/Veer+shutting+down+Calgary+office/5555785/story.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 219
+Title: 
 
 ----
 
-Url_long: http://www.underconsideration.com/fpo/archives/2010/12/the-best-of-fpo-2010-part-iii-posters.php
+Url-index: 219
 
 ----
 
-Url_prev: 
+Url-long: http://www.underconsideration.com/fpo/archives/2010/12/the-best-of-fpo-2010-part-iii-posters.php
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

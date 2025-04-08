@@ -1,16 +1,20 @@
-Url_index: 83
+Title: 
 
 ----
 
-Url_long: https://unixunanimous.org/pipermail/u-u/2010-June/000749.html
+Url-index: 83
 
 ----
 
-Url_prev: 
+Url-long: https://unixunanimous.org/pipermail/u-u/2010-June/000749.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

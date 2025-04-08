@@ -1,16 +1,20 @@
-Url_index: 249
+Title: 
 
 ----
 
-Url_long: http://stewf.tumblr.com/post/3202961273/sxsw-font-cure
+Url-index: 249
 
 ----
 
-Url_prev: 
+Url-long: http://stewf.tumblr.com/post/3202961273/sxsw-font-cure
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

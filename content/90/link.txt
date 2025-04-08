@@ -1,16 +1,20 @@
-Url_index: 324
+Title: 
 
 ----
 
-Url_long: https://abookapart.com/products/responsive-web-design
+Url-index: 324
 
 ----
 
-Url_prev: http://www.abookapart.com/products/responsive-web-design
+Url-long: https://abookapart.com/products/responsive-web-design
 
 ----
 
-Http_code: 301
+Url-prev: http://www.abookapart.com/products/responsive-web-design
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

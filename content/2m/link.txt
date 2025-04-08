@@ -1,16 +1,20 @@
-Url_index: 94
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20110118031032/selino.lighthouseapp.com/projects/43724/tickets/29-come-up-with-a-less-terrible-idea-for-a-website-that-isnt-offensive-to-anyone-with-common-decency
+Url-index: 94
 
 ----
 
-Url_prev: http://selino.lighthouseapp.com/projects/43724/tickets/29-come-up-with-a-less-terrible-idea-for-a-website-that-isnt-offensive-to-anyone-with-common-decency
+Url-long: http://web.archive.org/web/20110118031032/selino.lighthouseapp.com/projects/43724/tickets/29-come-up-with-a-less-terrible-idea-for-a-website-that-isnt-offensive-to-anyone-with-common-decency
 
 ----
 
-Http_code: 301
+Url-prev: http://selino.lighthouseapp.com/projects/43724/tickets/29-come-up-with-a-less-terrible-idea-for-a-website-that-isnt-offensive-to-anyone-with-common-decency
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 185
+Title: 
 
 ----
 
-Url_long: https://twitter.com/TypeTogether/status/5608605663371264
+Url-index: 185
 
 ----
 
-Url_prev: http://twitter.com/#!/TypeTogether/status/5608605663371264
+Url-long: https://twitter.com/TypeTogether/status/5608605663371264
 
 ----
 
-Http_code: 301
+Url-prev: http://twitter.com/#!/TypeTogether/status/5608605663371264
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

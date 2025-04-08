@@ -1,16 +1,20 @@
-Url_index: 165
+Title: 
 
 ----
 
-Url_long: https://www.fastcodesign.com/1662569/infographic-of-the-day-a-visual-dictionary-for-type-fans
+Url-index: 165
 
 ----
 
-Url_prev: http://www.fastcodesign.com/1662569/infographic-of-the-day-a-visual-dictionary-for-type-fans
+Url-long: https://www.fastcodesign.com/1662569/infographic-of-the-day-a-visual-dictionary-for-type-fans
 
 ----
 
-Http_code: 301
+Url-prev: http://www.fastcodesign.com/1662569/infographic-of-the-day-a-visual-dictionary-for-type-fans
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

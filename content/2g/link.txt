@@ -1,16 +1,20 @@
-Url_index: 88
+Title: 
 
 ----
 
-Url_long: https://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
+Url-index: 88
 
 ----
 
-Url_prev: http://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
+Url-long: https://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
 
 ----
 
-Http_code: 301
+Url-prev: http://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

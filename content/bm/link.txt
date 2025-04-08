@@ -1,16 +1,20 @@
-Url_index: 418
+Title: 
 
 ----
 
-Url_long: https://www.google.com/maps/dir/Denver+Metro+Pet+Sitters+LLC,+1001+16th+Street,+Denver,+CO+80265/Sheraton+Denver+Downtown+Hotel,+1550+Court+Pl,+Denver,+CO+80202,+United+States/@39.7448565,-104.9963212,16z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x876c78da8598b2f7:0x2166a7bd9baa18c!2m2!1d-104.99486!2d39.748061!1m5!1m1!1s0x876c78d430af8ef1:0xe9c85dadb1d091e!2m2!1d-104.9898817!2d39.7417334!3e2
+Url-index: 418
 
 ----
 
-Url_prev: https://www.google.com/maps/dir/Denver+Metro+Pet+Sitters+LLC,+1001+16th+Street,+Denver,+CO+80265/Sheraton+Denver+Downtown+Hotel,+1550+Court+Pl,+Denver,+CO+80202,+United+States/@39.7446869,-104.996406,16z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x876c78da8598b2f7:0x2166a7bd9baa18c!2m2!1d-104.9949082!2d39.7477976!1m5!1m1!1s0x876c78d430af8ef1:0xe9c85dadb1d091e!2m2!1d-104.9899092!2d39.742244!3e2
+Url-long: https://www.google.com/maps/dir/Denver+Metro+Pet+Sitters+LLC,+1001+16th+Street,+Denver,+CO+80265/Sheraton+Denver+Downtown+Hotel,+1550+Court+Pl,+Denver,+CO+80202,+United+States/@39.7448565,-104.9963212,16z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x876c78da8598b2f7:0x2166a7bd9baa18c!2m2!1d-104.99486!2d39.748061!1m5!1m1!1s0x876c78d430af8ef1:0xe9c85dadb1d091e!2m2!1d-104.9898817!2d39.7417334!3e2
 
 ----
 
-Http_code: 301
+Url-prev: https://www.google.com/maps/dir/Denver+Metro+Pet+Sitters+LLC,+1001+16th+Street,+Denver,+CO+80265/Sheraton+Denver+Downtown+Hotel,+1550+Court+Pl,+Denver,+CO+80202,+United+States/@39.7446869,-104.996406,16z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x876c78da8598b2f7:0x2166a7bd9baa18c!2m2!1d-104.9949082!2d39.7477976!1m5!1m1!1s0x876c78d430af8ef1:0xe9c85dadb1d091e!2m2!1d-104.9899092!2d39.742244!3e2
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

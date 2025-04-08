@@ -1,16 +1,20 @@
-Url_index: 307
+Title: 
 
 ----
 
-Url_long: http://apple-history.com/g4da
+Url-index: 307
 
 ----
 
-Url_prev: http://apple-history.com/?page=gallery&model=g4da&sort=date&performa=off&order=ASC
+Url-long: http://apple-history.com/g4da
 
 ----
 
-Http_code: 301
+Url-prev: http://apple-history.com/?page=gallery&model=g4da&sort=date&performa=off&order=ASC
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

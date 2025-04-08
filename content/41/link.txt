@@ -1,16 +1,20 @@
-Url_index: 145
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20130511154222/www.nypost.com/p/news/local/bronx/million_kuj8X4Z2VolVhXnCymfkvM
+Url-index: 145
 
 ----
 
-Url_prev: http://www.nypost.com/p/news/local/bronx/million_kuj8X4Z2VolVhXnCymfkvM
+Url-long: http://web.archive.org/web/20130511154222/www.nypost.com/p/news/local/bronx/million_kuj8X4Z2VolVhXnCymfkvM
 
 ----
 
-Http_code: 301
+Url-prev: http://www.nypost.com/p/news/local/bronx/million_kuj8X4Z2VolVhXnCymfkvM
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

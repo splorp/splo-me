@@ -1,16 +1,20 @@
-Url_index: 397
+Title: 
 
 ----
 
-Url_long: http://typographica.org/on-typography/where-are-the-women-in-typedesign/#comment-39442
+Url-index: 397
 
 ----
 
-Url_prev: http://typographica.org/2011/on-typography/where-are-the-women-in-typedesign/#comment-39442
+Url-long: http://typographica.org/on-typography/where-are-the-women-in-typedesign/#comment-39442
 
 ----
 
-Http_code: 301
+Url-prev: http://typographica.org/2011/on-typography/where-are-the-women-in-typedesign/#comment-39442
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

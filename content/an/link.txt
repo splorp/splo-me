@@ -1,16 +1,20 @@
-Url_index: 383
+Title: 
 
 ----
 
-Url_long: http://www.last.fm/user/ghutchin/library/albums
+Url-index: 383
 
 ----
 
-Url_prev: http://www.last.fm/user/ghutchin/charts?noredirect=1
+Url-long: http://www.last.fm/user/ghutchin/library/albums
 
 ----
 
-Http_code: 301
+Url-prev: http://www.last.fm/user/ghutchin/charts?noredirect=1
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

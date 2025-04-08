@@ -1,16 +1,20 @@
-Url_index: 180
+Title: 
 
 ----
 
-Url_long: http://www.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
+Url-index: 180
 
 ----
 
-Url_prev: http://new.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
+Url-long: http://www.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
 
 ----
 
-Http_code: 301
+Url-prev: http://new.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

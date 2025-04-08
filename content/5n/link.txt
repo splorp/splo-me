@@ -1,16 +1,20 @@
-Url_index: 203
+Title: 
 
 ----
 
-Url_long: https://www.fonts.com/search/all-fonts?ShowAllFonts=All&searchtext=grant%20hutchinson
+Url-index: 203
 
 ----
 
-Url_prev: http://www.fonts.com/findfonts/searchresults.htm?st=3&cid=Hutchinson%2c+Grant&pg=1
+Url-long: https://www.fonts.com/search/all-fonts?ShowAllFonts=All&searchtext=grant%20hutchinson
 
 ----
 
-Http_code: 301
+Url-prev: http://www.fonts.com/findfonts/searchresults.htm?st=3&cid=Hutchinson%2c+Grant&pg=1
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

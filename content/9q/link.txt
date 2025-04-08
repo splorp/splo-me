@@ -1,16 +1,20 @@
-Url_index: 350
+Title: 
 
 ----
 
-Url_long: http://forum.agile.ws/index.php?/topic/4599-feature-request-stainless-browser-support/
+Url-index: 350
 
 ----
 
-Url_prev: 
+Url-long: http://forum.agile.ws/index.php?/topic/4599-feature-request-stainless-browser-support/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

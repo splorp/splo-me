@@ -1,16 +1,20 @@
-Url_index: 80
+Title: 
 
 ----
 
-Url_long: http://2.bp.blogspot.com/_i6r1kHyLaSY/Rif8LFqE8RI/AAAAAAAAABw/tsUpXbjG7jI/s400/sandworm.gif
+Url-index: 80
 
 ----
 
-Url_prev: 
+Url-long: http://2.bp.blogspot.com/_i6r1kHyLaSY/Rif8LFqE8RI/AAAAAAAAABw/tsUpXbjG7jI/s400/sandworm.gif
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

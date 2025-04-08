@@ -1,16 +1,20 @@
-Url_index: 212
+Title: 
 
 ----
 
-Url_long: http://www.michaels.com/10343301.html
+Url-index: 212
 
 ----
 
-Url_prev: http://www.michaels.com/49-Wire-Bright/bd0643,default,pd.html?cgid=products-beads-stringing-wire&start=10
+Url-long: http://www.michaels.com/10343301.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.michaels.com/49-Wire-Bright/bd0643,default,pd.html?cgid=products-beads-stringing-wire&start=10
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

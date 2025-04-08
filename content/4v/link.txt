@@ -1,16 +1,20 @@
-Url_index: 175
+Title: 
 
 ----
 
-Url_long: https://twitter.com/uliwitness/status/561045286424576
+Url-index: 175
 
 ----
 
-Url_prev: http://twitter.com/#!/uliwitness/status/561045286424576
+Url-long: https://twitter.com/uliwitness/status/561045286424576
 
 ----
 
-Http_code: 301
+Url-prev: http://twitter.com/#!/uliwitness/status/561045286424576
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

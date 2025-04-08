@@ -1,16 +1,20 @@
-Url_index: 11
+Title: 
 
 ----
 
-Url_long: http://www.flickr.com/photos/splorp/sets/72157623632998915/
+Url-index: 11
 
 ----
 
-Url_prev: 
+Url-long: http://www.flickr.com/photos/splorp/sets/72157623632998915/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

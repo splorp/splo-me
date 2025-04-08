@@ -1,16 +1,20 @@
-Url_index: 404
+Title: 
 
 ----
 
-Url_long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0387118000650043
+Url-index: 404
 
 ----
 
-Url_prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0387118000650043
+Url-long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0387118000650043
 
 ----
 
-Http_code: 301
+Url-prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=0387118000650043
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

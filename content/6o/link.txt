@@ -1,16 +1,20 @@
-Url_index: 240
+Title: 
 
 ----
 
-Url_long: http://myapplenewton.blogspot.com/2011/02/welcome-to-ipv6.html
+Url-index: 240
 
 ----
 
-Url_prev: 
+Url-long: http://myapplenewton.blogspot.com/2011/02/welcome-to-ipv6.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

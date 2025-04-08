@@ -1,16 +1,20 @@
-Url_index: 168
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20110212071851/www.speckproducts.com/iphone-case/iphone-4-case/pixelskin-hd-iphone-cases/pixelskin-hd-iphone-4-cover-black.html
+Url-index: 168
 
 ----
 
-Url_prev: http://www.speckproducts.com/iphone/iphone-4/pixelskin-hd/pixleskinhd.html
+Url-long: http://web.archive.org/web/20110212071851/www.speckproducts.com/iphone-case/iphone-4-case/pixelskin-hd-iphone-cases/pixelskin-hd-iphone-4-cover-black.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.speckproducts.com/iphone/iphone-4/pixelskin-hd/pixleskinhd.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

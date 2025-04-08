@@ -1,16 +1,20 @@
-Url_index: 199
+Title: 
 
 ----
 
-Url_long: http://cameronmoll.tumblr.com/post/2074105311/handpicked
+Url-index: 199
 
 ----
 
-Url_prev: 
+Url-long: http://cameronmoll.tumblr.com/post/2074105311/handpicked
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

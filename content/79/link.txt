@@ -1,16 +1,20 @@
-Url_index: 261
+Title: 
 
 ----
 
-Url_long: http://52mixtapes.com/archives/145
+Url-index: 261
 
 ----
 
-Url_prev: 
+Url-long: http://52mixtapes.com/archives/145
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

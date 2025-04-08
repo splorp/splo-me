@@ -1,16 +1,20 @@
-Url_index: 401
+Title: 
 
 ----
 
-Url_long: http://www.leevalley.com/en/wood/page.aspx?p=32543&cat=1,42936,32543
+Url-index: 401
 
 ----
 
-Url_prev: 
+Url-long: http://www.leevalley.com/en/wood/page.aspx?p=32543&cat=1,42936,32543
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

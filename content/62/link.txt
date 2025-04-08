@@ -1,16 +1,20 @@
-Url_index: 218
+Title: 
 
 ----
 
-Url_long: http://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
+Url-index: 218
 
 ----
 
-Url_prev: https://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
+Url-long: http://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
 
 ----
 
-Http_code: 301
+Url-prev: https://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

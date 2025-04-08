@@ -1,16 +1,20 @@
-Url_index: 65
+Title: 
 
 ----
 
-Url_long: http://www.thecamerastore.com/Categories/37-Film-And-Darkroom-Film-Instant-Film-The-Impossible-Project.aspx/1/80000000%5e38%2c%2380000000%5e93%2c%2380000010%5e118
+Url-index: 65
 
 ----
 
-Url_prev: https://www.thecamerastore.com/search/products/results/taxonomy:23.34,831
+Url-long: http://www.thecamerastore.com/Categories/37-Film-And-Darkroom-Film-Instant-Film-The-Impossible-Project.aspx/1/80000000%5e38%2c%2380000000%5e93%2c%2380000010%5e118
 
 ----
 
-Http_code: 301
+Url-prev: https://www.thecamerastore.com/search/products/results/taxonomy:23.34,831
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

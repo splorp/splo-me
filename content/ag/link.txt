@@ -1,16 +1,20 @@
-Url_index: 376
+Title: 
 
 ----
 
-Url_long: http://bostinno.streetwise.co/2011/09/14/qa-with-bostonglobe-coms-designdev-firms-upstatement-filament-group/
+Url-index: 376
 
 ----
 
-Url_prev: http://bostinnovation.com/2011/09/14/qa-with-bostonglobe-coms-designdev-firms-upstatement-filament-group/
+Url-long: http://bostinno.streetwise.co/2011/09/14/qa-with-bostonglobe-coms-designdev-firms-upstatement-filament-group/
 
 ----
 
-Http_code: 301
+Url-prev: http://bostinnovation.com/2011/09/14/qa-with-bostonglobe-coms-designdev-firms-upstatement-filament-group/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

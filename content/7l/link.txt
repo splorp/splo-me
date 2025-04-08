@@ -1,16 +1,20 @@
-Url_index: 273
+Title: 
 
 ----
 
-Url_long: http://typedia.com/media/blog/tn33-scrittanuova.gif
+Url-index: 273
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/media/blog/tn33-scrittanuova.gif
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

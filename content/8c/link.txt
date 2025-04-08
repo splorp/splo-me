@@ -1,16 +1,20 @@
-Url_index: 300
+Title: 
 
 ----
 
-Url_long: https://itunes.apple.com/app/the-unarchiver/id425424353
+Url-index: 300
 
 ----
 
-Url_prev: http://itunes.apple.com/app/the-unarchiver/id425424353
+Url-long: https://itunes.apple.com/app/the-unarchiver/id425424353
 
 ----
 
-Http_code: 301
+Url-prev: http://itunes.apple.com/app/the-unarchiver/id425424353
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 9
+Title: 
 
 ----
 
-Url_long: https://www.google.ca/search?q=%22retrotechonomics%22
+Url-index: 9
 
 ----
 
-Url_prev: http://www.google.ca/search?client=safari&rls=en&q=%22retrotechonomics%22&ie=UTF-8&oe=UTF-8&redir_esc=&ei=41m1S92XBovaNaO_ibIJ
+Url-long: https://www.google.ca/search?q=%22retrotechonomics%22
 
 ----
 
-Http_code: 301
+Url-prev: http://www.google.ca/search?client=safari&rls=en&q=%22retrotechonomics%22&ie=UTF-8&oe=UTF-8&redir_esc=&ei=41m1S92XBovaNaO_ibIJ
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

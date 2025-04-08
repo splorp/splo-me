@@ -1,16 +1,20 @@
-Url_index: 129
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20111122212704/plastictrophy.com/wigglehop/location
+Url-index: 129
 
 ----
 
-Url_prev: http://plastictrophy.com/wigglehop/
+Url-long: http://web.archive.org/web/20111122212704/plastictrophy.com/wigglehop/location
 
 ----
 
-Http_code: 301
+Url-prev: http://plastictrophy.com/wigglehop/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

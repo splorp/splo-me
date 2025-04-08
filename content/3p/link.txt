@@ -1,16 +1,20 @@
-Url_index: 133
+Title: 
 
 ----
 
-Url_long: http://www.macworld.com/article/1154187/newtonos_ipad.html
+Url-index: 133
 
 ----
 
-Url_prev: http://www.pcworld.com/businesscenter/article/205799/run_the_venerable_newton_os_on_your_magical_ipad.html
+Url-long: http://www.macworld.com/article/1154187/newtonos_ipad.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.pcworld.com/businesscenter/article/205799/run_the_venerable_newton_os_on_your_magical_ipad.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

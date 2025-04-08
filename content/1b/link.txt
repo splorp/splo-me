@@ -1,16 +1,20 @@
-Url_index: 47
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20110105160625/panic.com/audion/gallery/previews/abeshmoigle.jpg
+Url-index: 47
 
 ----
 
-Url_prev: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
+Url-long: http://web.archive.org/web/20110105160625/panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 
-Http_code: 301
+Url-prev: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

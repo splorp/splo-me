@@ -1,16 +1,20 @@
-Url_index: 221
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20120815155157/developer.apple.com/library/mac/#/web/20120815155207/developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AppleHIGuidelines/Intro/Intro.html#//apple_ref/doc/uid/20000957
+Url-index: 221
 
 ----
 
-Url_prev: http://developer.apple.com/library/mac/#documentation/UserExperience/Conceptual/AppleHIGuidelines/XHIGIntro/XHIGIntro.html
+Url-long: http://web.archive.org/web/20120815155157/developer.apple.com/library/mac/#/web/20120815155207/developer.apple.com/library/mac/documentation/UserExperience/Conceptual/AppleHIGuidelines/Intro/Intro.html#//apple_ref/doc/uid/20000957
 
 ----
 
-Http_code: 301
+Url-prev: http://developer.apple.com/library/mac/#documentation/UserExperience/Conceptual/AppleHIGuidelines/XHIGIntro/XHIGIntro.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

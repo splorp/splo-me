@@ -1,16 +1,20 @@
-Url_index: 68
+Title: 
 
 ----
 
-Url_long: https://www.abebooks.com/books/rarebooks/book-design-collectible-famous/iconic-book-covers.shtml
+Url-index: 68
 
 ----
 
-Url_prev: http://www.abebooks.com/books/RareBooks/book-design-collectible-famous/iconic-book-covers.shtml
+Url-long: https://www.abebooks.com/books/rarebooks/book-design-collectible-famous/iconic-book-covers.shtml
 
 ----
 
-Http_code: 301
+Url-prev: http://www.abebooks.com/books/RareBooks/book-design-collectible-famous/iconic-book-covers.shtml
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

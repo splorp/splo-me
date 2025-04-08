@@ -1,16 +1,20 @@
-Url_index: 337
+Title: 
 
 ----
 
-Url_long: https://www.fastcompany.com/1757999/typecon
+Url-index: 337
 
 ----
 
-Url_prev: http://www.fastcompany.com/magazine/157/typecon-2011-new-orleans
+Url-long: https://www.fastcompany.com/1757999/typecon
 
 ----
 
-Http_code: 301
+Url-prev: http://www.fastcompany.com/magazine/157/typecon-2011-new-orleans
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

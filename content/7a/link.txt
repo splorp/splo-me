@@ -1,16 +1,20 @@
-Url_index: 262
+Title: 
 
 ----
 
-Url_long: https://austin2011.sched.org/event/2Y3n/youre-dead-your-data-isnt-what-happens-now
+Url-index: 262
 
 ----
 
-Url_prev: http://austin2011.sched.org/event/a7a668bd61e8370416f42a6fd28c6dfa
+Url-long: https://austin2011.sched.org/event/2Y3n/youre-dead-your-data-isnt-what-happens-now
 
 ----
 
-Http_code: 301
+Url-prev: http://austin2011.sched.org/event/a7a668bd61e8370416f42a6fd28c6dfa
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

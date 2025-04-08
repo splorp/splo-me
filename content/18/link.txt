@@ -1,16 +1,20 @@
-Url_index: 44
+Title: 
 
 ----
 
-Url_long: http://blog.typekit.com/2010/05/04/veer-joins-typekit/
+Url-index: 44
 
 ----
 
-Url_prev: 
+Url-long: http://blog.typekit.com/2010/05/04/veer-joins-typekit/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

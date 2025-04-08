@@ -1,16 +1,20 @@
-Url_index: 315
+Title: 
 
 ----
 
-Url_long: http://www.info.apple.com/gsx/onlinehelp/en/gettingstarted.html
+Url-index: 315
 
 ----
 
-Url_prev: 
+Url-long: http://www.info.apple.com/gsx/onlinehelp/en/gettingstarted.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

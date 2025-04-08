@@ -1,16 +1,20 @@
-Url_index: 119
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20100922064153/momentile.tumblr.com/
+Url-index: 119
 
 ----
 
-Url_prev: http://momentile.tumblr.com/post/1092928599/doings-are-transpiring
+Url-long: http://web.archive.org/web/20100922064153/momentile.tumblr.com/
 
 ----
 
-Http_code: 301
+Url-prev: http://momentile.tumblr.com/post/1092928599/doings-are-transpiring
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

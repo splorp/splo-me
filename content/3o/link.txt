@@ -1,16 +1,20 @@
-Url_index: 132
+Title: 
 
 ----
 
-Url_long: http://www.macworld.com/article/1154187/newtonos_ipad.html
+Url-index: 132
 
 ----
 
-Url_prev: http://www.macworld.com/article/154187/2010/09/newtonos_ipad.html
+Url-long: http://www.macworld.com/article/1154187/newtonos_ipad.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.macworld.com/article/154187/2010/09/newtonos_ipad.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

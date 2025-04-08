@@ -1,16 +1,20 @@
-Url_index: 298
+Title: 
 
 ----
 
-Url_long: https://www.amazon.com/dp/1600597114/splorp
+Url-index: 298
 
 ----
 
-Url_prev: http://www.amazon.com/dp/1600597114/splorp
+Url-long: https://www.amazon.com/dp/1600597114/splorp
 
 ----
 
-Http_code: 301
+Url-prev: http://www.amazon.com/dp/1600597114/splorp
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

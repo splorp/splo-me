@@ -1,16 +1,20 @@
-Url_index: 215
+Title: 
 
 ----
 
-Url_long: http://derstandard.at/1292462192148/Oesterreichischer-Grafik-Pionier-Othmar-Motter-gestorben
+Url-index: 215
 
 ----
 
-Url_prev: 
+Url-long: http://derstandard.at/1292462192148/Oesterreichischer-Grafik-Pionier-Othmar-Motter-gestorben
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

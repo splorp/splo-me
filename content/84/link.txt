@@ -1,16 +1,20 @@
-Url_index: 292
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20111104215114/goincase.com/this/the-impossible-project/
+Url-index: 292
 
 ----
 
-Url_prev: http://goincase.com/this/the-impossible-project/
+Url-long: http://web.archive.org/web/20111104215114/goincase.com/this/the-impossible-project/
 
 ----
 
-Http_code: 301
+Url-prev: http://goincase.com/this/the-impossible-project/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

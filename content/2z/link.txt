@@ -1,16 +1,20 @@
-Url_index: 107
+Title: 
 
 ----
 
-Url_long: http://www.fontshop.com/fonts/designer/grant_hutchinson/
+Url-index: 107
 
 ----
 
-Url_prev: https://web.archive.org/web/20150913072530/www.fontshop.com/designers/grant-hutchinson/
+Url-long: http://www.fontshop.com/fonts/designer/grant_hutchinson/
 
 ----
 
-Http_code: 301
+Url-prev: https://web.archive.org/web/20150913072530/www.fontshop.com/designers/grant-hutchinson/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

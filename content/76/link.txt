@@ -1,16 +1,20 @@
-Url_index: 258
+Title: 
 
 ----
 
-Url_long: http://www.computinghistory.org.uk/det/5447/Sinclair-ZX81-Lanuched
+Url-index: 258
 
 ----
 
-Url_prev: 
+Url-long: http://www.computinghistory.org.uk/det/5447/Sinclair-ZX81-Lanuched
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 155
+Title: 
 
 ----
 
-Url_long: http://www.dcresource.com/specials/eyemodule/
+Url-index: 155
 
 ----
 
-Url_prev: 
+Url-long: http://www.dcresource.com/specials/eyemodule/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

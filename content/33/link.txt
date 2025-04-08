@@ -1,16 +1,20 @@
-Url_index: 111
+Title: 
 
 ----
 
-Url_long: http://293659.spreadshirt.de/the-revolution-won-t-be-set-in-garamond-man-A13669054/
+Url-index: 111
 
 ----
 
-Url_prev: 
+Url-long: http://293659.spreadshirt.de/the-revolution-won-t-be-set-in-garamond-man-A13669054/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

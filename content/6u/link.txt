@@ -1,16 +1,20 @@
-Url_index: 246
+Title: 
 
 ----
 
-Url_long: https://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
+Url-index: 246
 
 ----
 
-Url_prev: http://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
+Url-long: https://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/groups/foundtypesxsw2009/discuss/72157625875585515/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

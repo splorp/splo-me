@@ -1,16 +1,20 @@
-Url_index: 48
+Title: 
 
 ----
 
-Url_long: http://groups.google.com/groups/profile?enc_user=3osBxhUAAADBwWdMO1tLvFkhy-5dad_uXrk7P8_PmOlZReGg5Uz2iQ
+Url-index: 48
 
 ----
 
-Url_prev: 
+Url-long: http://groups.google.com/groups/profile?enc_user=3osBxhUAAADBwWdMO1tLvFkhy-5dad_uXrk7P8_PmOlZReGg5Uz2iQ
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

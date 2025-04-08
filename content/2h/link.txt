@@ -1,16 +1,20 @@
-Url_index: 89
+Title: 
 
 ----
 
-Url_long: http://reports.internic.net/cgi/whois?whois_nic=that-thing-that-adds-links-and-also-has-groups-and-also-has-privacy-but-isnt-a-social-network-even-though-you-can-add-contacts-but-will-one-day-be-a-productivity-suite-of-products.com&type=domain
+Url-index: 89
 
 ----
 
-Url_prev: 
+Url-long: http://reports.internic.net/cgi/whois?whois_nic=that-thing-that-adds-links-and-also-has-groups-and-also-has-privacy-but-isnt-a-social-network-even-though-you-can-add-contacts-but-will-one-day-be-a-productivity-suite-of-products.com&type=domain
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

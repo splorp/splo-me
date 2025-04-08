@@ -1,16 +1,20 @@
-Url_index: 248
+Title: 
 
 ----
 
-Url_long: https://en.wikipedia.org/wiki/Shebang_(Unix)
+Url-index: 248
 
 ----
 
-Url_prev: http://en.wikipedia.org/wiki/Shebang_(Unix)
+Url-long: https://en.wikipedia.org/wiki/Shebang_(Unix)
 
 ----
 
-Http_code: 301
+Url-prev: http://en.wikipedia.org/wiki/Shebang_(Unix)
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

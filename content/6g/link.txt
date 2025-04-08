@@ -1,16 +1,20 @@
-Url_index: 232
+Title: 
 
 ----
 
-Url_long: http://www.pda-soft.de/pda-soft__no_frames_.html#en_Hardware
+Url-index: 232
 
 ----
 
-Url_prev: 
+Url-long: http://www.pda-soft.de/pda-soft__no_frames_.html#en_Hardware
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

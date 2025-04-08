@@ -1,16 +1,20 @@
-Url_index: 97
+Title: 
 
 ----
 
-Url_long: http://daringfireball.net/linked/2010/07/19/reddit
+Url-index: 97
 
 ----
 
-Url_prev: 
+Url-long: http://daringfireball.net/linked/2010/07/19/reddit
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

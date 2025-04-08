@@ -1,16 +1,20 @@
-Url_index: 301
+Title: 
 
 ----
 
-Url_long: http://uppercasemagazine.com/blog/2011/4/19/theres-an-app-for-that.html
+Url-index: 301
 
 ----
 
-Url_prev: http://itunes.apple.com/ca/app/work-life-2-the-uppercase/id430776018
+Url-long: http://uppercasemagazine.com/blog/2011/4/19/theres-an-app-for-that.html
 
 ----
 
-Http_code: 301
+Url-prev: http://itunes.apple.com/ca/app/work-life-2-the-uppercase/id430776018
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 126
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20100917040916/agilewebsolutions.com/products/1Password/versions#v30750
+Url-index: 126
 
 ----
 
-Url_prev: http://agilewebsolutions.com/products/1Password/versions#v30750
+Url-long: http://web.archive.org/web/20100917040916/agilewebsolutions.com/products/1Password/versions#v30750
 
 ----
 
-Http_code: 301
+Url-prev: http://agilewebsolutions.com/products/1Password/versions#v30750
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 
