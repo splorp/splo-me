@@ -2,7 +2,7 @@
 
 A personal URL shortener.
 
-The original version of the [splo.me](http://splo.me/) shortener used Shaun Inman’s [Lessn](https://github.com/shauninman/Lessn) and relied on a MySQL database. When that particular configuration suddenly stopped working and I couldn’t figure out how to fix things, I decided to convert the whole shebang to [Kirby](https://getkirby.com/).
+The original version of the [splo.me](https://splo.me/) shortener used Shaun Inman’s [Lessn](https://github.com/shauninman/Lessn) and relied on a MySQL database. When that particular configuration suddenly stopped working and I couldn’t figure out how to fix things, I decided to convert the whole shebang to [Kirby](https://getkirby.com/).
 
 Boom.
 
@@ -15,6 +15,4 @@ Boom.
 
 ## To Do
 
-+ Web frontend for creating and editing links
-+ Functionality to create custom short links
-+ Migrate site to Kirby 3
++ Add functionality to create custom short links
