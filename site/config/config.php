@@ -30,4 +30,9 @@ return [
 			'active' => true
 		]
 	],
+	'panel' => [
+		'vue' => [
+			'compiler' => false
+		]
+	],
 ];
