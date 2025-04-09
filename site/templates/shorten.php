@@ -26,8 +26,8 @@
 			</ul>
 		</div>
 	<?php endif ?>
-		<lable for="url">Long URL:<br>
-		<input type="url" id="url" name="url" placeholder="http://"></lable><br>
+		<lable for="url">Original URL:<br>
+		<input type="url" id="url" name="url" placeholder="https://"></lable><br>
 		<lable for="custom">Custom URL:<br>
 		<input type="text" id="custom" name="custom" placeholder="Optional"></lable><br>
 		<input type="submit" name="submit" value="Submit">
