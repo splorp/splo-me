@@ -1,16 +1,20 @@
-Url_index: 170
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/19981205071552/product.info.apple.com/pr/press.releases/1997/q1/961028.pr.rel.emate.html
+Url-index: 170
 
 ----
 
-Url_prev: 
+Url-long: http://web.archive.org/web/19981205071552/product.info.apple.com/pr/press.releases/1997/q1/961028.pr.rel.emate.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 305
+Title: 
 
 ----
 
-Url_long: http://blog.minigroup.com/post/5050890988/todays-improvements-easier-sharing-new
+Url-index: 305
 
 ----
 
-Url_prev: http://minigroup.tumblr.com/post/5050890988/todays-improvements-easier-sharing-new-bookmarklet
+Url-long: http://blog.minigroup.com/post/5050890988/todays-improvements-easier-sharing-new
 
 ----
 
-Http_code: 301
+Url-prev: http://minigroup.tumblr.com/post/5050890988/todays-improvements-easier-sharing-new-bookmarklet
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

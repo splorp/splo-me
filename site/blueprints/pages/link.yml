@@ -1,0 +1,30 @@
+title: Link
+pages: false
+files:
+  sortable: true
+fields:
+  Title:
+    label: Shortcode
+    type:  text
+  Url_index:
+    label: Index
+    type:  text
+  Url_long:
+    label: Current URL
+    type:  text
+  Url_prev:
+    label: Previous URL
+    type:  text
+  Http_code:
+    label: HTTP Code
+    type:  radio
+    default: 301
+    options:
+      301: 301
+      302: 302
+  Text:
+    label: Text
+    type:  textarea
+  Tags:
+    label: Tags
+    type:  tags

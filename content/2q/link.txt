@@ -1,16 +1,20 @@
-Url_index: 98
+Title: 
 
 ----
 
-Url_long: http://privicons.org/
+Url-index: 98
 
 ----
 
-Url_prev: 
+Url-long: http://privicons.org/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

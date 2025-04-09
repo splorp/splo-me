@@ -1,16 +1,20 @@
-Url_index: 195
+Title: 
 
 ----
 
-Url_long: https://www.flickr.com/groups/1561662@N22/pool/
+Url-index: 195
 
 ----
 
-Url_prev: http://www.flickr.com/groups/1561662@N22/pool/
+Url-long: https://www.flickr.com/groups/1561662@N22/pool/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/groups/1561662@N22/pool/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

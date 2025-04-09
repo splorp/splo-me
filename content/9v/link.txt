@@ -1,16 +1,20 @@
-Url_index: 355
+Title: 
 
 ----
 
-Url_long: https://www.kensingtonwinemarket.com/products/scotch/
+Url-index: 355
 
 ----
 
-Url_prev: http://www.kensingtonwinemarket.com/products/details.php?r_id=2
+Url-long: https://www.kensingtonwinemarket.com/products/scotch/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.kensingtonwinemarket.com/products/details.php?r_id=2
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

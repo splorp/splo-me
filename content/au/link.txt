@@ -1,16 +1,20 @@
-Url_index: 390
+Title: 
 
 ----
 
-Url_long: http://www.marksimonson.com/fonts/view/anonymous-pro
+Url-index: 390
 
 ----
 
-Url_prev: http://www.ms-studio.com/FontSales/anonymous.html
+Url-long: http://www.marksimonson.com/fonts/view/anonymous-pro
 
 ----
 
-Http_code: 301
+Url-prev: http://www.ms-studio.com/FontSales/anonymous.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

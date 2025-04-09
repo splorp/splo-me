@@ -1,16 +1,20 @@
-Url_index: 176
+Title: 
 
 ----
 
-Url_long: http://uppercasemagazine.com/blog/2010/11/8/calling-letterpress-printers.html
+Url-index: 176
 
 ----
 
-Url_prev: http://www.uppercasegallery.ca/uppercase-journal/2010/11/8/calling-letterpress-printers.html
+Url-long: http://uppercasemagazine.com/blog/2010/11/8/calling-letterpress-printers.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.uppercasegallery.ca/uppercase-journal/2010/11/8/calling-letterpress-printers.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

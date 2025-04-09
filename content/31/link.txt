@@ -1,16 +1,20 @@
-Url_index: 109
+Title: 
 
 ----
 
-Url_long: http://ca.ign.com/articles/2010/08/02/halo-goes-old-school
+Url-index: 109
 
 ----
 
-Url_prev: http://au.xbox360.ign.com/articles/110/1109805p1.html
+Url-long: http://ca.ign.com/articles/2010/08/02/halo-goes-old-school
 
 ----
 
-Http_code: 301
+Url-prev: http://au.xbox360.ign.com/articles/110/1109805p1.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

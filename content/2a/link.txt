@@ -1,16 +1,20 @@
-Url_index: 82
+Title: 
 
 ----
 
-Url_long: https://web.archive.org/web/20101231222755/www.fontlab.com/font-editor/fontographer
+Url-index: 82
 
 ----
 
-Url_prev: http://www.fontlab.com/font-editor/fontographer/
+Url-long: https://web.archive.org/web/20101231222755/www.fontlab.com/font-editor/fontographer
 
 ----
 
-Http_code: 301
+Url-prev: http://www.fontlab.com/font-editor/fontographer/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

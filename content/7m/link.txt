@@ -1,16 +1,20 @@
-Url_index: 274
+Title: 
 
 ----
 
-Url_long: https://www.flickr.com/groups/foundtypesxsw2009/pool/
+Url-index: 274
 
 ----
 
-Url_prev: http://www.flickr.com/groups/foundtypesxsw2009/pool/
+Url-long: https://www.flickr.com/groups/foundtypesxsw2009/pool/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/groups/foundtypesxsw2009/pool/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

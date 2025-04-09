@@ -1,16 +1,20 @@
-Url_index: 340
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20071114170613/members.aol.com/markhanrek/beyondqt3.0.html
+Url-index: 340
 
 ----
 
-Url_prev: 
+Url-long: http://web.archive.org/web/20071114170613/members.aol.com/markhanrek/beyondqt3.0.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 115
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20101010031914/www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
+Url-index: 115
 
 ----
 
-Url_prev: http://www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
+Url-long: http://web.archive.org/web/20101010031914/www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
 
 ----
 
-Http_code: 301
+Url-prev: http://www.thecamerastore.com/events/2010/10/30/polaroid-and-impossible-manipulations
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

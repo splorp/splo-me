@@ -1,16 +1,20 @@
-Url_index: 351
+Title: 
 
 ----
 
-Url_long: https://techvibes.com/2011/07/28/google-whatever-minigroupcom-yes-please-2011-07-28
+Url-index: 351
 
 ----
 
-Url_prev: http://www.techvibes.com/blog/google-whatever-minigroupcom-yes-please-2011-07-28
+Url-long: https://techvibes.com/2011/07/28/google-whatever-minigroupcom-yes-please-2011-07-28
 
 ----
 
-Http_code: 301
+Url-prev: http://www.techvibes.com/blog/google-whatever-minigroupcom-yes-please-2011-07-28
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

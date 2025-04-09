@@ -1,18 +1,43 @@
-title: Site
-pages: true
-fields:
-  title:
-    label: Title
-    type:  text
-  author:
-    label: Author
-    type:  text
-  description:
-    label: Description
-    type:  textarea
-  keywords:
-    label: Keywords
-    type:  tags
-  copyright:
-    label: Copyright
-    type:  textarea
+# The `site.yml` blueprint defines the look of the start page (Dashboard) of the Panel.
+
+# The site blueprint usually provides easy access to all main pages of the site.
+# More about the site blueprint: https://getkirby.com/docs/reference/panel/blueprints/site
+
+columns:
+  left:
+    width: 1/2
+    fields:
+      title:
+        label: Title
+        type:  text
+      author:
+        label: Author
+        type:  text
+      description:
+        label: Description
+        type:  textarea
+      keywords:
+        label: Keywords
+        type:  tags
+      copyright:
+        label: Copyright
+        type:  textarea
+      colophon:
+        label: Colophon
+        type:  textarea
+  right:
+    width: 1/2
+    sections:
+      pages:
+        type: pages
+        create: default
+        templates:
+          - default
+          - error
+          - home
+          - links
+      links:
+        type: pages
+        create: default
+        templates:
+          - link

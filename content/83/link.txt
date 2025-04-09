@@ -1,16 +1,20 @@
-Url_index: 291
+Title: 
 
 ----
 
-Url_long: http://www.myfonts.com/fonts/shinn/scotch-modern/
+Url-index: 291
 
 ----
 
-Url_prev: http://new.myfonts.com/fonts/shinn/scotch-modern/
+Url-long: http://www.myfonts.com/fonts/shinn/scotch-modern/
 
 ----
 
-Http_code: 301
+Url-prev: http://new.myfonts.com/fonts/shinn/scotch-modern/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

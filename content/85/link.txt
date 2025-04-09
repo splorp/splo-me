@@ -1,16 +1,20 @@
-Url_index: 293
+Title: 
 
 ----
 
-Url_long: http://uppercasemagazine.com/blog/2011/4/13/participate-in-the-next-issue.html
+Url-index: 293
 
 ----
 
-Url_prev: http://www.uppercasegallery.ca/uppercase-journal/2011/4/13/participate-in-the-next-issue.html
+Url-long: http://uppercasemagazine.com/blog/2011/4/13/participate-in-the-next-issue.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.uppercasegallery.ca/uppercase-journal/2011/4/13/participate-in-the-next-issue.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

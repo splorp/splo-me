@@ -1,16 +1,20 @@
-Url_index: 99
+Title: 
 
 ----
 
-Url_long: http://svay.com/blog/chunk-font-now-with-accents/
+Url-index: 99
 
 ----
 
-Url_prev: http://svay.com/blog/index/post/2010/05/16/Chunk-font%2C-now-with-accents
+Url-long: http://svay.com/blog/chunk-font-now-with-accents/
 
 ----
 
-Http_code: 301
+Url-prev: http://svay.com/blog/index/post/2010/05/16/Chunk-font%2C-now-with-accents
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

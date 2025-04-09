@@ -1,16 +1,20 @@
-Url_index: 278
+Title: 
 
 ----
 
-Url_long: http://www.typographydeconstructed.com/shop/products/letterpress-poster/
+Url-index: 278
 
 ----
 
-Url_prev: http://www.typographydeconstructed.com/typography-deconstructed-letterpress-poster/
+Url-long: http://www.typographydeconstructed.com/shop/products/letterpress-poster/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.typographydeconstructed.com/typography-deconstructed-letterpress-poster/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

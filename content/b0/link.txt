@@ -1,17 +1,20 @@
-Url_index: 396
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-base/
-
-
-----
-
-Url_prev: 
+Url-index: 396
 
 ----
 
-Http_code: 301
+Url-long: http://typedia.com/blog/post/type-news-base/
+
+----
+
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -20,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

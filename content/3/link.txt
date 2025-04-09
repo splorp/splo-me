@@ -1,16 +1,20 @@
-Url_index: 3
+Title: 
 
 ----
 
-Url_long: https://www.dropbox.com/referrals/NTE4NTUxOQ
+Url-index: 3
 
 ----
 
-Url_prev: 
+Url-long: https://www.dropbox.com/referrals/NTE4NTUxOQ
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

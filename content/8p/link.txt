@@ -1,16 +1,20 @@
-Url_index: 313
+Title: 
 
 ----
 
-Url_long: https://photos.dropbox.com/app/album/7cDb2p4cAN88liI
+Url-index: 313
 
 ----
 
-Url_prev: https://www.dropbox.com/gallery/18551/1/Electronics%20Today%20international?h=1221b4
+Url-long: https://photos.dropbox.com/app/album/7cDb2p4cAN88liI
 
 ----
 
-Http_code: 301
+Url-prev: https://www.dropbox.com/gallery/18551/1/Electronics%20Today%20international?h=1221b4
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 96
+Title: 
 
 ----
 
-Url_long: http://www.dictionary.com/browse/corollary
+Url-index: 96
 
 ----
 
-Url_prev: http://dictionary.reference.com/browse/corollary
+Url-long: http://www.dictionary.com/browse/corollary
 
 ----
 
-Http_code: 301
+Url-prev: http://dictionary.reference.com/browse/corollary
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

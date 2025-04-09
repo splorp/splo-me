@@ -1,16 +1,20 @@
-Url_index: 400
+Title: 
 
 ----
 
-Url_long: http://www.nydailynews.com/new-york/world-biggest-matzo-ball-unveiled-nyc-267-pound-ball-gobbled-hungry-east-siders-article-1.395757
+Url-index: 400
 
 ----
 
-Url_prev: http://www.nydailynews.com/new-york/world-biggest-matzo-ball-unveiled-nyc-267-pound-ball-gobbled-hungry-east-siders-article-1.395757?print=1
+Url-long: http://www.nydailynews.com/new-york/world-biggest-matzo-ball-unveiled-nyc-267-pound-ball-gobbled-hungry-east-siders-article-1.395757
 
 ----
 
-Http_code: 301
+Url-prev: http://www.nydailynews.com/new-york/world-biggest-matzo-ball-unveiled-nyc-267-pound-ball-gobbled-hungry-east-siders-article-1.395757?print=1
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

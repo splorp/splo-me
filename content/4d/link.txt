@@ -1,16 +1,20 @@
-Url_index: 157
+Title: 
 
 ----
 
-Url_long: https://techcrunch.com/2010/10/22/an-era-ends-sony-stops-manufacturing-cassette-walkmans/
+Url-index: 157
 
 ----
 
-Url_prev: http://www.crunchgear.com/2010/10/22/an-era-ends-sony-stops-manufacturing-cassette-walkmans/
+Url-long: https://techcrunch.com/2010/10/22/an-era-ends-sony-stops-manufacturing-cassette-walkmans/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.crunchgear.com/2010/10/22/an-era-ends-sony-stops-manufacturing-cassette-walkmans/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

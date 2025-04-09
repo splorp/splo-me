@@ -1,16 +1,20 @@
-Url_index: 309
+Title: 
 
 ----
 
-Url_long: http://uppercasemagazine.com/blog/2011/5/10/type-tuesday-typecon-2011.html
+Url-index: 309
 
 ----
 
-Url_prev: http://www.uppercasegallery.ca/uppercase-journal/2011/5/10/type-tuesday-typecon-2011.html
+Url-long: http://uppercasemagazine.com/blog/2011/5/10/type-tuesday-typecon-2011.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.uppercasegallery.ca/uppercase-journal/2011/5/10/type-tuesday-typecon-2011.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

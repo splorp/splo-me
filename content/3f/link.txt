@@ -1,16 +1,20 @@
-Url_index: 123
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20110105165835/www.atypi.org/news_tool/news_rss_html?newsid=587
+Url-index: 123
 
 ----
 
-Url_prev: http://www.atypi.org/news_tool/news_rss_html?newsid=587
+Url-long: http://web.archive.org/web/20110105165835/www.atypi.org/news_tool/news_rss_html?newsid=587
 
 ----
 
-Http_code: 301
+Url-prev: http://www.atypi.org/news_tool/news_rss_html?newsid=587
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

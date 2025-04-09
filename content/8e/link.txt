@@ -1,16 +1,20 @@
-Url_index: 302
+Title: 
 
 ----
 
-Url_long: https://blog.fontshop.com/2011/04/14/nicepricecollection/
+Url-index: 302
 
 ----
 
-Url_prev: http://blog.fontshop.com/2011/04/14/nicepricecollection/
+Url-long: https://blog.fontshop.com/2011/04/14/nicepricecollection/
 
 ----
 
-Http_code: 301
+Url-prev: http://blog.fontshop.com/2011/04/14/nicepricecollection/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

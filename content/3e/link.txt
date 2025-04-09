@@ -1,16 +1,20 @@
-Url_index: 122
+Title: 
 
 ----
 
-Url_long: https://twitter.com/deanjrobinson/status/24450619667
+Url-index: 122
 
 ----
 
-Url_prev: http://twitter.com/deanjrobinson/status/24450619667
+Url-long: https://twitter.com/deanjrobinson/status/24450619667
 
 ----
 
-Http_code: 301
+Url-prev: http://twitter.com/deanjrobinson/status/24450619667
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

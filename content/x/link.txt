@@ -1,16 +1,20 @@
-Url_index: 33
+Title: 
 
 ----
 
-Url_long: https://www.fontspring.com/foundry/fontsite
+Url-index: 33
 
 ----
 
-Url_prev: http://www.fontspring.com/foundry/fontsite
+Url-long: https://www.fontspring.com/foundry/fontsite
 
 ----
 
-Http_code: 301
+Url-prev: http://www.fontspring.com/foundry/fontsite
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

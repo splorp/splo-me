@@ -1,16 +1,20 @@
-Url_index: 153
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20020602021007/www.apple.com/pr/library/1997/q198/971020.pr.rel.msgpd2100.html
+Url-index: 153
 
 ----
 
-Url_prev: http://www.apple.com/ca/press/1997/10/MP2100.html
+Url-long: http://web.archive.org/web/20020602021007/www.apple.com/pr/library/1997/q198/971020.pr.rel.msgpd2100.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.apple.com/ca/press/1997/10/MP2100.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 166
+Title: 
 
 ----
 
-Url_long: https://www.flickr.com/search/?user_id=13522901%40N00&view_all=1&text=powerbook%20170%20or%20powerbook%20duo
+Url-index: 166
 
 ----
 
-Url_prev: http://www.flickr.com/search/?q=powerbook+and+%28duo+or+workhorse%29+not+floppy&w=13522901%40N00&s=int&ss=2&z=m
+Url-long: https://www.flickr.com/search/?user_id=13522901%40N00&view_all=1&text=powerbook%20170%20or%20powerbook%20duo
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/search/?q=powerbook+and+%28duo+or+workhorse%29+not+floppy&w=13522901%40N00&s=int&ss=2&z=m
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

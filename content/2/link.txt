@@ -1,16 +1,20 @@
-Url_index: 2
+Title: 
 
 ----
 
-Url_long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
+Url-index: 2
 
 ----
 
-Url_prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
+Url-long: https://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
 
 ----
 
-Http_code: 301
+Url-prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumber?trackingNumber=CC156268820CA&LOCALE=en
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

@@ -1,16 +1,20 @@
-Url_index: 188
+Title: 
 
 ----
 
-Url_long: https://twitter.com/nenshi/status/5391427064299520
+Url-index: 188
 
 ----
 
-Url_prev: https://twitter.com/#!/nenshi/status/5391427064299520
+Url-long: https://twitter.com/nenshi/status/5391427064299520
 
 ----
 
-Http_code: 301
+Url-prev: https://twitter.com/#!/nenshi/status/5391427064299520
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

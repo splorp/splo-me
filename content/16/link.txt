@@ -1,16 +1,20 @@
-Url_index: 42
+Title: 
 
 ----
 
-Url_long: http://jobview.monster.com/GetJob.aspx?JobID=87770390
+Url-index: 42
 
 ----
 
-Url_prev: 
+Url-long: http://jobview.monster.com/GetJob.aspx?JobID=87770390
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

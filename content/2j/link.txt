@@ -1,16 +1,20 @@
-Url_index: 91
+Title: 
 
 ----
 
-Url_long: http://lists.newtontalk.net/pipermail/newtontalk/2010-July/003828.html
+Url-index: 91
 
 ----
 
-Url_prev: 
+Url-long: http://lists.newtontalk.net/pipermail/newtontalk/2010-July/003828.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

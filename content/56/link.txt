@@ -1,16 +1,20 @@
-Url_index: 186
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-help/
+Url-index: 186
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/blog/post/type-news-help/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

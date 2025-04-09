@@ -1,16 +1,20 @@
-Url_index: 285
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20110626131106/www.commodoreusa.net/CUSA_Amiga1000.aspx
+Url-index: 285
 
 ----
 
-Url_prev: http://www.commodoreusa.net/CUSA_Amiga1000.aspx
+Url-long: http://web.archive.org/web/20110626131106/www.commodoreusa.net/CUSA_Amiga1000.aspx
 
 ----
 
-Http_code: 301
+Url-prev: http://www.commodoreusa.net/CUSA_Amiga1000.aspx
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

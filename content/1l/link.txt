@@ -1,16 +1,20 @@
-Url_index: 57
+Title: 
 
 ----
 
-Url_long: http://ruk.ca/content/adana-eight-five-cleanup
+Url-index: 57
 
 ----
 
-Url_prev: 
+Url-long: http://ruk.ca/content/adana-eight-five-cleanup
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

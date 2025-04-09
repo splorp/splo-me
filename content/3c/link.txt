@@ -1,16 +1,20 @@
-Url_index: 120
+Title: 
 
 ----
 
-Url_long: https://www.engadget.com/2010/09/09/apple-newton-reborn-as-iphone-case/
+Url-index: 120
 
 ----
 
-Url_prev: http://www.tuaw.com/2010/09/09/apple-newton-reborn-as-iphone-case/
+Url-long: https://www.engadget.com/2010/09/09/apple-newton-reborn-as-iphone-case/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.tuaw.com/2010/09/09/apple-newton-reborn-as-iphone-case/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

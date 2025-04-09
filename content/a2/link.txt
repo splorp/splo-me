@@ -1,16 +1,20 @@
-Url_index: 362
+Title: 
 
 ----
 
-Url_long: https://www.flickr.com/search/?q=appledjinn&w=33218753%40N00&ss=2&z=m
+Url-index: 362
 
 ----
 
-Url_prev: http://www.flickr.com/search/?q=appledjinn&w=33218753%40N00&ss=2&z=m
+Url-long: https://www.flickr.com/search/?q=appledjinn&w=33218753%40N00&ss=2&z=m
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/search/?q=appledjinn&w=33218753%40N00&ss=2&z=m
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

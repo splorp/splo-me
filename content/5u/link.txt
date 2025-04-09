@@ -1,16 +1,20 @@
-Url_index: 210
+Title: 
 
 ----
 
-Url_long: http://quietube.com/v.php/www.youtube.com/watch?v=TmhUBOvQ3wg
+Url-index: 210
 
 ----
 
-Url_prev: 
+Url-long: http://quietube.com/v.php/www.youtube.com/watch?v=TmhUBOvQ3wg
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

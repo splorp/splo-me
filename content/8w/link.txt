@@ -1,16 +1,20 @@
-Url_index: 320
+Title: 
 
 ----
 
-Url_long: http://myapplenewton.blogspot.com/2011/05/twittering-with-my-apple-newton.html
+Url-index: 320
 
 ----
 
-Url_prev: 
+Url-long: http://myapplenewton.blogspot.com/2011/05/twittering-with-my-apple-newton.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

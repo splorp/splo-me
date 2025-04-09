@@ -1,16 +1,20 @@
-Url_index: 8
+Title: 
 
 ----
 
-Url_long: https://twitter.com/JustinDerrick/statuses/11441306381
+Url-index: 8
 
 ----
 
-Url_prev: http://twitter.com/JustinDerrick/statuses/11441306381
+Url-long: https://twitter.com/JustinDerrick/statuses/11441306381
 
 ----
 
-Http_code: 301
+Url-prev: http://twitter.com/JustinDerrick/statuses/11441306381
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

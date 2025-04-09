@@ -1,16 +1,20 @@
-Url_index: 378
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-island/
+Url-index: 378
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/blog/post/type-news-island/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

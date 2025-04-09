@@ -1,16 +1,20 @@
-Url_index: 53
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20100517120045/simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
+Url-index: 53
 
 ----
 
-Url_prev: http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
+Url-long: http://web.archive.org/web/20100517120045/simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
 
 ----
 
-Http_code: 301
+Url-prev: http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

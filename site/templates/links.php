@@ -8,7 +8,7 @@
 		<tr>
 			<th>Index</th>
 			<th>Short</th>
-			<th>URL</th>
+			<th>Original</th>
 		</tr>
 	<?php foreach($pages->filterBy('template', 'link')->sortBy('url_index') as $link) :
 			$dec = $link->url_index();

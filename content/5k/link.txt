@@ -1,16 +1,20 @@
-Url_index: 200
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20130527231252/www.jrsnbarn.com/does-anybody-want-a-box-of-old-mac-software-m
+Url-index: 200
 
 ----
 
-Url_prev: http://www.jrsnbarn.com/does-anybody-want-a-box-of-old-mac-software-m
+Url-long: http://web.archive.org/web/20130527231252/www.jrsnbarn.com/does-anybody-want-a-box-of-old-mac-software-m
 
 ----
 
-Http_code: 301
+Url-prev: http://www.jrsnbarn.com/does-anybody-want-a-box-of-old-mac-software-m
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

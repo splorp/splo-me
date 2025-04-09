@@ -1,16 +1,20 @@
-Url_index: 70
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20100703153353/www.flickr.com/help/stats/
+Url-index: 70
 
 ----
 
-Url_prev: http://www.flickr.com/help/stats/#1369409
+Url-long: http://web.archive.org/web/20100703153353/www.flickr.com/help/stats/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/help/stats/#1369409
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

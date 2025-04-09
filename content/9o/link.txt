@@ -1,16 +1,20 @@
-Url_index: 348
+Title: 
 
 ----
 
-Url_long: http://typedia.com/blog/post/type-news-book-em-danno/
+Url-index: 348
 
 ----
 
-Url_prev: 
+Url-long: http://typedia.com/blog/post/type-news-book-em-danno/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

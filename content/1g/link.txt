@@ -1,16 +1,20 @@
-Url_index: 52
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20110518151837/howdesign.com/2010posterdesignawards#3
+Url-index: 52
 
 ----
 
-Url_prev: http://howdesign.com/2010posterdesignawards#3
+Url-long: http://web.archive.org/web/20110518151837/howdesign.com/2010posterdesignawards#3
 
 ----
 
-Http_code: 301
+Url-prev: http://howdesign.com/2010posterdesignawards#3
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

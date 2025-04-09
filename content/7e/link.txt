@@ -1,16 +1,20 @@
-Url_index: 266
+Title: 
 
 ----
 
-Url_long: http://iknowsmartpeople.com/grant-hutchinson-likes-letters-and-pictures-and-newtons/
+Url-index: 266
 
 ----
 
-Url_prev: http://iknowsmartpeople.com/grant-likes-letters-and-pictures-and-newtons
+Url-long: http://iknowsmartpeople.com/grant-hutchinson-likes-letters-and-pictures-and-newtons/
 
 ----
 
-Http_code: 301
+Url-prev: http://iknowsmartpeople.com/grant-likes-letters-and-pictures-and-newtons
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

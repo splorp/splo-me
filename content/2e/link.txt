@@ -1,16 +1,20 @@
-Url_index: 86
+Title: 
 
 ----
 
-Url_long: http://www.grot.com/zoomer/zoomer-list/zoomer-list-3Q1994/0048.html
+Url-index: 86
 
 ----
 
-Url_prev: 
+Url-long: http://www.grot.com/zoomer/zoomer-list/zoomer-list-3Q1994/0048.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

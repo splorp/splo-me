@@ -1,16 +1,20 @@
-Url_index: 323
+Title: 
 
 ----
 
-Url_long: http://fury.com/2011/06/my-guesses-on-the-huge-changes-apple-will-unveil-at-wwdc/
+Url-index: 323
 
 ----
 
-Url_prev: 
+Url-long: http://fury.com/2011/06/my-guesses-on-the-huge-changes-apple-will-unveil-at-wwdc/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

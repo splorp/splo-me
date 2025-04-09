@@ -1,16 +1,20 @@
-Url_index: 354
+Title: 
 
 ----
 
-Url_long: https://www.mohawkconnects.com/feltandwire/2011/07/27/putting-a-face-to-the-typeface-part-i/
+Url-index: 354
 
 ----
 
-Url_prev: http://www.feltandwire.com/2011/07/27/putting-a-face-to-the-typeface-part-i/
+Url-long: https://www.mohawkconnects.com/feltandwire/2011/07/27/putting-a-face-to-the-typeface-part-i/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.feltandwire.com/2011/07/27/putting-a-face-to-the-typeface-part-i/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

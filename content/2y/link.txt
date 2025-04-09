@@ -1,16 +1,20 @@
-Url_index: 106
+Title: 
 
 ----
 
-Url_long: https://web.archive.org/web/20121015042649/www.ligatureloopandstem.com/product/lesson-plan-print
+Url-index: 106
 
 ----
 
-Url_prev: http://www.ligatureloopandstem.com/product/lesson-plan-print
+Url-long: https://web.archive.org/web/20121015042649/www.ligatureloopandstem.com/product/lesson-plan-print
 
 ----
 
-Http_code: 301
+Url-prev: http://www.ligatureloopandstem.com/product/lesson-plan-print
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

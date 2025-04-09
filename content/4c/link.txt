@@ -1,16 +1,20 @@
-Url_index: 156
+Title: 
 
 ----
 
-Url_long: https://www.flickr.com/photos/damianward/sets/72157625232211298/detail/
+Url-index: 156
 
 ----
 
-Url_prev: http://www.flickr.com/photos/damianward/sets/72157625232211298/detail/
+Url-long: https://www.flickr.com/photos/damianward/sets/72157625232211298/detail/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/photos/damianward/sets/72157625232211298/detail/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

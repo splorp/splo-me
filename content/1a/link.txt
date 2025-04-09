@@ -1,16 +1,20 @@
-Url_index: 46
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20120603065315/blogger2wordpress.appspot.com/
+Url-index: 46
 
 ----
 
-Url_prev: http://blogger2wordpress.appspot.com/
+Url-long: http://web.archive.org/web/20120603065315/blogger2wordpress.appspot.com/
 
 ----
 
-Http_code: 301
+Url-prev: http://blogger2wordpress.appspot.com/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

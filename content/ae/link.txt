@@ -1,16 +1,20 @@
-Url_index: 374
+Title: 
 
 ----
 
-Url_long: http://cdn.myfonts.net/s/aw/720x360/122/0/62769.png
+Url-index: 374
 
 ----
 
-Url_prev: 
+Url-long: http://cdn.myfonts.net/s/aw/720x360/122/0/62769.png
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

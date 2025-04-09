@@ -1,16 +1,20 @@
-Url_index: 179
+Title: 
 
 ----
 
-Url_long: http://rasterweb.net/raster/2010/11/11/twitter-monkey/
+Url-index: 179
 
 ----
 
-Url_prev: 
+Url-long: http://rasterweb.net/raster/2010/11/11/twitter-monkey/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

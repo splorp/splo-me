@@ -1,16 +1,20 @@
-Url_index: 55
+Title: 
 
 ----
 
-Url_long: http://www.nytimes.com/2010/05/10/business/media/10post.html
+Url-index: 55
 
 ----
 
-Url_prev: http://www.nytimes.com/2010/05/10/business/media/10post.html?ref=media
+Url-long: http://www.nytimes.com/2010/05/10/business/media/10post.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.nytimes.com/2010/05/10/business/media/10post.html?ref=media
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

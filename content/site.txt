@@ -10,13 +10,15 @@ Description: A personal URL shortener.
 
 ----
 
-Keywords: url, splorp, shortener
+Keywords: url, redirect, redirection, splorp, shortener
 
 ----
 
-Copyright: Copyright © (date: Year) (link: http://splorp.me/ text: Grant Hutchinson)
+Copyright: Copyright © (date: Year) (link: https://splorp.me/ text: Grant Hutchinson)
 
 ----
 
-Colophon: Follow (link: https://twitter.com/splorp text: @splorp)
+Colophon:
+
+Follow (link: https://mastodon.social/@splorp text: @splorp) on Mastodon
 Powered by (link: https://getkirby.com/ text: Kirby)

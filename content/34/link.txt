@@ -1,16 +1,20 @@
-Url_index: 112
+Title: 
 
 ----
 
-Url_long: http://lanyrd.com/2009/typecon/speakers/edit/
+Url-index: 112
 
 ----
 
-Url_prev: 
+Url-long: http://lanyrd.com/2009/typecon/speakers/edit/
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

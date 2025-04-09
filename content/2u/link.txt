@@ -1,16 +1,20 @@
-Url_index: 102
+Title: 
 
 ----
 
-Url_long: https://www.dpreview.com/reviews/panasonic-7-14-4-o20
+Url-index: 102
 
 ----
 
-Url_prev: http://www.dpreview.com/lensreviews/panasonic_7-14_4_o20/
+Url-long: https://www.dpreview.com/reviews/panasonic-7-14-4-o20
 
 ----
 
-Http_code: 301
+Url-prev: http://www.dpreview.com/lensreviews/panasonic_7-14_4_o20/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

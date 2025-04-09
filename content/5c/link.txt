@@ -1,16 +1,20 @@
-Url_index: 192
+Title: 
 
 ----
 
-Url_long: https://discussions.apple.com/message/12654954
+Url-index: 192
 
 ----
 
-Url_prev: http://discussions.apple.com/thread.jspa?messageID=12654954
+Url-long: https://discussions.apple.com/message/12654954
 
 ----
 
-Http_code: 301
+Url-prev: http://discussions.apple.com/thread.jspa?messageID=12654954
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

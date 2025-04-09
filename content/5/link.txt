@@ -1,16 +1,20 @@
-Url_index: 5
+Title: 
 
 ----
 
-Url_long: http://www.thinkgeek.com/contests/newtongiveaway.shtml
+Url-index: 5
 
 ----
 
-Url_prev: 
+Url-long: http://www.thinkgeek.com/contests/newtongiveaway.shtml
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

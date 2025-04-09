@@ -6,7 +6,7 @@
 Kirby License
 ---------------------------------------
 
-http://getkirby.com/license
+https://getkirby.com/license
 
 */
 
@@ -18,26 +18,21 @@ http://getkirby.com/license
 Kirby Configuration
 ---------------------------------------
 
-http://getkirby.com/docs/advanced/options
+https://getkirby.com/docs/reference/system/options
 
 */
 
-/*
-
----------------------------------------
-Plugin Configuration
----------------------------------------
-
-*/
-
-c::set('cachebuster', true);
-
-/*
-
----------------------------------------
-Debug Mode
----------------------------------------
-
-*/
-
-c::set('debug', false);
+return [
+	'debug' => false,
+	'content.uuid' => false,
+	'cache' => [
+		'pages' => [
+			'active' => true
+		]
+	],
+	'panel' => [
+		'vue' => [
+			'compiler' => false
+		]
+	],
+];

@@ -1,16 +1,20 @@
-Url_index: 78
+Title: 
 
 ----
 
-Url_long: http://lifehacking.nl/werk-tips/nooit-meer-je-usb-kabel-achter-het-bureau-verliezen-voor-e1/
+Url-index: 78
 
 ----
 
-Url_prev: http://lifehacking.nl/kantoor-tips/nooit-meer-je-usb-kabel-achter-het-bureau-verliezen-voor-e1/
+Url-long: http://lifehacking.nl/werk-tips/nooit-meer-je-usb-kabel-achter-het-bureau-verliezen-voor-e1/
 
 ----
 
-Http_code: 301
+Url-prev: http://lifehacking.nl/kantoor-tips/nooit-meer-je-usb-kabel-achter-het-bureau-verliezen-voor-e1/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

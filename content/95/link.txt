@@ -1,16 +1,20 @@
-Url_index: 329
+Title: 
 
 ----
 
-Url_long: http://threepotatofourshop.com/item.php?item_id=5408&page=1&category_id=29
+Url-index: 329
 
 ----
 
-Url_prev: 
+Url-long: http://threepotatofourshop.com/item.php?item_id=5408&page=1&category_id=29
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

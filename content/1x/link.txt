@@ -1,16 +1,20 @@
-Url_index: 69
+Title: 
 
 ----
 
-Url_long: http://daringfireball.net/2010/05/tynt_copy_paste_jerks
+Url-index: 69
 
 ----
 
-Url_prev: 
+Url-long: http://daringfireball.net/2010/05/tynt_copy_paste_jerks
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 

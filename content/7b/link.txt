@@ -1,16 +1,20 @@
-Url_index: 263
+Title: 
 
 ----
 
-Url_long: https://twitter.com/search?q=etherbrian%20%23fakesxsw
+Url-index: 263
 
 ----
 
-Url_prev: https://twitter.com/#!/search/etherbrian%20%23fakesxsw%20-rt
+Url-long: https://twitter.com/search?q=etherbrian%20%23fakesxsw
 
 ----
 
-Http_code: 301
+Url-prev: https://twitter.com/#!/search/etherbrian%20%23fakesxsw%20-rt
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,7 +23,3 @@ Text:
 ----
 
 Tags: 
-
-----
-
-Title: 
