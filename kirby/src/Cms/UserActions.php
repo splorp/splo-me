@@ -198,9 +198,12 @@ trait UserActions
 		$result = $callback(...$argumentValues);
 
 		$argumentsAfter = match ($action) {
-			'create' => ['user' => $result],
-			'delete' => ['status' => $result, 'user' => $old],
-			default  => ['newUser' => $result, 'oldUser' => $old]
+			'create',
+			'createAvatar',
+			'replaceAvatar' => ['user' => $result],
+			'delete',
+			'deleteAvatar'  => ['status' => $result, 'user' => $old],
+			default         => ['newUser' => $result, 'oldUser' => $old]
 		};
 
 		$kirby->trigger('user.' . $action . ':after', $argumentsAfter);
@@ -214,6 +217,11 @@ trait UserActions
 	 */
 	public static function create(array|null $props = null): User
 	{
+		// Prevent injecting blueprint as this always must be derived from
+		// the template/model name and blueprint object in the app,
+		// never directly be supplied by the caller
+		unset($props['blueprint']);
+
 		$data = $props;
 
 		if (isset($props['email']) === true) {
@@ -259,6 +267,25 @@ trait UserActions
 
 			// write the user data
 			return $user->save($user->content()->toArray(), $languageCode);
+		});
+	}
+
+	/**
+	 * Creates a new avatar for the user
+	 */
+	public function createAvatar(string $source, string $extension, bool $move = false): static
+	{
+		return $this->commit('createAvatar', ['user' => $this, 'source' => $source, 'extension' => $extension], function ($user, $source, $extension) use ($move) {
+			$user->createFile(
+				[
+					'filename' => 'profile.' . $extension,
+					'template' => 'avatar',
+					'source'   => $source
+				],
+				$move
+			);
+
+			return $user;
 		});
 	}
 
@@ -313,6 +340,16 @@ trait UserActions
 	}
 
 	/**
+	 * Deletes the existing avatar if it exists
+	 */
+	public function deleteAvatar(): bool
+	{
+		return $this->commit('deleteAvatar', ['user' => $this], function ($user) {
+			return $user->avatar()->delete();
+		});
+	}
+
+	/**
 	 * Read the account information from disk
 	 */
 	protected function readCredentials(): array
@@ -361,6 +398,45 @@ trait UserActions
 		}
 
 		return $secrets;
+	}
+
+	/**
+	 * Replaces the existing avatar for the user
+	 */
+	public function replaceAvatar(string $source, string $extension, bool $move = false): static
+	{
+		return $this->commit('replaceAvatar', ['user' => $this, 'source' => $source, 'extension' => $extension], function ($user, $source, $extension) use ($move) {
+			$oldAvatar = $user->avatar();
+
+			// if the file type stayed the same, we can fall back to the
+			// replace method, which is the cleanest solution here.
+			if ($oldAvatar->extension() === $extension) {
+				$oldAvatar->replace($source, $move);
+
+				return $user;
+			}
+
+			// check if the user can delete the old avatar,
+			// but don't delete it yet. If creating the new one fails
+			// we can still keep the old one around
+			FileRules::delete($oldAvatar);
+
+			// try to create the new avatar
+			$user->createFile(
+				[
+					'filename' => 'profile.' . $extension,
+					'template' => 'avatar',
+					'source'   => $source,
+				],
+				$move
+			);
+
+			// if the new avatar was successfully created,
+			// delete the old one to make sure that we don't have two.
+			$oldAvatar->delete();
+
+			return $user;
+		});
 	}
 
 	/**
