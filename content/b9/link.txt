@@ -2,11 +2,11 @@ Url_index: 405
 
 ----
 
-Url_long: file:///Applications/Safari.app/Contents/Resources/
+Url_long: https://web.archive.org/web/20030108173656/http://www.apple.com/safari/
 
 ----
 
-Url_prev: 
+Url_prev: file:///Applications/Safari.app/Contents/Resources/
 
 ----
 
