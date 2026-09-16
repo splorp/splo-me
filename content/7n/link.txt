@@ -14,7 +14,7 @@ Url-prev: http://dpulse-europe.com/store/categories/Vile-Evils/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

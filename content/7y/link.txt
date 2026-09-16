@@ -14,7 +14,7 @@ Url-prev: http://eaves.ca/2011/04/04/calgary-launches-business-plan-and-budget-a
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

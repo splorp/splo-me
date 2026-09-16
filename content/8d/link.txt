@@ -14,7 +14,7 @@ Url-prev: http://itunes.apple.com/ca/app/work-life-2-the-uppercase/id430776018
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/photos/splorp/6107554206/#comment721576275964702
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

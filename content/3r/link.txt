@@ -14,7 +14,7 @@ Url-prev: http://blogs.adobe.com/typblography/2010/09/new-web-fonts-feedback.htm
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.typophile.com/node/2043#comment-16169
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

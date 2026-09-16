@@ -14,7 +14,7 @@ Url-prev: http://ill-studio.com/works/typography/136-penguin-type.htm
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

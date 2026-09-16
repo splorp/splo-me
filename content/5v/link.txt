@@ -14,7 +14,7 @@ Url-prev: http://cgi.ebay.com/IMAGE-CLUB-SOFTWARE-CATALOG-October-1996-COMPUTER-
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

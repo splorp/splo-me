@@ -14,7 +14,7 @@ Url-prev: http://notes.pinboard.in/u:splorp/62c075d9acd055663912/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

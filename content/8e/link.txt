@@ -14,7 +14,7 @@ Url-prev: http://blog.fontshop.com/2011/04/14/nicepricecollection/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

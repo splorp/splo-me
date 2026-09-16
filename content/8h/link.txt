@@ -14,7 +14,7 @@ Url-prev: http://minigroup.tumblr.com/post/5050890988/todays-improvements-easier
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

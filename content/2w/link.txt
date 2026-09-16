@@ -14,7 +14,7 @@ Url-prev: http://www.campaignmonitor.com/blog/post/3219/do-iframes-work-in-email
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

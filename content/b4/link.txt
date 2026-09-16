@@ -14,7 +14,7 @@ Url-prev: http://www.nydailynews.com/new-york/world-biggest-matzo-ball-unveiled-
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

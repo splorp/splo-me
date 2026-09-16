@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/search/?q=powerbook+and+%28duo+or+workhorse%29+n
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

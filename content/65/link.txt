@@ -14,7 +14,7 @@ Url-prev: http://developer.apple.com/library/mac/#documentation/UserExperience/C
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.dpreview.com/lensreviews/panasonic_7-14_4_o20/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.thepaulsmith.co.uk/node/2
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

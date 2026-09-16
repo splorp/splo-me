@@ -14,7 +14,7 @@ Url-prev: http://apiwiki.twitter.com/ChirpUserStreams
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

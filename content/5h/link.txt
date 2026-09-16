@@ -14,7 +14,7 @@ Url-prev: http://www.etsy.com/listing/51786041/canada-oh-canada-vintage-canadian
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

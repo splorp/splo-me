@@ -14,7 +14,7 @@ Url-prev: http://www.itcfonts.com/Impressions/sample.htm
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

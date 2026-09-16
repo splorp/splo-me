@@ -14,7 +14,7 @@ Url-prev: http://shop.supportwebstandards.com/product/support-web-standards-viny
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

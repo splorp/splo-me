@@ -14,7 +14,7 @@ Url-prev: file:///Applications/Safari.app/Contents/Resources/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

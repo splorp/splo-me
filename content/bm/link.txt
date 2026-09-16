@@ -14,7 +14,7 @@ Url-prev: https://www.google.com/maps/dir/Denver+Metro+Pet+Sitters+LLC,+1001+16t
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

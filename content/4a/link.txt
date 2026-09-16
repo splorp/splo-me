@@ -14,7 +14,7 @@ Url-prev: http://ca.linkedin.com/pub/geoff-gosling/4/231/311
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

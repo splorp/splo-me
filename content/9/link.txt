@@ -14,7 +14,7 @@ Url-prev: http://www.google.ca/search?client=safari&rls=en&q=%22retrotechonomics
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

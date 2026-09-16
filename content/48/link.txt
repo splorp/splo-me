@@ -14,7 +14,7 @@ Url-prev: http://www.buyolympia.com/q/Item=yellow-owl-1980-camera
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

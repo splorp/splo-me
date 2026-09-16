@@ -14,7 +14,7 @@ Url-prev: http://twitter.com/Malarkey/status/12850032347
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: https://www.dropbox.com/gallery/18551/1/Electronics%20Today%20internat
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

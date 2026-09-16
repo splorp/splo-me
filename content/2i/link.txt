@@ -14,7 +14,7 @@ Url-prev: http://www.blinksale.com/2010/07/welcome-to-the-new-blinksale/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

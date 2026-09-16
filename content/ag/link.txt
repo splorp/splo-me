@@ -14,7 +14,7 @@ Url-prev: http://bostinnovation.com/2011/09/14/qa-with-bostonglobe-coms-designde
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

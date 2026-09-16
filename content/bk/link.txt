@@ -14,7 +14,7 @@ Url-prev: http://www.dipity.com/cmclellan/The-History-of-Tablet-Computers/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

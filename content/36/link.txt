@@ -14,7 +14,7 @@ Url-prev: http://team.vox.com/library/post/vox-is-closing-september-30-2010.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

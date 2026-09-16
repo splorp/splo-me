@@ -14,7 +14,7 @@ Url-prev: http://forums.dropbox.com/topic.php?id=28453
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

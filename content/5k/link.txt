@@ -14,7 +14,7 @@ Url-prev: http://www.jrsnbarn.com/does-anybody-want-a-box-of-old-mac-software-m
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

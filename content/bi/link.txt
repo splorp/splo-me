@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/search/?q=family%20groceteria%20calgary&m=tags&s
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

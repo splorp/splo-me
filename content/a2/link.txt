@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/search/?q=appledjinn&w=33218753%40N00&ss=2&z=m
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

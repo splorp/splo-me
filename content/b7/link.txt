@@ -14,7 +14,7 @@ Url-prev: http://www.macobserver.com/tmo/article/Ever_See_An_Apple_IIc_LCD_Displ
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

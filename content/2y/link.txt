@@ -14,7 +14,7 @@ Url-prev: http://www.ligatureloopandstem.com/product/lesson-plan-print
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

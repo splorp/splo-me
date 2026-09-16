@@ -14,7 +14,7 @@ Url-prev: http://www.kickstarter.com/projects/1516705613/making-faces-metal-type
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.canadapost.ca/cpotools/apps/track/personal/findByTrackNumbe
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

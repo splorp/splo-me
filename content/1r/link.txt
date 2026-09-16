@@ -14,7 +14,7 @@ Url-prev: http://www.woodtype.org/museum_information_membership.shtml
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

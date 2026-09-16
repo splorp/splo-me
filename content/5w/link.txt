@@ -14,7 +14,7 @@ Url-prev: http://www.michaels.com/49-Wire-Bright/bd0643,default,pd.html?cgid=pro
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

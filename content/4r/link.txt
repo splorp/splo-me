@@ -14,7 +14,7 @@ Url-prev: http://www.apple.com/ca/press/1998/02/NewtonDisco.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

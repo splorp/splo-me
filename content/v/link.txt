@@ -14,7 +14,7 @@ Url-prev: http://twitter.com/getcloudapp/statuses/12843149587
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

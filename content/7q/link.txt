@@ -14,7 +14,7 @@ Url-prev: http://www.typographydeconstructed.com/typography-deconstructed-letter
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

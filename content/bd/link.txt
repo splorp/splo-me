@@ -14,7 +14,7 @@ Url-prev: http://www.itcfonts.com/Ulc/4012/Glyph+Palettes.htm
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

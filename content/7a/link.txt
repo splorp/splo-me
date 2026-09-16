@@ -14,7 +14,7 @@ Url-prev: http://austin2011.sched.org/event/a7a668bd61e8370416f42a6fd28c6dfa
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://systemfolder.wordpress.com/2010/06/07/html5-newton/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

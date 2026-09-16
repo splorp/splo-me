@@ -14,7 +14,7 @@ Url-prev: http://linotype.com/672193/schmutzcomplete-valuepack.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

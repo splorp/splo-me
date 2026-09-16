@@ -14,7 +14,7 @@ Url-prev: http://upload.wikimedia.org/wikipedia/en/0/0b/Goodrockintonite.JPG
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

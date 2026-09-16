@@ -14,7 +14,7 @@ Url-prev: http://www.westedequipment.com/Equipment/all_terrain/NODWELL%20RN400.h
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

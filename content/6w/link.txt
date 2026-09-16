@@ -14,7 +14,7 @@ Url-prev: http://en.wikipedia.org/wiki/Shebang_(Unix)
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/help/stats/#1369409
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

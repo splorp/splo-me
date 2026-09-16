@@ -14,7 +14,7 @@ Url-prev: http://webkit.org/blog/1091/more-web-inspector-updates/#dom_inspection
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

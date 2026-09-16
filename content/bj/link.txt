@@ -14,7 +14,7 @@ Url-prev: https://www.google.com/maps/place/Mayland+Heights+Elementary+School/@5
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

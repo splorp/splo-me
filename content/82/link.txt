@@ -14,7 +14,7 @@ Url-prev: http://www.technologyreview.com/blog/mimssbits/26647/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.feltandwire.com/2011/07/27/putting-a-face-to-the-typeface-p
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.baselinemag.com/index2.php?option=content&task=view&id=6149
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

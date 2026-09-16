@@ -14,7 +14,7 @@ Url-prev: http://www.thecamerastore.com/events/2010/10/30/polaroid-and-impossibl
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

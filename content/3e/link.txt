@@ -14,7 +14,7 @@ Url-prev: http://twitter.com/deanjrobinson/status/24450619667
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://66.18.204.150:8080/html/-72365934$1590.nsd
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

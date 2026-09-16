@@ -14,7 +14,7 @@ Url-prev: http://www.fonts.com/findfonts/searchresults.htm?st=3&cid=Hutchinson%2
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

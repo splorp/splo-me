@@ -14,7 +14,7 @@ Url-prev: https://www.thecamerastore.com/search/products/results/taxonomy:23.34,
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/groups/foundtypesxsw2009/pool/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

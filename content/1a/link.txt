@@ -14,7 +14,7 @@ Url-prev: http://blogger2wordpress.appspot.com/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

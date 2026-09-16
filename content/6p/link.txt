@@ -14,7 +14,7 @@ Url-prev: http://www.designmart.com/site/modules/drupal_contrib_archive/tinymce/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

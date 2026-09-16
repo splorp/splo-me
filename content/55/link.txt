@@ -14,7 +14,7 @@ Url-prev: http://twitter.com/#!/TypeTogether/status/5608605663371264
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

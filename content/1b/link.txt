@@ -14,7 +14,7 @@ Url-prev: http://www.panic.com/audion/gallery/previews/abeshmoigle.jpg
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

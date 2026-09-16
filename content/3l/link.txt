@@ -14,7 +14,7 @@ Url-prev: http://plastictrophy.com/wigglehop/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

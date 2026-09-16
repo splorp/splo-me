@@ -14,7 +14,7 @@ Url-prev: http://www.last.fm/user/ghutchin/charts?noredirect=1
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

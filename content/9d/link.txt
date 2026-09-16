@@ -14,7 +14,7 @@ Url-prev: http://www.fastcompany.com/magazine/157/typecon-2011-new-orleans
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

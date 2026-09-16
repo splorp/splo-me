@@ -14,7 +14,7 @@ Url-prev: https://mobile.twitter.com/#!/search/gowalla%20create%20spot
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

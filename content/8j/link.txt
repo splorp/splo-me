@@ -14,7 +14,7 @@ Url-prev: http://apple-history.com/?page=gallery&model=g4da&sort=date&performa=o
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

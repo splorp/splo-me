@@ -14,7 +14,7 @@ Url-prev: http://www.engadget.com/2010/10/04/barnes-and-noble-opens-pubit-self-p
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

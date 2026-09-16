@@ -14,7 +14,7 @@ Url-prev: http://www2.canada.com/calgaryherald/news/swerve/story.html?id=f420047
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

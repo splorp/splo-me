@@ -14,7 +14,7 @@ Url-prev: http://i.tuaw.com/2010/09/15/einstein-newton-emulator-running-on-iphon
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

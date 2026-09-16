@@ -14,7 +14,7 @@ Url-prev: http://www.campaignmonitor.com/forums/viewtopic.php?pid=14129
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -18,10 +18,10 @@ fields:
   Http_code:
     label: HTTP Code
     type:  radio
-    default: 301
+    default: moved_permanently
     options:
-      301: 301
-      302: 302
+      moved_permanently: 301
+      moved_temporarily: 302
   Text:
     label: Text
     type:  textarea

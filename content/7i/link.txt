@@ -14,7 +14,7 @@ Url-prev: http://cgi.ebay.com/COGAR-SYSTEM-4-SYSTEM-SUMMARY-1972-/320670444540?p
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

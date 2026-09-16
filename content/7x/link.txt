@@ -14,7 +14,7 @@ Url-prev: http://www.commodoreusa.net/CUSA_Amiga1000.aspx
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

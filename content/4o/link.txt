@@ -14,7 +14,7 @@ Url-prev: http://www.speckproducts.com/iphone/iphone-4/pixelskin-hd/pixleskinhd.
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

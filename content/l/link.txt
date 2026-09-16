@@ -14,7 +14,7 @@ Url-prev: http://innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

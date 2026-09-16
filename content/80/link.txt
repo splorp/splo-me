@@ -14,7 +14,7 @@ Url-prev: http://www.edwardburtynsky.com/WORKS/Oil/Oil_Book_Large/THE_END_OF_OIL
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

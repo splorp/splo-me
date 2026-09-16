@@ -14,7 +14,7 @@ Url-prev: http://www.nypost.com/p/news/local/bronx/million_kuj8X4Z2VolVhXnCymfkv
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

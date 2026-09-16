@@ -14,7 +14,7 @@ Url-prev: http://www.makkintosshu.com/journal/twitter-statuses-badge-v06-release
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

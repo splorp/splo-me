@@ -14,7 +14,7 @@ Url-prev: http://www.google.com/webfonts/designer?designer=Kimberly+Geswein
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

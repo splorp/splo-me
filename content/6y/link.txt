@@ -14,7 +14,7 @@ Url-prev: http://www2.citycenter.com/luxury_las_vegas_condos/default.aspx?link=v
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

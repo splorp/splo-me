@@ -14,7 +14,7 @@ Url-prev: http://www.magnetstudio.com/words/2010/opentype-guide
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

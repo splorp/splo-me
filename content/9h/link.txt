@@ -14,7 +14,7 @@ Url-prev: http://minigroup.tumblr.com/post/7535209831/stay-focused-with-new-grou
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

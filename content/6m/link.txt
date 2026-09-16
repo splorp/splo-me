@@ -14,7 +14,7 @@ Url-prev: http://new.myfonts.com/specials/8163/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

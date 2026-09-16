@@ -14,7 +14,7 @@ Url-prev: http://webby.aol.com/media_types/mobile-web?focused_on_category=882#ca
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://michelf.com/weblog/2010/safari-5-best-feature/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

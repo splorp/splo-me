@@ -14,7 +14,7 @@ Url-prev: http://books.alistapart.com/products/css3-for-web-designers
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

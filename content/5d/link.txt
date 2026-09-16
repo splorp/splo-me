@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/search/?q=twitter&w=25419820%40N00
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: https://web.archive.org/web/20150913072530/www.fontshop.com/designers/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

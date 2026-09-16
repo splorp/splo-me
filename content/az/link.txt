@@ -14,7 +14,7 @@ Url-prev: http://www.tuneupmedia.com/blog/index.php/2011/06/do-you-have-what-it-
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

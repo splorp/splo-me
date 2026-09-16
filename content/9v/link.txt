@@ -14,7 +14,7 @@ Url-prev: http://www.kensingtonwinemarket.com/products/details.php?r_id=2
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

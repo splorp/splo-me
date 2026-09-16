@@ -14,7 +14,7 @@ Url-prev: http://new.myfonts.com/fonts/marksimonson/proxima-nova-soft/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

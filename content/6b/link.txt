@@ -14,7 +14,7 @@ Url-prev: http://www.facebook.com/photo.php?fbid=489531946914&set=o.105439699311
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://dribbble.com/shots/45388#comment-124683
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

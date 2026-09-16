@@ -14,7 +14,7 @@ Url-prev: http://www.ligatureloopandstem.com/product/final-flight-lesson-plan
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.princessauto.com/workshop/garage/shop-organization/storage/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://iknowsmartpeople.com/grant-likes-letters-and-pictures-and-newto
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: https://www.flickr.com/photos/kenfagerdotcom/sets/72157625512915835/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

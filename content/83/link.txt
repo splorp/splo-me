@@ -14,7 +14,7 @@ Url-prev: http://new.myfonts.com/fonts/shinn/scotch-modern/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

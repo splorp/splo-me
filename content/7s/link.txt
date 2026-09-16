@@ -14,7 +14,7 @@ Url-prev: http://www.dreamhoststatus.com/2011/03/30/vps-host-machine-homie-vserv
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

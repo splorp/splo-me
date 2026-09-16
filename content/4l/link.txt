@@ -14,7 +14,7 @@ Url-prev: http://www.fastcodesign.com/1662569/infographic-of-the-day-a-visual-di
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

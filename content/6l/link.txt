@@ -14,7 +14,7 @@ Url-prev: http://5typos.net/post/2969655859/from-messagepad-to-ipad-a-love-story
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/photos/damianward/sets/72157624603427832/detail/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

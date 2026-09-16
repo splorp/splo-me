@@ -14,7 +14,7 @@ Url-prev: http://www.typografie.de/Unsere-Buecher/Neuerscheinungen/Johannes-Berg
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

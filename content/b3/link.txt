@@ -14,7 +14,7 @@ Url-prev: http://www.google.ca/search?q=pushmi-pullyu&hl=en&client=safari&rls=en
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

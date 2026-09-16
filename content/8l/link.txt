@@ -14,7 +14,7 @@ Url-prev: http://www.uppercasegallery.ca/uppercase-journal/2011/5/10/type-tuesda
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

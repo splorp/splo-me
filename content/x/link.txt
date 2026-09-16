@@ -14,7 +14,7 @@ Url-prev: http://www.fontspring.com/foundry/fontsite
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

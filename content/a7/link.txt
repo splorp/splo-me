@@ -14,7 +14,7 @@ Url-prev: http://www.merrell.com/CA/en-CA/Product.mvc.aspx/23696M/0/Mens/Pathway
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

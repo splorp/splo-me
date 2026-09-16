@@ -14,7 +14,7 @@ Url-prev: http://systemfolder.wordpress.com/2011/03/31/eworld-as-usual/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: https://twitter.com/#!/search/etherbrian%20%23fakesxsw%20-rt
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

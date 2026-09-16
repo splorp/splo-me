@@ -14,7 +14,7 @@ Url-prev: http://www.ms-studio.com/FontSales/anonymous.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

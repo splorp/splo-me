@@ -14,7 +14,7 @@ Url-prev: http://www.fontlab.com/font-editor/fontographer/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://food.chatelaine.com/Recipes/View/Pumpkin-cupcakes-with-maple_ba
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

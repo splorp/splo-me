@@ -14,7 +14,7 @@ Url-prev: http://maps.google.ca/maps/place?cid=15550523848811480942&q=1-800-gotj
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

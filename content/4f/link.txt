@@ -14,7 +14,7 @@ Url-prev: http://dribbble.com/shots/30436-Newton-4-Launch#comment-75106
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

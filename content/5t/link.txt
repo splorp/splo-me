@@ -14,7 +14,7 @@ Url-prev: http://www.thecamerastore.com/products/cameras/rangefinder-cameras/pan
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

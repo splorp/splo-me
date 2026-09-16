@@ -14,7 +14,7 @@ Url-prev: http://www.webmonkey.com/2010/08/web-heavies-send-a-love-letter-to-ope
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

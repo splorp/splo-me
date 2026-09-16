@@ -14,7 +14,7 @@ Url-prev: http://www.last.fm/user/ghutchin/charts?subtype=artists&rangetype=week
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

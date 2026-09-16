@@ -14,7 +14,7 @@ Url-prev: http://blog.littleipsum.com/post/2895430188/proposed-ui-grant-hutchins
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

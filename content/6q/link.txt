@@ -14,7 +14,7 @@ Url-prev: http://www.creativereview.co.uk/cr-blog/2010/october/peter-saville-ant
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

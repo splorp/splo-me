@@ -14,7 +14,7 @@ Url-prev: http://informationarchitects.jp/wired-on-ipad-just-like-a-paper-tiger/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

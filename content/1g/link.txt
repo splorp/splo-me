@@ -14,7 +14,7 @@ Url-prev: http://howdesign.com/2010posterdesignawards#3
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

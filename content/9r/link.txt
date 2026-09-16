@@ -14,7 +14,7 @@ Url-prev: http://www.techvibes.com/blog/google-whatever-minigroupcom-yes-please-
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

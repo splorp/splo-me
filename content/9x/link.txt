@@ -14,7 +14,7 @@ Url-prev: http://maps.google.ca/maps?saddr=Milwaukee,+WI,+USA&daddr=3051+Sherida
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

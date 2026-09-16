@@ -14,7 +14,7 @@ Url-prev: http://www.kingdomofawesome.com/fonts/cairo.php
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

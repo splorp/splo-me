@@ -14,7 +14,7 @@ Url-prev: http://new.myfonts.com/fonts/capearcona/ca-wolkenfluff/gloss/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

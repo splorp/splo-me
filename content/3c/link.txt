@@ -14,7 +14,7 @@ Url-prev: http://www.tuaw.com/2010/09/09/apple-newton-reborn-as-iphone-case/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

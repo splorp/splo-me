@@ -14,7 +14,7 @@ Url-prev: http://www.tylergaw.com/www/lab/themanfromhollywood/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

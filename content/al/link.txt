@@ -14,7 +14,7 @@ Url-prev: http://minigroup.tumblr.com/post/10731001137/new-group-specific-notifi
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

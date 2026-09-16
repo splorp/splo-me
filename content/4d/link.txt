@@ -14,7 +14,7 @@ Url-prev: http://www.crunchgear.com/2010/10/22/an-era-ends-sony-stops-manufactur
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

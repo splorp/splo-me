@@ -14,7 +14,7 @@ Url-prev: http://frontispiece.org/2010/11/24/frontispiece-0-2a/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

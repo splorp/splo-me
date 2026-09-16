@@ -14,7 +14,7 @@ Url-prev: http://www.emigre.com/CatalogHistoria001.php
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.abookapart.com/products/responsive-web-design
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

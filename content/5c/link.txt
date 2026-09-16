@@ -14,7 +14,7 @@ Url-prev: http://discussions.apple.com/thread.jspa?messageID=12654954
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

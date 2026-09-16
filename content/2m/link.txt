@@ -14,7 +14,7 @@ Url-prev: http://selino.lighthouseapp.com/projects/43724/tickets/29-come-up-with
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

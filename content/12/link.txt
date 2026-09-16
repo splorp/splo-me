@@ -14,7 +14,7 @@ Url-prev: http://www.faqs.org/abstracts/Business-general/Apple-drops-Newton-an-i
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://twitter.com/JustinDerrick/statuses/11441306381
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

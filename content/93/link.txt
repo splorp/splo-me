@@ -14,7 +14,7 @@ Url-prev: http://www.wireandtwine.com/store/products/incantor.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

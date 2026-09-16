@@ -14,7 +14,7 @@ Url-prev: http://github.com/dpkendal/frontispiece
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

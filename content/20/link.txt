@@ -14,7 +14,7 @@ Url-prev: http://en.blog.wordpress.com/2008/09/18/go-ad-free/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

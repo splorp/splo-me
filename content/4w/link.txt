@@ -14,7 +14,7 @@ Url-prev: http://www.uppercasegallery.ca/uppercase-journal/2010/11/8/calling-let
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

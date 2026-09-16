@@ -14,7 +14,7 @@ Url-prev: http://wordpress.org/support/topic/cannot-redeclare-submit_button?repl
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

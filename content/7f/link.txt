@@ -14,7 +14,7 @@ Url-prev: http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=25975+Sand
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

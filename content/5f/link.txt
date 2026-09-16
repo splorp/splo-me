@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/groups/1561662@N22/pool/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

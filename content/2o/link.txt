@@ -14,7 +14,7 @@ Url-prev: http://dictionary.reference.com/browse/corollary
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

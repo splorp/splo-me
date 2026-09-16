@@ -14,7 +14,7 @@ Url-prev: http://svay.com/blog/index/post/2010/05/16/Chunk-font%2C-now-with-acce
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

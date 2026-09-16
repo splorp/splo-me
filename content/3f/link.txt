@@ -14,7 +14,7 @@ Url-prev: http://www.atypi.org/news_tool/news_rss_html?newsid=587
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

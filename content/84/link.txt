@@ -14,7 +14,7 @@ Url-prev: http://goincase.com/this/the-impossible-project/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

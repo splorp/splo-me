@@ -14,7 +14,7 @@ Url-prev: http://ideas.veer.com/post/849#comment_comment_982
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

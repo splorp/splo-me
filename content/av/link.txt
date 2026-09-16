@@ -14,7 +14,7 @@ Url-prev: http://www.calgaryherald.com/business/Veer+shutting+down+Calgary+offic
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

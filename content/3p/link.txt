@@ -14,7 +14,7 @@ Url-prev: http://www.pcworld.com/businesscenter/article/205799/run_the_venerable
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

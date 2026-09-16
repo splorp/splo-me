@@ -14,7 +14,7 @@ Url-prev: http://www.abebooks.com/books/RareBooks/book-design-collectible-famous
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

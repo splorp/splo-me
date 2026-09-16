@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/search/?q=rainbow+carwash+soap&z=e&ss=2
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

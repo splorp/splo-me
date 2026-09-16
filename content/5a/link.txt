@@ -14,7 +14,7 @@ Url-prev: http://marketplace.veer.com/images/FAN2036157
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

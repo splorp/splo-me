@@ -14,7 +14,7 @@ Url-prev: http://www.etsy.com/listing/65704905/year-of-the-yeti-calendar
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

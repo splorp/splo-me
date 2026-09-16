@@ -14,7 +14,7 @@ Url-prev: http://www.linotype.com/6478/monospacedvaluepack.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

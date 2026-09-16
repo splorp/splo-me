@@ -14,7 +14,7 @@ Url-prev: http://www.behance.net/Gallery/ALT1977-WE-ARE-NOT-TIME-TRAVELERS/54522
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

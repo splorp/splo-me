@@ -14,7 +14,7 @@ Url-prev: http://www.canadapost.ca/cpo/mc/personal/productsservices/collectionof
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

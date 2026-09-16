@@ -14,7 +14,7 @@ Url-prev: http://www.flickr.com/groups/px100/discuss/72157623831705227/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

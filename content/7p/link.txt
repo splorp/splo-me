@@ -14,7 +14,7 @@ Url-prev: http://itunes.apple.com/ca/app/littleipsum/id405772121
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

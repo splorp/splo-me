@@ -14,7 +14,7 @@ Url-prev: http://www.apple.com/ca/press/1997/10/MP2100.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.monkeyloverecords.com/artists/jellica.aspx
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

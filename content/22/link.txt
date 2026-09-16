@@ -14,7 +14,7 @@ Url-prev: http://www.darcynorman.net/2010/06/07/why-standards-are-important/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

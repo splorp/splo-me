@@ -14,7 +14,7 @@ Url-prev: http://en.m.wikipedia.org/wiki/Canada%27s_Worst_Driver_%28series%29
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

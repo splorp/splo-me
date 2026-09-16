@@ -14,7 +14,7 @@ Url-prev: http://www.macworld.com/article/154187/2010/09/newtonos_ipad.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.zeldman.com/2011/05/09/twitter-and-facebook-kill-rss/#comme
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

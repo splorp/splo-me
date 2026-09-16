@@ -14,7 +14,7 @@ Url-prev: https://www.chank.com/shop/detail/4/fonts/10/liquorstore_family/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://agilewebsolutions.com/products/1Password/versions#v30750
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://typekit.com/fonts/ocr-b-std
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

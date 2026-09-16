@@ -14,7 +14,7 @@ Url-prev: http://www.chittygen11.com/index2.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

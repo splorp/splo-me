@@ -14,7 +14,7 @@ Url-prev: http://simpledesktops.com/browse/photos/2010/may/06/balloon-dog/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

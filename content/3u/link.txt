@@ -14,7 +14,7 @@ Url-prev: http://new.myfonts.com/newsletters/cc/201009.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

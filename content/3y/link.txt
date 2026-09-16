@@ -14,7 +14,7 @@ Url-prev: http://www.core77.com/blog/object_culture/the_type_coaster_from_crazy_
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

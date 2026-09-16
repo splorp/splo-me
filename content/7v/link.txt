@@ -14,7 +14,7 @@ Url-prev: http://www.weatheroffice.gc.ca/warnings/report_e.html?ab12#ab12-242cwe
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

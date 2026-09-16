@@ -14,7 +14,7 @@ Url-prev: http://marketplace.veer.com/font/Filmotype-Harmony-FMT0000020
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

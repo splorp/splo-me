@@ -14,7 +14,7 @@ Url-prev: http://lifehacking.nl/kantoor-tips/nooit-meer-je-usb-kabel-achter-het-
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

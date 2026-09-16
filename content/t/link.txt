@@ -14,7 +14,7 @@ Url-prev: http://archives.cbc.ca/arts_entertainment/humour/clips/16241/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

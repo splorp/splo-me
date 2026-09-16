@@ -14,7 +14,7 @@ Url-prev: http://www.google.ca/search?q=%22google+before+you+tweet%22
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

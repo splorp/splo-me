@@ -14,7 +14,7 @@ Url-prev: http://shop.the-impossible-project.com/update/2010-05-04/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

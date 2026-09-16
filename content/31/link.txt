@@ -14,7 +14,7 @@ Url-prev: http://au.xbox360.ign.com/articles/110/1109805p1.html
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

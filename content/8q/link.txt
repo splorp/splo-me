@@ -14,7 +14,7 @@ Url-prev: http://www.macworldme.net/2011/05/14/newton-messagepad-100-the-first-i
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 

@@ -14,7 +14,7 @@ Url-prev: http://www.calgaryherald.com/Designer+lends+creativity+Corbis/3392734/
 
 ----
 
-Http-code: 301
+Http-code: moved_permanently
 
 ----
 
