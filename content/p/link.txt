@@ -1,16 +1,20 @@
-Url_index: 25
+Title: 
 
 ----
 
-Url_long: http://wildammo.com/wp-content/uploads/2010/04/4392451969_b45457195a_b.jpg
+Url-index: 25
 
 ----
 
-Url_prev: 
+Url-long: http://wildammo.com/wp-content/uploads/2010/04/4392451969_b45457195a_b.jpg
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

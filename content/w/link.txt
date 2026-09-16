@@ -1,16 +1,20 @@
-Url_index: 32
+Title: 
 
 ----
 
-Url_long: https://twitter.com/cloudapp/status/12843178446
+Url-index: 32
 
 ----
 
-Url_prev: http://twitter.com/getcloudapp/statuses/12843178446
+Url-long: https://twitter.com/cloudapp/status/12843178446
 
 ----
 
-Http_code: 301
+Url-prev: http://twitter.com/getcloudapp/statuses/12843178446
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

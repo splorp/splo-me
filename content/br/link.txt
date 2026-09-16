@@ -1,16 +1,20 @@
-Url_index: 423
+Title: 
 
 ----
 
-Url_long: http://links.mkt2293.com/servlet/MailView?ms=MjQxNDY0NDUS1&r=Nzg2OTAyOTc2OQS2&j=NzAwMjE5NzY3S0&mt=1&rt=0
+Url-index: 423
 
 ----
 
-Url_prev: 
+Url-long: http://links.mkt2293.com/servlet/MailView?ms=MjQxNDY0NDUS1&r=Nzg2OTAyOTc2OQS2&j=NzAwMjE5NzY3S0&mt=1&rt=0
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

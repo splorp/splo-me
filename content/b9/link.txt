@@ -1,16 +1,20 @@
-Url_index: 405
+Title: 
 
 ----
 
-Url_long: https://web.archive.org/web/20030108173656/http://www.apple.com/safari/
+Url-index: 405
 
 ----
 
-Url_prev: file:///Applications/Safari.app/Contents/Resources/
+Url-long: https://web.archive.org/web/20030108173656/http://www.apple.com/safari/
 
 ----
 
-Http_code: 301
+Url-prev: file:///Applications/Safari.app/Contents/Resources/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

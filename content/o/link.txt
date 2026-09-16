@@ -1,16 +1,20 @@
-Url_index: 24
+Title: 
 
 ----
 
-Url_long: http://www.magnetstudio.com/2014/03/22/beginners-guide-to-opentype/
+Url-index: 24
 
 ----
 
-Url_prev: http://www.magnetstudio.com/words/2010/opentype-guide
+Url-long: http://www.magnetstudio.com/2014/03/22/beginners-guide-to-opentype/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.magnetstudio.com/words/2010/opentype-guide
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

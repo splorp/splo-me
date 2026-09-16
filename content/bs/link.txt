@@ -1,16 +1,20 @@
-Url_index: 424
+Title: 
 
 ----
 
-Url_long: http://us6.campaign-archive2.com/?u=01125cbbffcf355e7da9f326c&id=139df7aedd&e=0bb05fe882
+Url-index: 424
 
 ----
 
-Url_prev: 
+Url-long: http://us6.campaign-archive2.com/?u=01125cbbffcf355e7da9f326c&id=139df7aedd&e=0bb05fe882
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

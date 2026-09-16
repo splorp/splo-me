@@ -1,16 +1,20 @@
-Url_index: 22
+Title: 
 
 ----
 
-Url_long: http://www.erictabuchi.com/index.php?/images/alphabet-truck/
+Url-index: 22
 
 ----
 
-Url_prev: http://www.erictabuchi.fr/index.php?/images/alphabet-truck/
+Url-long: http://www.erictabuchi.com/index.php?/images/alphabet-truck/
 
 ----
 
-Http_code: 301
+Url-prev: http://www.erictabuchi.fr/index.php?/images/alphabet-truck/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

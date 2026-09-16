@@ -1,16 +1,20 @@
-Url_index: 14
+Title: 
 
 ----
 
-Url_long: http://www.splorp.com/archives/2000_04_01_archive.html
+Url-index: 14
 
 ----
 
-Url_prev: 
+Url-long: http://www.splorp.com/archives/2000_04_01_archive.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

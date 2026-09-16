@@ -1,16 +1,20 @@
-Url_index: 15
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20011123114011/www.splorp.com/new/1997.html
+Url-index: 15
 
 ----
 
-Url_prev: 
+Url-long: http://web.archive.org/web/20011123114011/www.splorp.com/new/1997.html
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

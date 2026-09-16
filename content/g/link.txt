@@ -1,16 +1,20 @@
-Url_index: 16
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20071215012835/chittygen11.com/index2.html
+Url-index: 16
 
 ----
 
-Url_prev: http://www.chittygen11.com/index2.html
+Url-long: http://web.archive.org/web/20071215012835/chittygen11.com/index2.html
 
 ----
 
-Http_code: 301
+Url-prev: http://www.chittygen11.com/index2.html
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

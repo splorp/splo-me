@@ -1,16 +1,20 @@
-Url_index: 417
+Title: 
 
 ----
 
-Url_long: http://www.bestparking.com/denver-parking/?ParkingType=daily&VehicleType=Regular&ParkingMode=Lots&zoom=16&lat=39.742063&lng=-104.988845&address=1550%20Court%20Place&location_area=address_map&arrival=2015-07-24-15-25&departure=2015-07-24-18-25
+Url-index: 417
 
 ----
 
-Url_prev: 
+Url-long: http://www.bestparking.com/denver-parking/?ParkingType=daily&VehicleType=Regular&ParkingMode=Lots&zoom=16&lat=39.742063&lng=-104.988845&address=1550%20Court%20Place&location_area=address_map&arrival=2015-07-24-15-25&departure=2015-07-24-18-25
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

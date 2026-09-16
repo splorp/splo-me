@@ -1,16 +1,20 @@
-Url_index: 19
+Title: 
 
 ----
 
-Url_long: https://dev.twitter.com/overview/api
+Url-index: 19
 
 ----
 
-Url_prev: http://apiwiki.twitter.com/ChirpUserStreams
+Url-long: https://dev.twitter.com/overview/api
 
 ----
 
-Http_code: 301
+Url-prev: http://apiwiki.twitter.com/ChirpUserStreams
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

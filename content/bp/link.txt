@@ -1,16 +1,20 @@
-Url_index: 421
+Title: 
 
 ----
 
-Url_long: https://19710.content.nlgrid.com/wf/webmail?rp=ZTI1bGQzTnNaWFIwWlhKZmFXUTZNVEl6TkN4MWMyVnlYMmxrT2pJMU5qVTBmUWV5SnVaWGR6YkdWMGRHVnlYMmxrSWpvaU1qQTVNRGd4TVRVaUxDSnVaWGR6YkdWMGRHVnlYM1Z6WlhKZmFXUWlPakV4TmpjM056Z3pOVFUyT0gwPQ%3D%3D
+Url-index: 421
 
 ----
 
-Url_prev: 
+Url-long: https://19710.content.nlgrid.com/wf/webmail?rp=ZTI1bGQzTnNaWFIwWlhKZmFXUTZNVEl6TkN4MWMyVnlYMmxrT2pJMU5qVTBmUWV5SnVaWGR6YkdWMGRHVnlYMmxrSWpvaU1qQTVNRGd4TVRVaUxDSnVaWGR6YkdWMGRHVnlYM1Z6WlhKZmFXUWlPakV4TmpjM056Z3pOVFUyT0gwPQ%3D%3D
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

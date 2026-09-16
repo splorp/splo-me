@@ -1,16 +1,20 @@
-Url_index: 413
+Title: 
 
 ----
 
-Url_long: http://www.icce.rug.nl/~soundscapes/DATABASES/AWP/hcts.shtml
+Url-index: 413
 
 ----
 
-Url_prev: 
+Url-long: http://www.icce.rug.nl/~soundscapes/DATABASES/AWP/hcts.shtml
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

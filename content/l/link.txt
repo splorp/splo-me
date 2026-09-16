@@ -1,16 +1,20 @@
-Url_index: 21
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20120307205550/innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
+Url-index: 21
 
 ----
 
-Url_prev: http://innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
+Url-long: http://web.archive.org/web/20120307205550/innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
 
 ----
 
-Http_code: 301
+Url-prev: http://innerdaemon.wordpress.com/2010/04/15/5-things-that-adobe-can-do-instead-of-whining/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

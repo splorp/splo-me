@@ -1,16 +1,20 @@
-Url_index: 414
+Title: 
 
 ----
 
-Url_long: https://www.flickr.com/search/?q=family%20groceteria%20calgary&m=tags&ss=2&ct=6&mt=all&adv=1
+Url-index: 414
 
 ----
 
-Url_prev: http://www.flickr.com/search/?q=family%20groceteria%20calgary&m=tags&ss=2&ct=6&mt=all&adv=1
+Url-long: https://www.flickr.com/search/?q=family%20groceteria%20calgary&m=tags&ss=2&ct=6&mt=all&adv=1
 
 ----
 
-Http_code: 301
+Url-prev: http://www.flickr.com/search/?q=family%20groceteria%20calgary&m=tags&ss=2&ct=6&mt=all&adv=1
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

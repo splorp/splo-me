@@ -1,16 +1,20 @@
-Url_index: 20
+Title: 
 
 ----
 
-Url_long: http://web.archive.org/web/20080924093316/www.typophile.com/node/1002#comment-7512
+Url-index: 20
 
 ----
 
-Url_prev: http://typophile.com/node/1002#comment-7512
+Url-long: http://web.archive.org/web/20080924093316/www.typophile.com/node/1002#comment-7512
 
 ----
 
-Http_code: 301
+Url-prev: http://typophile.com/node/1002#comment-7512
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

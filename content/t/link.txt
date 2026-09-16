@@ -1,16 +1,20 @@
-Url_index: 29
+Title: 
 
 ----
 
-Url_long: http://www.cbc.ca/archives/entry/david-lettermans-sharp-humour
+Url-index: 29
 
 ----
 
-Url_prev: http://archives.cbc.ca/arts_entertainment/humour/clips/16241/
+Url-long: http://www.cbc.ca/archives/entry/david-lettermans-sharp-humour
 
 ----
 
-Http_code: 301
+Url-prev: http://archives.cbc.ca/arts_entertainment/humour/clips/16241/
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 

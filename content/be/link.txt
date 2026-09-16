@@ -1,16 +1,20 @@
-Url_index: 410
+Title: 
 
 ----
 
-Url_long: http://www.staples.com/office/supplies/StaplesProductDisplay?storeId=10001&catalogIdentifier=2&partNumber=811662
+Url-index: 410
 
 ----
 
-Url_prev: 
+Url-long: http://www.staples.com/office/supplies/StaplesProductDisplay?storeId=10001&catalogIdentifier=2&partNumber=811662
 
 ----
 
-Http_code: 301
+Url-prev: 
+
+----
+
+Http-code: 301
 
 ----
 
@@ -19,6 +23,3 @@ Text:
 ----
 
 Tags: 
-----
-
-Title: 
